@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 05">
+<title>Signal / Noise — AI for VFX · Issue 05</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0d10;--card:#15171c;--line:#262a32;--ink:#eef0f3;--dim:#9aa1ad;--red:#ff3b30;--amber:#ffb020;--cyan:#34d3ee;--violet:#a78bfa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+.bars{display:flex;height:8px}.bars i{flex:1}
+.bars i:nth-child(1){background:#fff}.bars i:nth-child(2){background:#ffe600}.bars i:nth-child(3){background:#00e5ff}.bars i:nth-child(4){background:#00e676}.bars i:nth-child(5){background:#ff00c8}.bars i:nth-child(6){background:var(--red)}.bars i:nth-child(7){background:#2962ff}
+header{padding:42px 0 28px;border-bottom:1px solid var(--line)}
+.tag{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap}
+.tag b{color:var(--red)}
+h1{font:700 clamp(44px,9vw,84px)/.92 'Space Grotesk',sans-serif;margin:14px 0 14px;letter-spacing:-.03em}
+h1 span{color:var(--red)}
+.lede{color:var(--dim);font-size:18px;max-width:620px;margin:0}
+.tldr{margin:28px 0 8px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:18px 20px}
+.tldr h3{margin:0 0 8px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--red)}
+.tldr ul{margin:0;padding-left:18px}.tldr li{margin:4px 0}
+h2{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;margin:44px 0 16px;display:flex;align-items:center;gap:12px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.c1{color:var(--amber)}.c2{color:var(--cyan)}.c3{color:var(--violet)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:36px;display:grid;grid-template-columns:52px 1fr;gap:16px}
+.n{font:700 30px/1 'Space Grotesk';color:#3a3f49}
+.item h4{margin:0 0 6px;font:700 20px/1.25 'Space Grotesk',sans-serif}
+.item p{margin:0 0 8px;color:#cfd3da}
+.why{font-size:14px;color:var(--ink);background:#1d2027;border-radius:8px;padding:8px 12px;margin-top:6px}
+.why b{color:var(--amber);font:600 11px 'JetBrains Mono',monospace;letter-spacing:.1em;margin-right:6px}
+.pill{display:inline-block;font:500 11px 'JetBrains Mono',monospace;padding:3px 8px;border-radius:99px;border:1px solid var(--line);color:var(--dim);margin-right:6px}
+.hot{border-color:var(--red);color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.mini h4{margin:0 0 6px;font:700 17px 'Space Grotesk'}
+.mini p{margin:0;color:#cfd3da;font-size:15px}
+.warn{border-color:#5a3b10;background:#1c160c}
+.src{font-size:13px;color:var(--dim)}.src a{color:var(--cyan);text-decoration:none}
+.src li{margin:3px 0}
+.banner{position:relative;height:230px;margin:-18px -20px 14px;border-radius:12px 12px 0 0;overflow:hidden;background:linear-gradient(120deg,#1d2027,#2a1015)}
+.banner img{width:100%;height:100%;object-fit:cover;display:none}.banner.ok img{display:block}.banner .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner .fb{position:absolute;inset:0;display:none;align-items:flex-end;padding:14px 18px;font:700 30px 'Space Grotesk';letter-spacing:-.02em;color:#fff;text-shadow:0 2px 18px #000}.banner.gen .fb{display:flex}
+
+.banner .cr:empty{display:none}.banner .cr{position:absolute;right:8px;bottom:6px;font:500 10px 'JetBrains Mono';color:#fff;background:#0009;padding:2px 6px;border-radius:4px}
+.item.has{grid-template-columns:1fr}.item.has .n{display:none}
+.mini .banner{height:120px;margin:-16px -18px 12px}
+nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12px 'JetBrains Mono';letter-spacing:.1em}nav.top a{color:var(--dim);text-decoration:none}
+.lg{color:var(--dim);text-decoration:none;padding:2px 4px}.lg.on{color:#fff;border-bottom:2px solid var(--red)}footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font:500 12px 'JetBrains Mono',monospace;color:var(--dim)}
+@media(max-width:520px){.item{grid-template-columns:1fr;gap:4px}.n{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="wrap">
+<nav class="top"><a href="/">SIGNAL/NOISE</a><a href="/archive.html">ARCHIVE →</a><span><a href="/issues/2026-11-30.html" class="lg on">EN</a> · <a href="/el/issues/2026-11-30.html" class="lg">ΕΛ</a></span></nav>
+<header>
+<div class="tag"><span><b>●</b> Issue 05</span><span>Mon 30 Nov 2026</span><span>Covers 27–30 Nov</span></div>
+<h1>Signal<span>/</span>Noise</h1>
+<p class="lede">AI news for VFX, motion and promo people: only what changes your work, explained in a few lines.</p>
+<div class="tldr">
+<h3>TL;DR, 30 SECONDS</h3>
+<ul>
+<li>Thanksgiving week was quiet, so this short issue picks up late-November releases that last week's roundups surfaced.</li>
+<li>Sand.ai's MAGI-2 generates up to 30 seconds of video with synced sound from a character image and references.</li>
+<li>Comfy Desktop 1.2 wraps common jobs like outpainting and character swaps in simple apps, no node graph needed.</li>
+<li>Google opened a Genie 4 world-model API, and Apple released Depth Pro 2 for per-frame metric depth (research-only weights).</li>
+</ul>
+</div>
+</header>
+<h2 class="c1">On your desk · tools</h2>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Sand.ai · MAGI-2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Sand.ai · MAGI-2</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">Video</span><span class="pill">Audio</span>
+<h4>MAGI-2: 30-second clips with picture and sound together</h4>
+<p>Sand.ai's hosted flagship MAGI-2 builds clips of up to 30 seconds with synchronised audio, driven by a character image, a reference shot and a sound reference. It is available through Sand.ai's platform and API, with published per-use pricing.</p>
+<p>The downloadable weights are only for the smaller preview model released in August, so the full model is cloud-only.</p>
+<div class="why"><b>WHY IT MATTERS</b>Thirty seconds is a full promo or bumper length. Generating picture and sound in one pass from a fixed character reference cuts down on stitching short clips and re-syncing audio in the edit.</div>
+</div></div>
+<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Comfy Desktop 1.2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Comfy Desktop 1.2</div><span class="cr"></span></div>
+<span class="pill hot">Update</span><span class="pill">Open source</span><span class="pill">Image</span>
+<h4>Comfy Desktop 1.2 hides the node graph behind simple apps</h4>
+<p>The Comfy desktop app now ships six built-in apps for everyday tasks such as extending an image or swapping a character, without opening the node graph. Apps that use open models can run locally; apps built on partner models use credits.</p>
+<div class="why"><b>WHY IT MATTERS</b>Studios can hand repeatable ComfyUI jobs to artists who don't want to wire nodes, while the same graphs stay editable for TDs underneath. Local open-model apps also keep client material off third-party servers.</div>
+</div></div>
+<div class="item has"><div class="n">03</div><div><div class="banner" data-label="Niji 8" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Niji 8</div><span class="cr"></span></div>
+<span class="pill hot">Update</span><span class="pill">Image</span><span class="pill">Characters</span>
+<h4>Niji 8 adds Quick Edit for character work</h4>
+<p>Niji 8's Quick Edit uses a character sheet to change a pose or a background while keeping the character consistent. It can be used on Niji or Midjourney; there are no downloadable weights.</p>
+<div class="why"><b>WHY IT MATTERS</b>Character consistency is the main blocker for using stills in storyboards and animatics. A sheet-driven edit is a faster way to get the same character in several setups for boards or style frames.</div>
+</div></div>
+<div class="grid">
+<div class="mini"><h4>👀 Worth watching: EA PERF-GS 1.0</h4><p>EA SEED released PERF-GS, a Gaussian splatting trainer that turns photos shot around an object into a scene you can move through. It is BSD-3 licensed, needs neither CUDA nor PyTorch, and was tested on Windows with both AMD and NVIDIA GPUs.</p></div>
+</div>
+
+<h2 class="c3">Big picture · models & research</h2>
+<div class="grid">
+<div class="mini"><div class="banner" data-label="Genie 4 API" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Genie 4 API</div><span class="cr"></span></div><h4>Genie 4 world model gets an API</h4><p>Google opened Genie 4 to developers through the Gemini API: start from an image, steer with keys or prompts, and video and sound stream back. It needs a paid-tier key, and there is no model download.</p></div>
+<div class="mini"><div class="banner" data-label="Nemotron-Labs-Image" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Nemotron-Labs-Image</div><span class="cr"></span></div><h4>NVIDIA's open image model</h4><p>NVIDIA published Nemotron-Labs-Image, a 30B-parameter (3B active) text-to-image model, with research-only weights. Its reference setup uses four 80 GB H100s, so it is a lab tool, not a workstation one.</p></div>
+<div class="mini"><div class="banner" data-label="Depth Pro 2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Depth Pro 2</div><span class="cr"></span></div><h4>Apple Depth Pro 2</h4><p>Apple's Depth Pro 2 estimates metric depth for each frame from a single moving camera, in four sizes plus Core ML. Weights are licensed for noncommercial research only, so they can't go into paid jobs.</p></div>
+</div>
+
+<h2>Sources</h2>
+<ul class="src">
+<li><a href="https://thelivingedge.substack.com/p/last-week-in-multimodal-ai-77-picture">Last Week In Multimodal AI #77 (28 Nov)</a></li>
+<li><a href="https://sand.ai/blog/magi-2">Sand.ai: MAGI-2</a></li>
+<li><a href="https://blog.comfy.org/p/comfy-desktop-becomes-your-front">Comfy: Comfy Desktop 1.2</a></li>
+<li><a href="https://nijijourney.com/en/blog/niji-8">Niji: Niji 8</a></li>
+<li><a href="https://github.com/electronicarts/perf-gs/releases/tag/v1.0.0">EA SEED: PERF-GS 1.0</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/">Google: Genie 4 in the Gemini API</a></li>
+<li><a href="https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B">NVIDIA: Nemotron-Labs-Image-30B-A3B</a></li>
+<li><a href="https://github.com/apple-aiml-research/ml-depth-pro-2">Apple: Depth Pro 2</a></li>
+</ul>
+
+<footer>SIGNAL/NOISE · curated by Claude for VFX, motion and promo people · <a href="/archive.html" style="color:inherit">all issues</a></footer>
+</div>
+<script src="/assets/sn.js"></script>
+</body>
+</html>

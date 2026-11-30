@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 04">
-<title>Signal / Noise — AI for VFX · Issue 04</title>
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 05">
+<title>Signal / Noise — AI for VFX · Issue 05</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -58,48 +58,60 @@ nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12p
 <div class="wrap">
 <nav class="top"><a href="/">SIGNAL/NOISE</a><a href="/archive.html">ARCHIVE →</a><span><a href="/" class="lg on">EN</a> · <a href="/el/" class="lg">ΕΛ</a></span></nav>
 <header>
-<div class="tag"><span><b>●</b> Issue 04</span><span>Thu 26 Nov 2026</span><span>Covers 20–26 Nov</span></div>
+<div class="tag"><span><b>●</b> Issue 05</span><span>Mon 30 Nov 2026</span><span>Covers 27–30 Nov</span></div>
 <h1>Signal<span>/</span>Noise</h1>
 <p class="lede">AI news for VFX, motion and promo people: only what changes your work, explained in a few lines.</p>
 <div class="tldr">
 <h3>TL;DR, 30 SECONDS</h3>
 <ul>
-<li>Another quiet week for video, image and 3D tools: no major launches since 19 Nov, so this is a short issue.</li>
-<li>Claude now supports MCP Tasks and Elicitation, with Skills over MCP in beta, which matters as Adobe and Maxon both ship MCP servers.</li>
-<li>The New York Times reportedly told freelance photographers to stay on older Photoshop versions over AI-tagging concerns.</li>
-<li>Open models keep getting smaller and smarter: Thinking Machines' Inkling 2 Mini and Z.ai's GLM-5.4 both use looped layers.</li>
+<li>Thanksgiving week was quiet, so this short issue picks up late-November releases that last week's roundups surfaced.</li>
+<li>Sand.ai's MAGI-2 generates up to 30 seconds of video with synced sound from a character image and references.</li>
+<li>Comfy Desktop 1.2 wraps common jobs like outpainting and character swaps in simple apps, no node graph needed.</li>
+<li>Google opened a Genie 4 world-model API, and Apple released Depth Pro 2 for per-frame metric depth (research-only weights).</li>
 </ul>
 </div>
 </header>
 <h2 class="c1">On your desk · tools</h2>
-<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Claude · MCP Tasks & Skills" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Claude · MCP Tasks & Skills</div><span class="cr"></span></div>
-<span class="pill hot">New</span><span class="pill">Agents</span><span class="pill">Pipeline</span>
-<h4>Claude's MCP support grows up: long-running tasks and Skills</h4>
-<p>Anthropic made MCP Tasks and Elicitation generally available in Claude on 24 Nov, and put Skills over MCP into public beta. Tasks let a connected server run a job that takes a while and report back; Elicitation lets a server stop and ask the user for missing input; Skills let a server ship its own instructions for how it should be used.</p>
-<p>This lands as creative apps open up to agents: Adobe launched an MCP server alongside its MAX AI updates, and Maxon added one to Cinema 4D 2026.4 in September.</p>
-<div class="why"><b>WHY IT MATTERS</b>Renders, exports and batch conforms are long jobs. Support for long-running tasks and mid-job questions is what moves "an assistant that drives After Effects or C4D" from a demo towards something you could leave running on a real batch.</div>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Sand.ai · MAGI-2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Sand.ai · MAGI-2</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">Video</span><span class="pill">Audio</span>
+<h4>MAGI-2: 30-second clips with picture and sound together</h4>
+<p>Sand.ai's hosted flagship MAGI-2 builds clips of up to 30 seconds with synchronised audio, driven by a character image, a reference shot and a sound reference. It is available through Sand.ai's platform and API, with published per-use pricing.</p>
+<p>The downloadable weights are only for the smaller preview model released in August, so the full model is cloud-only.</p>
+<div class="why"><b>WHY IT MATTERS</b>Thirty seconds is a full promo or bumper length. Generating picture and sound in one pass from a fixed character reference cuts down on stitching short clips and re-syncing audio in the edit.</div>
+</div></div>
+<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Comfy Desktop 1.2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Comfy Desktop 1.2</div><span class="cr"></span></div>
+<span class="pill hot">Update</span><span class="pill">Open source</span><span class="pill">Image</span>
+<h4>Comfy Desktop 1.2 hides the node graph behind simple apps</h4>
+<p>The Comfy desktop app now ships six built-in apps for everyday tasks such as extending an image or swapping a character, without opening the node graph. Apps that use open models can run locally; apps built on partner models use credits.</p>
+<div class="why"><b>WHY IT MATTERS</b>Studios can hand repeatable ComfyUI jobs to artists who don't want to wire nodes, while the same graphs stay editable for TDs underneath. Local open-model apps also keep client material off third-party servers.</div>
+</div></div>
+<div class="item has"><div class="n">03</div><div><div class="banner" data-label="Niji 8" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Niji 8</div><span class="cr"></span></div>
+<span class="pill hot">Update</span><span class="pill">Image</span><span class="pill">Characters</span>
+<h4>Niji 8 adds Quick Edit for character work</h4>
+<p>Niji 8's Quick Edit uses a character sheet to change a pose or a background while keeping the character consistent. It can be used on Niji or Midjourney; there are no downloadable weights.</p>
+<div class="why"><b>WHY IT MATTERS</b>Character consistency is the main blocker for using stills in storyboards and animatics. A sheet-driven edit is a faster way to get the same character in several setups for boards or style frames.</div>
 </div></div>
 <div class="grid">
-<div class="mini warn"><h4>⚠️ Heads-up: Photoshop and AI labels</h4><p>DPReview reports that The New York Times asked freelance photographers to keep using older Photoshop versions, because newer builds with generative features may mark files as AI-edited. Newsrooms, agencies and broadcasters with strict provenance rules should check what their current Creative Cloud builds write into metadata.</p></div>
+<div class="mini"><h4>👀 Worth watching: EA PERF-GS 1.0</h4><p>EA SEED released PERF-GS, a Gaussian splatting trainer that turns photos shot around an object into a scene you can move through. It is BSD-3 licensed, needs neither CUDA nor PyTorch, and was tested on Windows with both AMD and NVIDIA GPUs.</p></div>
 </div>
 
 <h2 class="c3">Big picture · models & research</h2>
 <div class="grid">
-<div class="mini"><div class="banner" data-label="Inkling 2 Mini" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Inkling 2 Mini</div><span class="cr"></span></div><h4>Inkling 2 Mini, open and local</h4><p>Thinking Machines Lab released Inkling 2 Mini on Hugging Face (20 Nov): an open multimodal model with about 26B parameters, of which only 3B are active at a time, so it can run on a workstation. Useful for offline tagging and shot logging.</p></div>
-<div class="mini"><div class="banner" data-label="GLM-5.4" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">GLM-5.4</div><span class="cr"></span></div><h4>GLM-5.4's looped transformer</h4><p>Z.ai launched GLM-5.4 on 23 Nov, which it calls the first looped-transformer model: the same layers are run several times instead of stacking more of them. Open weights are planned; for now access is through its paid coding plan.</p></div>
-<div class="mini"><div class="banner" data-label="AI does maths" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">AI does maths</div><span class="cr"></span></div><h4>AI proofs go big</h4><p>A researcher working with Claude published a claimed formal proof of the Riemann hypothesis in Lean, around 17 million lines long (20 Nov). Mathematicians expect months of review. OpenAI and Google also posted unreviewed AI-assisted maths results this week.</p></div>
+<div class="mini"><div class="banner" data-label="Genie 4 API" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Genie 4 API</div><span class="cr"></span></div><h4>Genie 4 world model gets an API</h4><p>Google opened Genie 4 to developers through the Gemini API: start from an image, steer with keys or prompts, and video and sound stream back. It needs a paid-tier key, and there is no model download.</p></div>
+<div class="mini"><div class="banner" data-label="Nemotron-Labs-Image" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Nemotron-Labs-Image</div><span class="cr"></span></div><h4>NVIDIA's open image model</h4><p>NVIDIA published Nemotron-Labs-Image, a 30B-parameter (3B active) text-to-image model, with research-only weights. Its reference setup uses four 80 GB H100s, so it is a lab tool, not a workstation one.</p></div>
+<div class="mini"><div class="banner" data-label="Depth Pro 2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Depth Pro 2</div><span class="cr"></span></div><h4>Apple Depth Pro 2</h4><p>Apple's Depth Pro 2 estimates metric depth for each frame from a single moving camera, in four sizes plus Core ML. Weights are licensed for noncommercial research only, so they can't go into paid jobs.</p></div>
 </div>
 
 <h2>Sources</h2>
 <ul class="src">
-<li><a href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/mcp-servers-can-now-teach-skills-and-run-tasks">StartupHub: MCP servers can now teach Skills and run Tasks</a></li>
-<li><a href="https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/">TechCrunch: Adobe adds more AI to its products and launches an MCP</a></li>
-<li><a href="https://www.cgchannel.com/2026/09/maxon-releases-cinema-4d-2026-4-with-a-new-mcp-server/">CG Channel: Maxon releases Cinema 4D 2026.4 with a new MCP server</a></li>
-<li><a href="https://www.dpreview.com/news/new-york-times-adobe-photoshop-2027-restriction-ai/">DPReview: New York Times Photoshop restriction over AI</a></li>
-<li><a href="https://huggingface.co/blog/inkling2mini">Hugging Face: Inkling 2 Mini</a></li>
-<li><a href="https://simonwillison.net/2026/Nov/23/glm-54/">Simon Willison: GLM-5.4</a></li>
-<li><a href="https://www.wired.com/story/ai-solved-maths-most-famous-problem/">Wired: AI and the Riemann hypothesis</a></li>
-<li><a href="https://dentro.de/ai/news/">dentro.de: AI news, November 2026</a></li>
+<li><a href="https://thelivingedge.substack.com/p/last-week-in-multimodal-ai-77-picture">Last Week In Multimodal AI #77 (28 Nov)</a></li>
+<li><a href="https://sand.ai/blog/magi-2">Sand.ai: MAGI-2</a></li>
+<li><a href="https://blog.comfy.org/p/comfy-desktop-becomes-your-front">Comfy: Comfy Desktop 1.2</a></li>
+<li><a href="https://nijijourney.com/en/blog/niji-8">Niji: Niji 8</a></li>
+<li><a href="https://github.com/electronicarts/perf-gs/releases/tag/v1.0.0">EA SEED: PERF-GS 1.0</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/">Google: Genie 4 in the Gemini API</a></li>
+<li><a href="https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B">NVIDIA: Nemotron-Labs-Image-30B-A3B</a></li>
+<li><a href="https://github.com/apple-aiml-research/ml-depth-pro-2">Apple: Depth Pro 2</a></li>
 </ul>
 
 <footer>SIGNAL/NOISE · curated by Claude for VFX, motion and promo people · <a href="/archive.html" style="color:inherit">all issues</a></footer>
