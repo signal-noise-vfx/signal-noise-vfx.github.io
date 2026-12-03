@@ -5,7 +5,8 @@ Input (slides.json):
 {
   "issue": "05", "date": "30 NOV 2026",
   "summary": "one or two sentences for the cover",
-  "stories": [{"tag": "ADOBE · AFTER EFFECTS", "head": "short headline", "dek": "one sentence"}, x3],
+  "stories": [{"tag": "ADOBE · AFTER EFFECTS", "head": "short headline", "dek": "one sentence",
+               "image": "img/2026-12-03/after-effects.jpg" (optional, repo-relative), "credit": "Adobe" (optional)}, x3],
   "caption": "full Instagram caption"
 }
 Writes social/01_cover.jpg ... 05_outro.jpg and social/post.json (mode "post"),
@@ -87,7 +88,29 @@ def cover(issue, date, summary):
     return im
 
 
-def story(n, num, tag, head, dek):
+def photo(im, path, credit):
+    """Full-width photo in the top area, faded into the background at the bottom."""
+    top, bot = 130, 590
+    p = Image.open(path).convert('RGB')
+    w, h = W, bot - top
+    sc = max(w / p.width, h / p.height)
+    p = p.resize((round(p.width * sc), round(p.height * sc)), Image.LANCZOS)
+    x0, y0 = (p.width - w) // 2, (p.height - h) // 2
+    p = p.crop((x0, y0, x0 + w, y0 + h))
+    fade = Image.new('L', (w, h), 255)
+    fd = ImageDraw.Draw(fade)
+    for y in range(h - 140, h):
+        fd.line([(0, y), (w, y)], fill=round(255 * (h - y) / 140))
+    im.paste(Image.new('RGB', (w, h), BG), (0, top))
+    im.paste(p, (0, top), fade)
+    if credit:
+        d = ImageDraw.Draw(im); f = fnt('jetbrains-mono-400', 20); t = f'IMAGE: {credit.upper()}'
+        tw = d.textlength(t, font=f)
+        d.rectangle([W - M - tw - 16, top + 14, W - M + 4, top + 46], fill=(0, 0, 0))
+        d.text((W - M - tw - 6, top + 18), t, font=f, fill=SUB)
+
+
+def story(n, num, tag, head, dek, image=None, credit=''):
     # shrink headline, then body, until everything clears the footer
     for hs, bs in ((88, 36), (80, 36), (72, 34), (66, 32), (60, 30), (56, 28)):
         im, d = base(n)
@@ -96,7 +119,12 @@ def story(n, num, tag, head, dek):
         end = block(d, (M, y + 80), dek, bf, SUB, int(bs * 1.44), draw=False)
         if end <= FOOT_Y - 20:
             break
-    d.text((M - 10, 250), num, font=fnt('space-grotesk-700', 300), fill=(34, 34, 40))
+    img = ROOT / image if image else None
+    if img and img.exists():
+        photo(im, img, credit)
+        d = ImageDraw.Draw(im)
+    else:
+        d.text((M - 10, 250), num, font=fnt('space-grotesk-700', 300), fill=(34, 34, 40))
     mono = fnt('jetbrains-mono-700', 28)
     tw = d.textlength(tag, font=mono)
     d.rectangle([M, 620, M + tw + 36, 668], outline=ACC, width=3)
@@ -132,7 +160,7 @@ def main(spec_path):
     OUT.mkdir(exist_ok=True)
     ims = [cover(s['issue'], s['date'], s['summary'])]
     for i, st in enumerate(s['stories']):
-        ims.append(story(i + 2, f'{i+1:02d}', st['tag'].upper(), st['head'], st['dek']))
+        ims.append(story(i + 2, f'{i+1:02d}', st['tag'].upper(), st['head'], st['dek'], st.get('image'), st.get('credit', '')))
     ims.append(outro(s['issue']))
     names = ['01_cover', '02_story', '03_story', '04_story', '05_outro']
     for n, im in zip(names, ims):

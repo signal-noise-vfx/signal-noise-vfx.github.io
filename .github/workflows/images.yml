@@ -1,0 +1,40 @@
+name: Fetch issue images
+
+on:
+  push:
+    branches: [main]
+    paths: ["issues/*.html"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: images
+  cancel-in-progress: false
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow
+      - name: Download banner images
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
+            FILES=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} -- 'issues/*.html' || true)
+          fi
+          python scripts/fetch_images.py $FILES
+      - name: Commit images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A img issues el index.html social/images.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Images: banner images"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
