@@ -7,6 +7,7 @@ Input (slides.json):
   "summary": "one or two sentences for the cover",
   "stories": [{"tag": "ADOBE · AFTER EFFECTS", "head": "short headline", "dek": "one sentence",
                "image": "img/2026-12-03/after-effects.jpg" (optional, repo-relative), "credit": "Adobe" (optional)}, x3],
+  "cover_images": ["img/..."] (optional, 1-3 paths; default: the stories' images in order),
   "caption": "full Instagram caption"
 }
 Writes social/01_cover.jpg ... 05_outro.jpg and social/post.json (mode "post"),
@@ -72,7 +73,65 @@ def footer(d, text):
     d.text((W - M - d.textlength('→', font=a), H - 104), '→', font=a, fill=ACC)
 
 
-def cover(issue, date, summary):
+def fit(path, w, h):
+    p = Image.open(ROOT / path).convert('RGB')
+    sc = max(w / p.width, h / p.height)
+    p = p.resize((round(p.width * sc), round(p.height * sc)), Image.LANCZOS)
+    x0, y0 = (p.width - w) // 2, (p.height - h) // 2
+    return p.crop((x0, y0, x0 + w, y0 + h))
+
+
+def photo_cover(issue, date, summary, images):
+    """Cover with the issue's pictures on top: 1 = full-width hero, 2 = side by side, 3 = one big + two stacked."""
+    im, d = base(1)
+    top, bot, g = 130, 740, 6
+    h = bot - top
+    if len(images) == 1:
+        im.paste(fit(images[0], W, h), (0, top))
+    elif len(images) == 2:
+        w = (W - g) // 2
+        for i, p in enumerate(images):
+            im.paste(fit(p, w, h), (i * (w + g), top))
+    else:
+        bw = round(W * 0.62); sw = W - bw - g; sh = (h - g) // 2
+        im.paste(fit(images[0], bw, h), (0, top))
+        im.paste(fit(images[1], sw, sh), (bw + g, top))
+        im.paste(fit(images[2], sw, h - sh - g), (bw + g, top + sh + g))
+    # fade the bottom of the pictures into the background
+    fade = Image.new('L', (W, 150), 0); fd = ImageDraw.Draw(fade)
+    for y in range(150):
+        fd.line([(0, y), (W, y)], fill=round(255 * y / 150))
+    im.paste(Image.new('RGB', (W, 150), BG), (0, bot - 150), fade)
+    # darken behind the issue number so it reads on any picture
+    shade = Image.new('L', (620, 300), 0); sd = ImageDraw.Draw(shade)
+    for x in range(620):
+        for y in range(0, 300, 2):
+            v = round(170 * (1 - x / 620) * min(1, y / 120))
+            sd.line([(x, y), (x, y + 1)], fill=v)
+    im.paste(Image.new('RGB', (620, 300), (0, 0, 0)), (0, bot - 300), shade)
+    d = ImageDraw.Draw(im)
+    # issue badge over the pictures
+    big = fnt('space-grotesk-700', 220)
+    d.text((M - 8 + 4, bot - 250 + 4), issue, font=big, fill=(0, 0, 0))
+    d.text((M - 8, bot - 250), issue, font=big, fill=FG)
+    d.rectangle([M, 772, M + 22, 794], fill=ACC)
+    d.text((M + 40, 766), f'ISSUE {issue}  ·  {date}', font=fnt('jetbrains-mono-700', 30), fill=FG)
+    hf = fnt('space-grotesk-700', 70)
+    d.text((M, 830), 'AI news for', font=hf, fill=FG)
+    d.text((M + d.textlength('AI news for ', font=hf), 830), 'VFX & promo', font=hf, fill=ACC)
+    for size in (36, 33, 30, 28):
+        f = fnt('inter-400', size)
+        if block(d, (M, 950), summary, f, SUB, int(size * 1.44), draw=False) <= FOOT_Y - 20:
+            break
+    block(d, (M, 950), summary, f, SUB, int(size * 1.44))
+    footer(d, 'SWIPE FOR THE HEADLINES')
+    return im
+
+
+def cover(issue, date, summary, images=()):
+    images = [p for p in images if (ROOT / p).exists()][:3]
+    if images:
+        return photo_cover(issue, date, summary, images)
     im, d = base(1)
     d.rectangle([M, 230, M + 22, 252], fill=ACC)
     d.text((M + 40, 224), f'ISSUE {issue}  ·  {date}', font=fnt('jetbrains-mono-700', 30), fill=FG)
@@ -158,7 +217,8 @@ def main(spec_path):
     s = json.loads(pathlib.Path(spec_path).read_text(encoding='utf-8'))
     assert len(s['stories']) == 3, 'exactly 3 stories'
     OUT.mkdir(exist_ok=True)
-    ims = [cover(s['issue'], s['date'], s['summary'])]
+    cov = s.get('cover_images') or [st['image'] for st in s['stories'] if st.get('image')]
+    ims = [cover(s['issue'], s['date'], s['summary'], cov)]
     for i, st in enumerate(s['stories']):
         ims.append(story(i + 2, f'{i+1:02d}', st['tag'].upper(), st['head'], st['dek'], st.get('image'), st.get('credit', '')))
     ims.append(outro(s['issue']))
