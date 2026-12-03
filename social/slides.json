@@ -1,7 +1,30 @@
-{"issue": "06", "date": "3 DEC 2026",
- "summary": "Maxon Plus brings AI 3D tools to Cinema 4D, Claude Projects runs parallel threads, and Claude Sonnet 4.5 is retired from the API.",
- "stories": [
-  {"tag": "MAXON · MAXON PLUS", "head": "AI models and textures inside C4D", "dek": "Credit-based base models, meshes and textures from $10 a month, via third-party AI providers."},
-  {"tag": "ANTHROPIC · PROJECTS", "head": "Claude Projects runs parallel threads", "dek": "A coordinator splits work into threads with shared context; beta on Team and Enterprise."},
-  {"tag": "ANTHROPIC · API", "head": "Claude Sonnet 4.5 is retired", "dek": "Old scripts and plugins calling it now fail; Sonnet 5.5 is the suggested swap."}],
- "caption": "Signal/Noise · Issue 06 📡\nA slow week for video tools, so a short issue with what matters.\n\n▸ Maxon Plus: AI base models, meshes and textures inside Cinema 4D and ZBrush\n▸ Claude Projects: a coordinator that runs parallel threads\n▸ Claude Sonnet 4.5 retired: update scripts and plugins that call it\n\nAlso inside: Claude Managed Agents on Amazon Bedrock\n🔗 Link in bio · English & Ελληνικά\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
+{
+  "issue": "06",
+  "date": "3 DEC 2026",
+  "summary": "Maxon Plus brings AI 3D tools to Cinema 4D, Claude Projects runs parallel threads, and Claude Sonnet 4.5 is retired from the API.",
+  "stories": [
+    {
+      "tag": "MAXON · MAXON PLUS",
+      "head": "AI models and textures inside C4D",
+      "dek": "Credit-based base models, meshes and textures from $10 a month, via third-party AI providers.",
+      "image": "img/2026-12-03/maxon-plus-1.jpg",
+      "credit": "Maxon"
+    },
+    {
+      "tag": "ANTHROPIC · PROJECTS",
+      "head": "Claude Projects runs parallel threads",
+      "dek": "A coordinator splits work into threads with shared context; beta on Team and Enterprise.",
+      "image": "img/2026-12-03/claude-projects-2.jpg",
+      "credit": "Anthropic"
+    },
+    {
+      "tag": "ANTHROPIC · API",
+      "head": "Claude Sonnet 4.5 is retired",
+      "dek": "Old scripts and plugins calling it now fail; Sonnet 5.5 is the suggested swap."
+    }
+  ],
+  "caption": "Signal/Noise · Issue 06 📡\nA slow week for video tools, so a short issue with what matters.\n\n▸ Maxon Plus: AI base models, meshes and textures inside Cinema 4D and ZBrush\n▸ Claude Projects: a coordinator that runs parallel threads\n▸ Claude Sonnet 4.5 retired: update scripts and plugins that call it\n\nAlso inside: Claude Managed Agents on Amazon Bedrock\n🔗 Link in bio · English & Ελληνικά\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects",
+  "cover_images": [
+    "img/2026-12-03/maxon-plus-1.jpg"
+  ]
+}

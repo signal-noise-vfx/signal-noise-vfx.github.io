@@ -1,0 +1,12 @@
+{
+  "mode": "post",
+  "issue": "06",
+  "caption": "Signal/Noise · Issue 06 📡\nA slow week for video tools, so a short issue with what matters.\n\n▸ Maxon Plus: AI base models, meshes and textures inside Cinema 4D and ZBrush\n▸ Claude Projects: a coordinator that runs parallel threads\n▸ Claude Sonnet 4.5 retired: update scripts and plugins that call it\n\nAlso inside: Claude Managed Agents on Amazon Bedrock\n🔗 Link in bio · English & Ελληνικά\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects",
+  "slides": [
+    "01_cover.jpg",
+    "02_story.jpg",
+    "03_story.jpg",
+    "04_story.jpg",
+    "05_outro.jpg"
+  ]
+}

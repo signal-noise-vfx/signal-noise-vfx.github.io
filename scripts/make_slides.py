@@ -129,7 +129,7 @@ def photo_cover(issue, date, summary, images):
 
 
 def cover(issue, date, summary, images=()):
-    images = [p for p in images if (ROOT / p).exists()][:3]
+    images = [p for p in images if (ROOT / p).exists()][:1]  # one hero photo on the cover
     if images:
         return photo_cover(issue, date, summary, images)
     im, d = base(1)
