@@ -7,7 +7,7 @@ so the site serves its own copy (no broken links later) and the Instagram slides
 
 Candidates, in order: the data-src URLs, then og:image / twitter:image / large <img> found on
 the data-page URLs. Banners without data-page fall back to the issue's source links whose
-address contains a word from the label or credit. Images under 600 px wide, or very tall or
+host name contains a word from the label or credit (so only the company's own site). Images under 600 px wide, or very tall or
 very wide ones, are skipped. Banners whose first data-src is already a local /img/ file are left alone.
 Writes social/images.json: {"<date>": {"<label>": "img/<date>/<slug>.jpg", ...}}.
 """
@@ -102,8 +102,9 @@ def process(en_path, mapping):
         cands = [u for u in src.split('|') if u]
         plist = [p for p in pages.split('|') if p]
         if not plist:
+            # only the company's own site: a label/credit word must appear in the source's host name
             words = {w for w in re.findall(r'[a-z0-9]{4,}', (label + ' ' + credit).lower())}
-            plist = [s for s in srcs if any(w in s.lower() for w in words)][:2]
+            plist = [s for s in srcs if any(w in (urlparse(s).hostname or '') for w in words)][:2]
         for p in plist:
             cands += page_images(p)
         for u in cands[:14]:
