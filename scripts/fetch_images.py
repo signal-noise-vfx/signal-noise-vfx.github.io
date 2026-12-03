@@ -2,14 +2,15 @@
 
 For every issue page (issues/*.html and el/issues/*.html), each banner
   <div class="banner" data-label=".." data-src="u1|u2" data-credit="C1|C2" data-page="p1|p2">
-gets its best image downloaded to img/<date>/<slug>.jpg, which is put first in data-src,
+gets up to 3 candidate images downloaded to img/<date>/<slug>-1..3.jpg. Candidate 1 is put first in data-src,
 so the site serves its own copy (no broken links later) and the Instagram slides can use it.
 
 Candidates, in order: the data-src URLs, then og:image / twitter:image / large <img> found on
 the data-page URLs. Banners without data-page fall back to the issue's source links whose
 host name contains a word from the label or credit (so only the company's own site). Images under 600 px wide, or very tall or
 very wide ones, are skipped. Banners whose first data-src is already a local /img/ file are left alone.
-Writes social/images.json: {"<date>": {"<label>": "img/<date>/<slug>.jpg", ...}}.
+Also writes a contact sheet social/candidates/<date>.jpg so the choice can be checked and changed
+with scripts/pick_images.py. Writes social/images.json: {"<date>": {"<label>": "img/<date>/<slug>.jpg", ...}}.
 """
 import io, json, re, sys, pathlib, html
 from urllib.parse import urljoin, urlparse
@@ -84,6 +85,30 @@ def save(im, path):
     im.save(path, 'JPEG', quality=85, optimize=True)
 
 
+def contact_sheet(date, rows):
+    """social/candidates/<date>.jpg: one row per banner, its candidates numbered 1-3, for a quick visual check."""
+    from PIL import ImageDraw, ImageFont
+    fonts = ROOT / 'scripts' / 'fonts'
+    try:
+        f = ImageFont.truetype(str(fonts / 'jetbrains-mono-700.ttf'), 22)
+    except Exception:
+        f = ImageFont.load_default()
+    cw, ch, top = 420, 236, 40
+    sheet = Image.new('RGB', (cw * 3, (ch + top) * len(rows)), (30, 30, 34))
+    d = ImageDraw.Draw(sheet)
+    for r, (label, rels) in enumerate(rows):
+        y = r * (ch + top)
+        d.text((10, y + 8), label, font=f, fill=(255, 255, 255))
+        for i, rel in enumerate(rels):
+            im = Image.open(ROOT / rel).convert('RGB'); im.thumbnail((cw - 10, ch - 6))
+            sheet.paste(im, (i * cw + 5, y + top))
+            d.rectangle([i * cw + 5, y + top, i * cw + 41, y + top + 32], fill=(255, 60, 60))
+            d.text((i * cw + 14, y + top + 3), str(i + 1), font=f, fill=(255, 255, 255))
+    out = ROOT / 'social' / 'candidates' / f'{date}.jpg'
+    out.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(out, 'JPEG', quality=80)
+
+
 def sources_of(text):
     m = re.search(r'<ul class="src">(.*?)</ul>', text, re.S)
     return re.findall(r'href="(https?://[^"]+)"', m.group(1)) if m else []
@@ -93,7 +118,7 @@ def process(en_path, mapping):
     date = en_path.stem
     text = en_path.read_text(encoding='utf-8')
     srcs = sources_of(text)
-    found = {}
+    found, sheet = {}, []
     for m in BANNER.finditer(text):
         a = m.group(1)
         label, src, credit, pages = ATTR(a, 'data-label'), ATTR(a, 'data-src'), ATTR(a, 'data-credit'), ATTR(a, 'data-page')
@@ -107,21 +132,30 @@ def process(en_path, mapping):
             plist = [s for s in srcs if any(w in (urlparse(s).hostname or '') for w in words)][:2]
         for p in plist:
             cands += page_images(p)
-        for u in cands[:14]:
+        got = []
+        for u in cands[:16]:
             im = fetch_ok(u)
             if im is None:
                 continue
-            rel = f'img/{date}/{slug(label)}.jpg'
+            sig = im.convert('L').resize((16, 9)).tobytes()
+            if any(sig == g[2] for g in got):
+                continue  # same picture at another address
+            n = len(got) + 1
+            rel = f'img/{date}/{slug(label)}-{n}.jpg'
             save(im, ROOT / rel)
             host = urlparse(u).hostname or ''
-            who = credit.split('|')[0] or host.replace('www.', '')
-            found[label] = (rel, who)
-            print(f'{date} · {label}: {u}')
-            break
+            got.append((rel, credit.split('|')[0] or host.replace('www.', ''), sig))
+            print(f'{date} · {label} #{n}: {u}')
+            if len(got) == 3:
+                break
+        if got:
+            found[label] = (got[0][0], got[0][1])
+            sheet.append((label, [g[0] for g in got]))
         else:
             print(f'{date} · {label}: no usable image')
     if not found:
         return
+    contact_sheet(date, sheet)
     mapping.setdefault(date, {}).update({k: v[0] for k, v in found.items()})
     targets = [en_path, ROOT / 'el' / 'issues' / en_path.name]
     if en_path.name == max(p.name for p in (ROOT / 'issues').glob('*.html')):
