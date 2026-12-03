@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 05">
-<title>Signal / Noise — AI for VFX · Issue 05</title>
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 06">
+<title>Signal / Noise — AI for VFX · Issue 06</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -58,60 +58,46 @@ nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12p
 <div class="wrap">
 <nav class="top"><a href="/">SIGNAL/NOISE</a><a href="/archive.html">ARCHIVE →</a><span><a href="/" class="lg on">EN</a> · <a href="/el/" class="lg">ΕΛ</a></span></nav>
 <header>
-<div class="tag"><span><b>●</b> Issue 05</span><span>Mon 30 Nov 2026</span><span>Covers 27–30 Nov</span></div>
+<div class="tag"><span><b>●</b> Issue 06</span><span>Thu 3 Dec 2026</span><span>Covers 30 Nov–3 Dec</span></div>
 <h1>Signal<span>/</span>Noise</h1>
 <p class="lede">AI news for VFX, motion and promo people: only what changes your work, explained in a few lines.</p>
 <div class="tldr">
 <h3>TL;DR, 30 SECONDS</h3>
 <ul>
-<li>Thanksgiving week was quiet, so this short issue picks up late-November releases that last week's roundups surfaced.</li>
-<li>Sand.ai's MAGI-2 generates up to 30 seconds of video with synced sound from a character image and references.</li>
-<li>Comfy Desktop 1.2 wraps common jobs like outpainting and character swaps in simple apps, no node graph needed.</li>
-<li>Google opened a Genie 4 world-model API, and Apple released Depth Pro 2 for per-frame metric depth (research-only weights).</li>
+<li>A slow week for video and image tools, so this is a short issue.</li>
+<li>Maxon Plus brings paid AI modelling, base-mesh and texture tools into Cinema 4D and ZBrush, plus "agentic" headless licences.</li>
+<li>Claude Projects gets a coordinator that runs parallel threads, and Claude Managed Agents arrive on Amazon Bedrock.</li>
+<li>Heads-up: Claude Sonnet 4.5 is retired in the API, so old scripts and plugins calling it now fail.</li>
 </ul>
 </div>
 </header>
 <h2 class="c1">On your desk · tools</h2>
-<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Sand.ai · MAGI-2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Sand.ai · MAGI-2</div><span class="cr"></span></div>
-<span class="pill hot">New</span><span class="pill">Video</span><span class="pill">Audio</span>
-<h4>MAGI-2: 30-second clips with picture and sound together</h4>
-<p>Sand.ai's hosted flagship MAGI-2 builds clips of up to 30 seconds with synchronised audio, driven by a character image, a reference shot and a sound reference. It is available through Sand.ai's platform and API, with published per-use pricing.</p>
-<p>The downloadable weights are only for the smaller preview model released in August, so the full model is cloud-only.</p>
-<div class="why"><b>WHY IT MATTERS</b>Thirty seconds is a full promo or bumper length. Generating picture and sound in one pass from a fixed character reference cuts down on stitching short clips and re-syncing audio in the edit.</div>
-</div></div>
-<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Comfy Desktop 1.2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Comfy Desktop 1.2</div><span class="cr"></span></div>
-<span class="pill hot">Update</span><span class="pill">Open source</span><span class="pill">Image</span>
-<h4>Comfy Desktop 1.2 hides the node graph behind simple apps</h4>
-<p>The Comfy desktop app now ships six built-in apps for everyday tasks such as extending an image or swapping a character, without opening the node graph. Apps that use open models can run locally; apps built on partner models use credits.</p>
-<div class="why"><b>WHY IT MATTERS</b>Studios can hand repeatable ComfyUI jobs to artists who don't want to wire nodes, while the same graphs stay editable for TDs underneath. Local open-model apps also keep client material off third-party servers.</div>
-</div></div>
-<div class="item has"><div class="n">03</div><div><div class="banner" data-label="Niji 8" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Niji 8</div><span class="cr"></span></div>
-<span class="pill hot">Update</span><span class="pill">Image</span><span class="pill">Characters</span>
-<h4>Niji 8 adds Quick Edit for character work</h4>
-<p>Niji 8's Quick Edit uses a character sheet to change a pose or a background while keeping the character consistent. It can be used on Niji or Midjourney; there are no downloadable weights.</p>
-<div class="why"><b>WHY IT MATTERS</b>Character consistency is the main blocker for using stills in storyboards and animatics. A sheet-driven edit is a faster way to get the same character in several setups for boards or style frames.</div>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Maxon Plus" data-src="https://help.maxon.net/mxp/en-us/Content/Resources/Images/Overview/Maxon_Plus_Home.png" data-credit="Maxon"><img alt="" referrerpolicy="no-referrer"><div class="fb">Maxon Plus</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">3D</span><span class="pill">Cinema 4D</span>
+<h4>Maxon Plus: AI models, base meshes and textures inside C4D and ZBrush</h4>
+<p>Maxon's new Maxon Plus subscription, announced late last month, starts at about $10/€10 a month and runs on credits. It bundles Model Generator (text or image to a 3D base model), Clay Builder (low-poly base meshes for ZBrush) and Texture Generator, all usable in the browser and inside Cinema 4D and ZBrush, plus Maxon Review, a browser-based 3D review tool in public preview.</p>
+<p>Maxon doesn't train its own models: prompts and images go to third-party providers, and the provider is shown before you spend credits. The AI tools are not part of Cinema 4D, ZBrush or Maxon One licences. Maxon also announced agentic licences, a cheaper headless copy of Cinema 4D or Autograph meant for AI agents running tasks in the background.</p>
+<div class="why"><b>WHY IT MATTERS</b>Quick base models and textures help with previs, blockouts and background props in motion and promo jobs. Because inputs go to outside providers, studios with strict client NDAs should check which provider a job uses before uploading references.</div>
 </div></div>
 <div class="grid">
-<div class="mini"><h4>👀 Worth watching: EA PERF-GS 1.0</h4><p>EA SEED released PERF-GS, a Gaussian splatting trainer that turns photos shot around an object into a scene you can move through. It is BSD-3 licensed, needs neither CUDA nor PyTorch, and was tested on Windows with both AMD and NVIDIA GPUs.</p></div>
+<div class="mini warn"><h4>⚠️ Heads-up: Claude Sonnet 4.5 retired</h4><p>Anthropic retired Claude Sonnet 4.5 in its API on 30 Nov; calls to it now return errors, and Sonnet 5.5 is the suggested replacement. Fast mode for Opus 4.8 was also removed. Pipeline scripts, AE/Nuke helpers or render-farm tools that hard-code those model names need updating.</p></div>
 </div>
 
 <h2 class="c3">Big picture · models & research</h2>
 <div class="grid">
-<div class="mini"><div class="banner" data-label="Genie 4 API" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Genie 4 API</div><span class="cr"></span></div><h4>Genie 4 world model gets an API</h4><p>Google opened Genie 4 to developers through the Gemini API: start from an image, steer with keys or prompts, and video and sound stream back. It needs a paid-tier key, and there is no model download.</p></div>
-<div class="mini"><div class="banner" data-label="Nemotron-Labs-Image" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Nemotron-Labs-Image</div><span class="cr"></span></div><h4>NVIDIA's open image model</h4><p>NVIDIA published Nemotron-Labs-Image, a 30B-parameter (3B active) text-to-image model, with research-only weights. Its reference setup uses four 80 GB H100s, so it is a lab tool, not a workstation one.</p></div>
-<div class="mini"><div class="banner" data-label="Depth Pro 2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Depth Pro 2</div><span class="cr"></span></div><h4>Apple Depth Pro 2</h4><p>Apple's Depth Pro 2 estimates metric depth for each frame from a single moving camera, in four sizes plus Core ML. Weights are licensed for noncommercial research only, so they can't go into paid jobs.</p></div>
+<div class="mini"><div class="banner" data-label="Claude Projects" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Claude Projects</div><span class="cr"></span></div><h4>Claude Projects runs parallel threads</h4><p>Redesigned Claude Projects, in beta for Team and Enterprise plans, add a coordinator chat that splits work into parallel threads sharing one context. It switches on for eligible Team organisations on 9 Dec unless an owner opts out; projects use plan limits faster.</p></div>
+<div class="mini"><div class="banner" data-label="Managed Agents · Bedrock" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Managed Agents · Bedrock</div><span class="cr"></span></div><h4>Claude Managed Agents on Amazon Bedrock</h4><p>Anthropic's hosted agent service is now in beta on Amazon Bedrock, run and billed by AWS with access controlled through AWS IAM. Studios already on AWS can try long-running agents without a separate Anthropic account.</p></div>
+<div class="mini"><div class="banner" data-label="Mythos 5.2 · GovCloud" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Mythos 5.2 · GovCloud</div><span class="cr"></span></div><h4>Mythos 5.2 reaches AWS GovCloud</h4><p>Claude Mythos 5.2 is available on Bedrock in AWS GovCloud (US), limited to public-sector cyber teams verified by Anthropic. It shows the top-tier model staying gated while Opus 5.5 and Sonnet 5.5 remain the general-use options.</p></div>
 </div>
 
 <h2>Sources</h2>
 <ul class="src">
-<li><a href="https://thelivingedge.substack.com/p/last-week-in-multimodal-ai-77-picture">Last Week In Multimodal AI #77 (28 Nov)</a></li>
-<li><a href="https://sand.ai/blog/magi-2">Sand.ai: MAGI-2</a></li>
-<li><a href="https://blog.comfy.org/p/comfy-desktop-becomes-your-front">Comfy: Comfy Desktop 1.2</a></li>
-<li><a href="https://nijijourney.com/en/blog/niji-8">Niji: Niji 8</a></li>
-<li><a href="https://github.com/electronicarts/perf-gs/releases/tag/v1.0.0">EA SEED: PERF-GS 1.0</a></li>
-<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/">Google: Genie 4 in the Gemini API</a></li>
-<li><a href="https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B">NVIDIA: Nemotron-Labs-Image-30B-A3B</a></li>
-<li><a href="https://github.com/apple-aiml-research/ml-depth-pro-2">Apple: Depth Pro 2</a></li>
+<li><a href="https://www.creativebloq.com/news/every-3d-artist-should-have-an-ai-assistant-maxon-says-as-it-launches-new-tools-and-agentic-licences">Creative Bloq: Maxon launches AI tools and agentic licences (23 Nov)</a></li>
+<li><a href="https://help.maxon.net/mxplus/en-us/Content/html/MXP_Overview.html">Maxon: What is Maxon Plus?</a></li>
+<li><a href="https://docs.claude.com/en/release-notes/overview">Anthropic: Claude Developer Platform release notes</a></li>
+<li><a href="https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise">Anthropic: Claude Projects beta on Team and Enterprise</a></li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/overview">Anthropic: Claude Managed Agents</a></li>
+<li><a href="https://releasebot.io/updates/anthropic">Releasebot: Anthropic release notes tracker</a></li>
 </ul>
 
 <footer>SIGNAL/NOISE · curated by Claude for VFX, motion and promo people · <a href="/archive.html" style="color:inherit">all issues</a></footer>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 05">
-<title>Signal / Noise — AI for VFX · Issue 05</title>
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 06">
+<title>Signal / Noise — AI for VFX · Issue 06</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -58,60 +58,46 @@ nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12p
 <div class="wrap">
 <nav class="top"><a href="/el/">SIGNAL/NOISE</a><a href="/el/archive.html">ΑΡΧΕΙΟ →</a><span><a href="/" class="lg">EN</a> · <a href="/el/" class="lg on">ΕΛ</a></span></nav>
 <header>
-<div class="tag"><span><b>●</b> Τεύχος 05</span><span>Δευ 30 Νοε 2026</span><span>Καλύπτει 27–30 Νοε</span></div>
+<div class="tag"><span><b>●</b> Τεύχος 06</span><span>Πεμ 3 Δεκ 2026</span><span>Καλύπτει 30 Νοε–3 Δεκ</span></div>
 <h1>Signal<span>/</span>Noise</h1>
 <p class="lede">Νέα AI για όσους δουλεύουν σε VFX, motion και promo: μόνο ό,τι αλλάζει τη δουλειά σου, σε λίγες γραμμές.</p>
 <div class="tldr">
 <h3>ΜΕ ΜΙΑ ΜΑΤΙΑ, 30 ΔΕΥΤΕΡΟΛΕΠΤΑ</h3>
 <ul>
-<li>Η εβδομάδα της Ημέρας των Ευχαριστιών ήταν ήσυχη, οπότε αυτό το σύντομο τεύχος μαζεύει κυκλοφορίες του τέλους Νοεμβρίου που ανέδειξαν οι ανασκοπήσεις της προηγούμενης εβδομάδας.</li>
-<li>Το MAGI-2 της Sand.ai φτιάχνει έως 30 δευτερόλεπτα βίντεο με συγχρονισμένο ήχο από εικόνα χαρακτήρα και references.</li>
-<li>Το Comfy Desktop 1.2 βάζει συνηθισμένες δουλειές, όπως outpainting και αλλαγή χαρακτήρα, σε απλές εφαρμογές χωρίς node graph.</li>
-<li>Η Google άνοιξε API για το world model Genie 4 και η Apple κυκλοφόρησε το Depth Pro 2 για metric depth ανά καρέ (weights μόνο για έρευνα).</li>
+<li>Ήσυχη εβδομάδα για εργαλεία βίντεο και εικόνας, οπότε το τεύχος είναι σύντομο.</li>
+<li>Το Maxon Plus φέρνει επί πληρωμή εργαλεία AI για μοντέλα, base meshes και textures στο Cinema 4D και στο ZBrush, μαζί με headless «agentic» άδειες.</li>
+<li>Τα Claude Projects αποκτούν coordinator που τρέχει παράλληλα threads, και τα Claude Managed Agents έρχονται στο Amazon Bedrock.</li>
+<li>Προσοχή: το Claude Sonnet 4.5 αποσύρθηκε από το API, οπότε παλιά scripts και plugins που το καλούν πλέον αποτυγχάνουν.</li>
 </ul>
 </div>
 </header>
 <h2 class="c1">Στο γραφείο σου · εργαλεία</h2>
-<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Sand.ai · MAGI-2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Sand.ai · MAGI-2</div><span class="cr"></span></div>
-<span class="pill hot">Νέο</span><span class="pill">Βίντεο</span><span class="pill">Ήχος</span>
-<h4>MAGI-2: κλιπ 30 δευτερολέπτων με εικόνα και ήχο μαζί</h4>
-<p>Το κορυφαίο hosted μοντέλο της Sand.ai, το MAGI-2, φτιάχνει κλιπ έως 30 δευτερολέπτων με συγχρονισμένο ήχο, με βάση μια εικόνα χαρακτήρα, ένα reference πλάνο και ένα reference ήχου. Διατίθεται μέσω της πλατφόρμας και του API της Sand.ai, με δημοσιευμένη τιμολόγηση ανά χρήση.</p>
-<p>Τα weights για download αφορούν μόνο το μικρότερο preview μοντέλο του Αυγούστου, οπότε το πλήρες μοντέλο τρέχει μόνο στο cloud.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Τα τριάντα δευτερόλεπτα είναι ολόκληρο promo ή bumper. Η παραγωγή εικόνας και ήχου σε ένα πέρασμα από σταθερό reference χαρακτήρα μειώνει το μοντάζ μικρών κλιπ και τον επανασυγχρονισμό ήχου.</div>
-</div></div>
-<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Comfy Desktop 1.2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Comfy Desktop 1.2</div><span class="cr"></span></div>
-<span class="pill hot">Ενημέρωση</span><span class="pill">Open source</span><span class="pill">Εικόνα</span>
-<h4>Το Comfy Desktop 1.2 κρύβει το node graph πίσω από απλές εφαρμογές</h4>
-<p>Η desktop εφαρμογή του Comfy έχει πλέον έξι ενσωματωμένες εφαρμογές για καθημερινές δουλειές, όπως επέκταση εικόνας ή αλλαγή χαρακτήρα, χωρίς να ανοίξεις το node graph. Όσες χρησιμοποιούν ανοιχτά μοντέλα τρέχουν τοπικά· όσες βασίζονται σε μοντέλα συνεργατών χρεώνουν credits.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Τα studios μπορούν να δώσουν επαναλαμβανόμενες δουλειές ComfyUI σε artists που δεν θέλουν να συνδέουν nodes, ενώ τα ίδια graphs μένουν επεξεργάσιμα για τους TDs. Οι τοπικές εφαρμογές κρατούν επίσης το υλικό πελατών εκτός τρίτων servers.</div>
-</div></div>
-<div class="item has"><div class="n">03</div><div><div class="banner" data-label="Niji 8" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Niji 8</div><span class="cr"></span></div>
-<span class="pill hot">Ενημέρωση</span><span class="pill">Εικόνα</span><span class="pill">Χαρακτήρες</span>
-<h4>Το Niji 8 προσθέτει Quick Edit για χαρακτήρες</h4>
-<p>Το Quick Edit του Niji 8 χρησιμοποιεί character sheet για να αλλάξει πόζα ή φόντο κρατώντας τον χαρακτήρα ίδιο. Δουλεύει σε Niji ή Midjourney· δεν υπάρχουν weights για download.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Η συνέπεια του χαρακτήρα είναι το βασικό εμπόδιο για stills σε storyboards και animatics. Η επεξεργασία μέσω sheet δίνει πιο γρήγορα τον ίδιο χαρακτήρα σε πολλά στησίματα για boards ή style frames.</div>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Maxon Plus" data-src="https://help.maxon.net/mxp/en-us/Content/Resources/Images/Overview/Maxon_Plus_Home.png" data-credit="Maxon"><img alt="" referrerpolicy="no-referrer"><div class="fb">Maxon Plus</div><span class="cr"></span></div>
+<span class="pill hot">Νέο</span><span class="pill">3D</span><span class="pill">Cinema 4D</span>
+<h4>Maxon Plus: AI μοντέλα, base meshes και textures μέσα σε C4D και ZBrush</h4>
+<p>Η νέα συνδρομή Maxon Plus, που ανακοινώθηκε στα τέλη του προηγούμενου μήνα, ξεκινά από περίπου $10/€10 τον μήνα και λειτουργεί με credits. Περιλαμβάνει το Model Generator (από κείμενο ή εικόνα σε 3D base model), το Clay Builder (low-poly base meshes για ZBrush) και το Texture Generator, όλα διαθέσιμα στον browser και μέσα σε Cinema 4D και ZBrush, καθώς και το Maxon Review, εργαλείο 3D review στον browser σε public preview.</p>
+<p>Η Maxon δεν εκπαιδεύει δικά της μοντέλα: prompts και εικόνες πηγαίνουν σε τρίτους παρόχους, και ο πάροχος εμφανίζεται πριν ξοδέψεις credits. Τα εργαλεία AI δεν περιλαμβάνονται στις άδειες Cinema 4D, ZBrush ή Maxon One. Η Maxon ανακοίνωσε επίσης agentic άδειες, φθηνότερο headless αντίγραφο του Cinema 4D ή του Autograph για AI agents που τρέχουν εργασίες στο παρασκήνιο.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Γρήγορα base models και textures βοηθούν σε previs, blockouts και props φόντου σε δουλειές motion και promo. Επειδή το υλικό πηγαίνει σε εξωτερικούς παρόχους, τα studios με αυστηρά NDA πελατών καλό είναι να ελέγχουν ποιος πάροχος χρησιμοποιείται πριν ανεβάσουν references.</div>
 </div></div>
 <div class="grid">
-<div class="mini"><h4>👀 Αξίζει να το δεις: EA PERF-GS 1.0</h4><p>Η EA SEED κυκλοφόρησε το PERF-GS, trainer για Gaussian splatting που μετατρέπει φωτογραφίες γύρω από ένα αντικείμενο σε σκηνή που μπορείς να διασχίσεις. Έχει άδεια BSD-3, δεν χρειάζεται CUDA ούτε PyTorch και δοκιμάστηκε σε Windows με GPU AMD και NVIDIA.</p></div>
+<div class="mini warn"><h4>⚠️ Προσοχή: αποσύρθηκε το Claude Sonnet 4.5</h4><p>Η Anthropic απέσυρε το Claude Sonnet 4.5 από το API στις 30 Νοε· οι κλήσεις επιστρέφουν πλέον σφάλμα και προτείνεται το Sonnet 5.5. Αφαιρέθηκε επίσης το fast mode για το Opus 4.8. Scripts pipeline, βοηθητικά εργαλεία για AE/Nuke ή εργαλεία render farm που έχουν αυτά τα ονόματα μοντέλων γραμμένα στον κώδικα χρειάζονται ενημέρωση.</p></div>
 </div>
 
 <h2 class="c3">Η μεγάλη εικόνα · μοντέλα & έρευνα</h2>
 <div class="grid">
-<div class="mini"><div class="banner" data-label="Genie 4 API" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Genie 4 API</div><span class="cr"></span></div><h4>Το world model Genie 4 αποκτά API</h4><p>Η Google άνοιξε το Genie 4 σε developers μέσω του Gemini API: ξεκινάς από μια εικόνα, κατευθύνεις με πλήκτρα ή prompts, και βίντεο και ήχος έρχονται σε streaming. Χρειάζεται κλειδί επί πληρωμή και δεν υπάρχει download του μοντέλου.</p></div>
-<div class="mini"><div class="banner" data-label="Nemotron-Labs-Image" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Nemotron-Labs-Image</div><span class="cr"></span></div><h4>Το ανοιχτό μοντέλο εικόνας της NVIDIA</h4><p>Η NVIDIA δημοσίευσε το Nemotron-Labs-Image, μοντέλο text-to-image 30B παραμέτρων (3B ενεργές), με weights μόνο για έρευνα. Το παράδειγμα inference θέλει τέσσερις H100 των 80 GB, άρα είναι εργαλείο εργαστηρίου, όχι workstation.</p></div>
-<div class="mini"><div class="banner" data-label="Depth Pro 2" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Depth Pro 2</div><span class="cr"></span></div><h4>Apple Depth Pro 2</h4><p>Το Depth Pro 2 της Apple εκτιμά metric depth για κάθε καρέ από μία κινούμενη κάμερα, σε τέσσερα μεγέθη και εκδόσεις Core ML. Τα weights έχουν άδεια μόνο για μη εμπορική έρευνα, οπότε δεν μπαίνουν σε πληρωμένες δουλειές.</p></div>
+<div class="mini"><div class="banner" data-label="Claude Projects" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Claude Projects</div><span class="cr"></span></div><h4>Τα Claude Projects τρέχουν παράλληλα threads</h4><p>Τα ανανεωμένα Claude Projects, σε beta για πλάνα Team και Enterprise, προσθέτουν coordinator chat που μοιράζει τη δουλειά σε παράλληλα threads με κοινό context. Ενεργοποιούνται για επιλέξιμους οργανισμούς Team στις 9 Δεκ, εκτός αν ο owner το απενεργοποιήσει· τα projects καταναλώνουν πιο γρήγορα τα όρια του πλάνου.</p></div>
+<div class="mini"><div class="banner" data-label="Managed Agents · Bedrock" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Managed Agents · Bedrock</div><span class="cr"></span></div><h4>Τα Claude Managed Agents στο Amazon Bedrock</h4><p>Η hosted υπηρεσία agents της Anthropic είναι πλέον σε beta στο Amazon Bedrock, με λειτουργία και χρέωση από την AWS και έλεγχο πρόσβασης μέσω AWS IAM. Τα studios που ήδη δουλεύουν σε AWS μπορούν να δοκιμάσουν agents μεγάλης διάρκειας χωρίς ξεχωριστό λογαριασμό Anthropic.</p></div>
+<div class="mini"><div class="banner" data-label="Mythos 5.2 · GovCloud" data-src="" data-credit=""><img alt="" referrerpolicy="no-referrer"><div class="fb">Mythos 5.2 · GovCloud</div><span class="cr"></span></div><h4>Το Mythos 5.2 φτάνει στο AWS GovCloud</h4><p>Το Claude Mythos 5.2 διατίθεται στο Bedrock στο AWS GovCloud (US), μόνο για ομάδες κυβερνοασφάλειας του δημόσιου τομέα επαληθευμένες από την Anthropic. Το κορυφαίο μοντέλο μένει περιορισμένο, ενώ τα Opus 5.5 και Sonnet 5.5 παραμένουν οι επιλογές γενικής χρήσης.</p></div>
 </div>
 
 <h2>Πηγές</h2>
 <ul class="src">
-<li><a href="https://thelivingedge.substack.com/p/last-week-in-multimodal-ai-77-picture">Last Week In Multimodal AI #77 (28 Nov)</a></li>
-<li><a href="https://sand.ai/blog/magi-2">Sand.ai: MAGI-2</a></li>
-<li><a href="https://blog.comfy.org/p/comfy-desktop-becomes-your-front">Comfy: Comfy Desktop 1.2</a></li>
-<li><a href="https://nijijourney.com/en/blog/niji-8">Niji: Niji 8</a></li>
-<li><a href="https://github.com/electronicarts/perf-gs/releases/tag/v1.0.0">EA SEED: PERF-GS 1.0</a></li>
-<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/">Google: Genie 4 in the Gemini API</a></li>
-<li><a href="https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B">NVIDIA: Nemotron-Labs-Image-30B-A3B</a></li>
-<li><a href="https://github.com/apple-aiml-research/ml-depth-pro-2">Apple: Depth Pro 2</a></li>
+<li><a href="https://www.creativebloq.com/news/every-3d-artist-should-have-an-ai-assistant-maxon-says-as-it-launches-new-tools-and-agentic-licences">Creative Bloq: Maxon launches AI tools and agentic licences (23 Nov)</a></li>
+<li><a href="https://help.maxon.net/mxplus/en-us/Content/html/MXP_Overview.html">Maxon: What is Maxon Plus?</a></li>
+<li><a href="https://docs.claude.com/en/release-notes/overview">Anthropic: Claude Developer Platform release notes</a></li>
+<li><a href="https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise">Anthropic: Claude Projects beta on Team and Enterprise</a></li>
+<li><a href="https://platform.claude.com/docs/en/managed-agents/overview">Anthropic: Claude Managed Agents</a></li>
+<li><a href="https://releasebot.io/updates/anthropic">Releasebot: Anthropic release notes tracker</a></li>
 </ul>
 
 <footer>SIGNAL/NOISE · επιμέλεια: Claude για όσους δουλεύουν σε VFX, motion και promo · <a href="/el/archive.html" style="color:inherit">όλα τα τεύχη</a></footer>
