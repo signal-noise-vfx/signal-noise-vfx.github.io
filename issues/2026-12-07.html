@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 07">
+<title>Signal / Noise — AI for VFX · Issue 07</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0d10;--card:#15171c;--line:#262a32;--ink:#eef0f3;--dim:#9aa1ad;--red:#ff3b30;--amber:#ffb020;--cyan:#34d3ee;--violet:#a78bfa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+.bars{display:flex;height:8px}.bars i{flex:1}
+.bars i:nth-child(1){background:#fff}.bars i:nth-child(2){background:#ffe600}.bars i:nth-child(3){background:#00e5ff}.bars i:nth-child(4){background:#00e676}.bars i:nth-child(5){background:#ff00c8}.bars i:nth-child(6){background:var(--red)}.bars i:nth-child(7){background:#2962ff}
+header{padding:42px 0 28px;border-bottom:1px solid var(--line)}
+.tag{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap}
+.tag b{color:var(--red)}
+h1{font:700 clamp(44px,9vw,84px)/.92 'Space Grotesk',sans-serif;margin:14px 0 14px;letter-spacing:-.03em}
+h1 span{color:var(--red)}
+.lede{color:var(--dim);font-size:18px;max-width:620px;margin:0}
+.tldr{margin:28px 0 8px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:18px 20px}
+.tldr h3{margin:0 0 8px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--red)}
+.tldr ul{margin:0;padding-left:18px}.tldr li{margin:4px 0}
+h2{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;margin:44px 0 16px;display:flex;align-items:center;gap:12px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.c1{color:var(--amber)}.c2{color:var(--cyan)}.c3{color:var(--violet)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:36px;display:grid;grid-template-columns:52px 1fr;gap:16px}
+.n{font:700 30px/1 'Space Grotesk';color:#3a3f49}
+.item h4{margin:0 0 6px;font:700 20px/1.25 'Space Grotesk',sans-serif}
+.item p{margin:0 0 8px;color:#cfd3da}
+.why{font-size:14px;color:var(--ink);background:#1d2027;border-radius:8px;padding:8px 12px;margin-top:6px}
+.why b{color:var(--amber);font:600 11px 'JetBrains Mono',monospace;letter-spacing:.1em;margin-right:6px}
+.pill{display:inline-block;font:500 11px 'JetBrains Mono',monospace;padding:3px 8px;border-radius:99px;border:1px solid var(--line);color:var(--dim);margin-right:6px}
+.hot{border-color:var(--red);color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.mini h4{margin:0 0 6px;font:700 17px 'Space Grotesk'}
+.mini p{margin:0;color:#cfd3da;font-size:15px}
+.warn{border-color:#5a3b10;background:#1c160c}
+.src{font-size:13px;color:var(--dim)}.src a{color:var(--cyan);text-decoration:none}
+.src li{margin:3px 0}
+.banner{position:relative;height:230px;margin:-18px -20px 14px;border-radius:12px 12px 0 0;overflow:hidden;background:linear-gradient(120deg,#1d2027,#2a1015)}
+.banner img{width:100%;height:100%;object-fit:cover;display:none}.banner.ok img{display:block}.banner .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner .fb{position:absolute;inset:0;display:none;align-items:flex-end;padding:14px 18px;font:700 30px 'Space Grotesk';letter-spacing:-.02em;color:#fff;text-shadow:0 2px 18px #000}.banner.gen .fb{display:flex}
+
+.banner .cr:empty{display:none}.banner .cr{position:absolute;right:8px;bottom:6px;font:500 10px 'JetBrains Mono';color:#fff;background:#0009;padding:2px 6px;border-radius:4px}
+.item.has{grid-template-columns:1fr}.item.has .n{display:none}
+.mini .banner{height:120px;margin:-16px -18px 12px}
+nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12px 'JetBrains Mono';letter-spacing:.1em}nav.top a{color:var(--dim);text-decoration:none}
+.lg{color:var(--dim);text-decoration:none;padding:2px 4px}.lg.on{color:#fff;border-bottom:2px solid var(--red)}footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font:500 12px 'JetBrains Mono',monospace;color:var(--dim)}
+@media(max-width:520px){.item{grid-template-columns:1fr;gap:4px}.n{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="wrap">
+<nav class="top"><a href="/">SIGNAL/NOISE</a><a href="/archive.html">ARCHIVE →</a><span><a href="/issues/2026-12-07.html" class="lg on">EN</a> · <a href="/el/issues/2026-12-07.html" class="lg">ΕΛ</a></span></nav>
+<header>
+<div class="tag"><span><b>●</b> Issue 07</span><span>Mon 7 Dec 2026</span><span>Covers 1–7 Dec</span></div>
+<h1>Signal<span>/</span>Noise</h1>
+<p class="lede">AI news for VFX, motion and promo people: only what changes your work, explained in a few lines.</p>
+<div class="tldr">
+<h3>IN 30 SECONDS</h3>
+<ul>
+<li>ComfyUI 0.47 adds nodes for five-minute talking avatars, character swaps on a transparent background, and multi-voice audio.</li>
+<li>VEED Fabric H3 opens on an API: one photo plus audio becomes a lip-synced clip for $0.125 a second.</li>
+<li>Tencent’s Hy3D 3.6 3D generator is now a ComfyUI node, with textures up to 8K and PBR maps.</li>
+<li>Big picture: MiniMax M4 runs on Huawei chips, Qwen4 gets an Apache 2.0 open model, and Google speeds up live translation.</li>
+</ul>
+</div>
+</header>
+<h2 class="c1">On your desk · tools</h2>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="ComfyUI 0.47" data-page="https://docs.comfy.org/changelog|https://www.comfy.org/" data-src="" data-credit="ComfyUI"><img alt="" referrerpolicy="no-referrer"><div class="fb">ComfyUI 0.47</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">ComfyUI</span><span class="pill">Video & audio</span>
+<h4>ComfyUI 0.47 brings long avatars, character swaps and dubbing nodes</h4>
+<p>Two releases on 1 and 2 December added a batch of partner nodes, which run on outside paid services. ByteDance OmniHuman 2.0 lip-syncs a portrait to between 4 and 300 seconds of audio. Viggle Video Remix replaces the main person in a clip with a character image, and has a transparent-background variant. ByteDance Seed Audio 1.5 covers text-to-audio, video-to-audio, translation and stem separation, with up to six cloned voices and SRT subtitles.</p>
+<p>Among the local changes, Transfer Color gets a wavelet method, gaussian splat loading supports .spz v4, and Video Deflicker is fixed on Apple GPUs.</p>
+<div class="why"><b>WHY IT MATTERS</b>A character replacement that arrives without a background can go into a comp with less roto and keying. The audio node puts scratch dubs and stems in the same graph as the picture. Partner nodes send media to outside services, so check client terms first.</div>
+</div></div>
+<div class="item has"><div class="n">02</div><div><div class="banner" data-label="VEED Fabric H3" data-page="https://www.veed.io/newsroom/fabric-h3-is-now-live-veed-api|https://api.veed.io/" data-src="" data-credit="VEED"><img alt="" referrerpolicy="no-referrer"><div class="fb">VEED Fabric H3</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">Talking video</span><span class="pill">API</span>
+<h4>VEED Fabric H3 turns one photo and a voice track into a talking clip</h4>
+<p>VEED opened Fabric H3 to everyone on its API on 1 December. It takes a still and an audio file and returns a lip-synced MP4, with a text prompt to direct emotion, gestures, props and camera. VEED lists clips of up to 14 seconds at 768p for $0.125 a second, and says it works best with one person and a clearly visible face. ComfyUI added a Fabric H3 node the next day.</p>
+<div class="why"><b>WHY IT MATTERS</b>A 10-second presenter shot costs about $1.25, cheap enough for animatics, social cutdowns and language versions. At 768p it needs upscaling before broadcast, and anyone whose face or voice is used should give consent.</div>
+</div></div>
+<div class="item has"><div class="n">03</div><div><div class="banner" data-label="Tencent Hy3D 3.6" data-page="https://3d.hunyuan.tencent.com/|https://docs.comfy.org/changelog" data-src="" data-credit="Tencent"><img alt="" referrerpolicy="no-referrer"><div class="fb">Tencent Hy3D 3.6</div><span class="cr"></span></div>
+<span class="pill">3D</span><span class="pill">Textures</span><span class="pill">ComfyUI</span>
+<h4>Tencent’s Hy3D 3.6 lands in ComfyUI with textures up to 8K</h4>
+<p>Tencent launched Hy3D 3.6 on 27 November, with finer geometry and better PBR materials for characters, creatures, clothing and props. Since 1 December it has text-to-model and image-to-model nodes in ComfyUI (listed as Hunyuan3D 3.6), with 2K, 4K or 8K textures and PBR maps. Tencent’s own web service gives five free generations a day.</p>
+<div class="why"><b>WHY IT MATTERS</b>Concept art can become a textured prop for layout, previs or background set dressing in one graph. Plan on checking topology and UVs before anything goes near hero shots or rigging.</div>
+</div></div>
+<div class="grid">
+<div class="mini warn"><h4>⚠️ Heads-up: ComfyUI drops GPT Image 1.5</h4><p>ComfyUI 0.47.0 removes GPT Image 1.5 from its OpenAI nodes, leaving gpt-image-2. The legacy node also loses its transparent-background option, so saved graphs that relied on it for cut-out elements need a separate matting step.</p></div>
+<div class="mini"><div class="banner" data-label="HyperFlow" data-page="https://www.videorebirth.com/lp/hyperflow-flash|https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash" data-src="" data-credit="Video Rebirth"><img alt="" referrerpolicy="no-referrer"><div class="fb">HyperFlow</div><span class="cr"></span></div><h4>👀 Worth watching: HyperFlow at SIGGRAPH Asia</h4><p>Video Rebirth brought HyperFlow, its method for speeding up MiniMax-H3 video and audio generation, to SIGGRAPH Asia in Kuala Lumpur. The smaller Flash version makes a 5-second clip in about 92 seconds on an RTX 5090. Users in the EU, UK, US and South Korea need MiniMax’s authorization to use the weights.</p></div>
+</div>
+
+<h2 class="c3">Big picture · models & research</h2>
+<div class="grid">
+<div class="mini"><div class="banner" data-label="MiniMax M4" data-page="https://www.minimax.io/blog/m4" data-src="" data-credit="MiniMax"><img alt="" referrerpolicy="no-referrer"><div class="fb">MiniMax M4</div><span class="cr"></span></div><h4>MiniMax M4, built for Huawei chips</h4><p>MiniMax released M4 on 3 Dec, a 2.74-trillion-parameter model with a one-million-token context, designed for Huawei Ascend chips rather than NVIDIA. The API costs $0.80 per million input and $3.10 per million output tokens; open weights are promised within weeks. Speed claims are the company’s own.</p></div>
+<div class="mini"><div class="banner" data-label="Qwen4-35B" data-page="https://huggingface.co/blog/qwen4|https://huggingface.co/Qwen/Qwen4-35B-A3B" data-src="" data-credit="Qwen"><img alt="" referrerpolicy="no-referrer"><div class="fb">Qwen4-35B</div><span class="cr"></span></div><h4>Qwen4 opens a small multimodal model</h4><p>Alibaba’s Qwen team published Qwen4-35B-A3B as open weights under Apache 2.0, which allows commercial use. It reads text, images and video with a one-million-token context and activates only about 3.8B parameters per token. A candidate for logging and searching footage in-house.</p></div>
+<div class="mini"><div class="banner" data-label="Gemini 4 Live" data-page="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" data-src="" data-credit="Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Gemini 4 Live</div><span class="cr"></span></div><h4>Gemini 4 Live speeds up voice and translation</h4><p>Google launched two real-time audio models on 2 Dec. Gemini 4 Live starts replying over three times faster than its predecessor; Live Translate covers more than 70 languages and nearly halves the starting delay. Both are open to developers, and output carries a SynthID watermark.</p></div>
+</div>
+
+<h2>Sources</h2>
+<ul class="src">
+<li><a href="https://docs.comfy.org/changelog">ComfyUI: changelog</a></li>
+<li><a href="https://www.veed.io/newsroom/fabric-h3-is-now-live-veed-api">VEED: Fabric H3 is live on the API</a></li>
+<li><a href="https://technode.com/2026/11/27/tencent-launches-hy3d-3-6-for-professional-3d-asset-generation/">TechNode: Tencent launches Hy3D 3.6</a></li>
+<li><a href="https://www.animationxpress.com/latest-news/siggraph-asia-2026-opens-in-kuala-lumpur-putting-ai-animation-and-graphics-in-the-spotlight/">AnimationXpress: SIGGRAPH Asia 2026 opens</a></li>
+<li><a href="https://github.com/Video-Rebirth/hyperflow-h3-flash">Video Rebirth: HyperFlow H3 Flash</a></li>
+<li><a href="https://aiweekly.co/alerts/minimax-unveils-274t-m4-model-built-for-huawei-ascend-chips">AI Weekly: MiniMax M4</a></li>
+<li><a href="https://samonai.substack.com/p/ai-brief-december-4-2026">Sam on AI: brief, 4 Dec (Qwen4-35B-A3B)</a></li>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen: Qwen4-35B-A3B</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Google: Gemini 4 Live and Live Translate</a></li>
+</ul>
+
+<footer>SIGNAL/NOISE · curated by Claude for VFX, motion and promo people · <a href="/archive.html" style="color:inherit">all issues</a></footer>
+</div>
+<script src="/assets/sn.js"></script>
+</body>
+</html>
