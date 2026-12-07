@@ -1,0 +1,12 @@
+{
+  "mode": "post",
+  "issue": "07",
+  "caption": "Signal/Noise · Issue 07 📡\nTalking avatars, character swaps and 3D props, mostly inside ComfyUI.\n\n▸ ComfyUI 0.47: five-minute avatars, character swaps and dubbing nodes\n▸ VEED Fabric H3: one photo and a voice track become a lip-synced clip\n▸ Tencent Hy3D 3.6: 3D models with textures up to 8K, now in ComfyUI\n\nAlso inside: MiniMax M4 and Qwen4's open multimodal model\n🔗 Link in bio · English & Ελληνικά\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects",
+  "slides": [
+    "01_cover.jpg",
+    "02_story.jpg",
+    "03_story.jpg",
+    "04_story.jpg",
+    "05_outro.jpg"
+  ]
+}

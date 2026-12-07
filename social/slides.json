@@ -1,30 +1,28 @@
 {
-  "issue": "06",
-  "date": "3 DEC 2026",
-  "summary": "Maxon Plus brings AI 3D tools to Cinema 4D, Claude Projects runs parallel threads, and Claude Sonnet 4.5 is retired from the API.",
+  "issue": "07",
+  "date": "7 DEC 2026",
+  "summary": "ComfyUI adds long avatars and character swaps, VEED Fabric H3 makes photos talk, and Tencent's Hy3D 3.6 brings 8K textures.",
   "stories": [
     {
-      "tag": "MAXON · MAXON PLUS",
-      "head": "AI models and textures inside C4D",
-      "dek": "Credit-based base models, meshes and textures from $10 a month, via third-party AI providers.",
-      "image": "img/2026-12-03/maxon-plus-1.jpg",
-      "credit": "Maxon"
+      "tag": "COMFYUI · 0.47",
+      "head": "ComfyUI adds avatars and character swaps",
+      "dek": "New nodes for five-minute talking avatars, transparent-background swaps and dubbing.",
+      "image": "img/2026-12-07/comfyui-0-47-3.jpg",
+      "credit": "ComfyUI"
     },
     {
-      "tag": "ANTHROPIC · PROJECTS",
-      "head": "Claude Projects runs parallel threads",
-      "dek": "A coordinator splits work into threads with shared context; beta on Team and Enterprise.",
-      "image": "img/2026-12-03/claude-projects-2.jpg",
-      "credit": "Anthropic"
+      "tag": "VEED · FABRIC H3",
+      "head": "One photo plus a voice makes a clip",
+      "dek": "Lip-synced shots up to 14 seconds at 768p, for $0.125 a second on the API."
     },
     {
-      "tag": "ANTHROPIC · API",
-      "head": "Claude Sonnet 4.5 is retired",
-      "dek": "Old scripts and plugins calling it now fail; Sonnet 5.5 is the suggested swap."
+      "tag": "TENCENT · HY3D 3.6",
+      "head": "AI 3D models with textures up to 8K",
+      "dek": "Now a ComfyUI node: concept art to a textured PBR prop for previs and set dressing."
     }
   ],
-  "caption": "Signal/Noise · Issue 06 📡\nA slow week for video tools, so a short issue with what matters.\n\n▸ Maxon Plus: AI base models, meshes and textures inside Cinema 4D and ZBrush\n▸ Claude Projects: a coordinator that runs parallel threads\n▸ Claude Sonnet 4.5 retired: update scripts and plugins that call it\n\nAlso inside: Claude Managed Agents on Amazon Bedrock\n🔗 Link in bio · English & Ελληνικά\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects",
   "cover_images": [
-    "img/2026-12-03/maxon-plus-1.jpg"
-  ]
+    "img/2026-12-07/veed-fabric-h3-1.jpg"
+  ],
+  "caption": "Signal/Noise · Issue 07 📡\nTalking avatars, character swaps and 3D props, mostly inside ComfyUI.\n\n▸ ComfyUI 0.47: five-minute avatars, character swaps and dubbing nodes\n▸ VEED Fabric H3: one photo and a voice track become a lip-synced clip\n▸ Tencent Hy3D 3.6: 3D models with textures up to 8K, now in ComfyUI\n\nAlso inside: MiniMax M4 and Qwen4's open multimodal model\n🔗 Link in bio · English & Ελληνικά\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"
 }
