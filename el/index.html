@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 07">
-<title>Signal / Noise — AI for VFX · Issue 07</title>
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 08">
+<title>Signal / Noise — AI for VFX · Issue 08</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -53,67 +53,83 @@ nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12p
 @media(max-width:520px){.item{grid-template-columns:1fr;gap:4px}.n{font-size:22px}}
 </style>
 </head>
+
 <body>
 <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <div class="wrap">
 <nav class="top"><a href="/el/">SIGNAL/NOISE</a><a href="/el/archive.html">ΑΡΧΕΙΟ →</a><span><a href="/" class="lg">EN</a> · <a href="/el/" class="lg on">ΕΛ</a></span></nav>
 <header>
-<div class="tag"><span><b>●</b> Τεύχος 07</span><span>Δευ 7 Δεκ 2026</span><span>Καλύπτει 1–7 Δεκ</span></div>
+<div class="tag"><span><b>●</b> Τεύχος 08</span><span>Πέμ 10 Δεκ 2026</span><span>Καλύπτει 7–10 Δεκ</span></div>
 <h1>Signal<span>/</span>Noise</h1>
 <p class="lede">Νέα AI για όσους δουλεύουν σε VFX, motion και promo: μόνο ό,τι αλλάζει τη δουλειά σου, σε λίγες γραμμές.</p>
 <div class="tldr">
 <h3>ΜΕ ΜΙΑ ΜΑΤΙΑ, 30 ΔΕΥΤΕΡΟΛΕΠΤΑ</h3>
 <ul>
-<li>Το ComfyUI 0.47 προσθέτει nodes για talking avatars έως πέντε λεπτά, αντικατάσταση χαρακτήρα με διαφανές φόντο και ήχο με πολλές φωνές.</li>
-<li>Το VEED Fabric H3 ανοίγει σε API: μία φωτογραφία και ένα ηχητικό γίνονται κλιπ με lip-sync, με $0,125 το δευτερόλεπτο.</li>
-<li>Το Hy3D 3.6 της Tencent για παραγωγή 3D έγινε node στο ComfyUI, με textures έως 8K και PBR maps.</li>
-<li>Η μεγάλη εικόνα: το MiniMax M4 τρέχει σε chips της Huawei, το Qwen4 αποκτά ανοιχτό μοντέλο με Apache 2.0 και η Google επιταχύνει τη ζωντανή μετάφραση.</li>
+<li>Το Nano Banana 3 της Google επεξεργάζεται εικόνες ένα αντικείμενο τη φορά, τις χωρίζει σε layers και βγάζει διάφανο φόντο έως 8K.</li>
+<li>Το HappyWan της Alibaba φτιάχνει έως 45 δευτερόλεπτα βίντεο με ήχο σε ένα πέρασμα και είναι ήδη στο Runway και στο fal.</li>
+<li>Το Vidu S3 δημοσιεύει ανοιχτά weights για avatars και επεξεργασία βίντεο 1080p σε πραγματικό χρόνο· το ElevenLabs Flows αποκτά multitrack timeline.</li>
+<li>Μεγάλη εικόνα: η Meta ρίχνει την τιμή του Muse Ember 1.1, η Cohere ανοίγει το Transcribe 2 και η Microsoft ζητά νόμο για την ασφάλεια της AI.</li>
 </ul>
 </div>
 </header>
 <h2 class="c1">Στο γραφείο σου · εργαλεία</h2>
-<div class="item has"><div class="n">01</div><div><div class="banner" data-label="ComfyUI 0.47" data-page="https://docs.comfy.org/changelog|https://www.comfy.org/" data-src="/img/2026-12-07/comfyui-0-47-3.jpg" data-credit="ComfyUI|ComfyUI"><img alt="" referrerpolicy="no-referrer"><div class="fb">ComfyUI 0.47</div><span class="cr"></span></div>
-<span class="pill hot">Νέο</span><span class="pill">ComfyUI</span><span class="pill">Βίντεο & ήχος</span>
-<h4>ComfyUI 0.47: avatars διαρκείας, αντικατάσταση χαρακτήρα και nodes για μεταγλώττιση</h4>
-<p>Δύο εκδόσεις, την 1η και τη 2α Δεκεμβρίου, έφεραν μια σειρά από partner nodes, που τρέχουν σε εξωτερικές υπηρεσίες επί πληρωμή. Το OmniHuman 2.0 της ByteDance κάνει lip-sync ένα πορτρέτο με ήχο από 4 έως 300 δευτερόλεπτα. Το Viggle Video Remix αντικαθιστά το κύριο πρόσωπο ενός κλιπ με έναν χαρακτήρα από εικόνα, και έχει εκδοχή με διαφανές φόντο. Το Seed Audio 1.5 της ByteDance καλύπτει text-to-audio, video-to-audio, μετάφραση και διαχωρισμό σε stems, με έως έξι κλωνοποιημένες φωνές και υπότιτλους SRT.</p>
-<p>Στις τοπικές αλλαγές, το Transfer Color αποκτά μέθοδο wavelet, τα gaussian splats υποστηρίζουν .spz v4 και διορθώθηκε το Video Deflicker σε GPU της Apple.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Ένας χαρακτήρας που έρχεται χωρίς φόντο μπαίνει στο comp με λιγότερο roto και keying. Το node ήχου βάζει πρόχειρες μεταγλωττίσεις και stems στο ίδιο graph με την εικόνα. Τα partner nodes στέλνουν υλικό σε εξωτερικές υπηρεσίες, οπότε χρειάζεται πρώτα έλεγχος των όρων του πελάτη.</div>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Nano Banana 3" data-page="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" data-src="" data-credit="Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Nano Banana 3</div><span class="cr"></span></div>
+<span class="pill hot">Νέο</span><span class="pill">Google</span><span class="pill">Εικόνα</span>
+<h4>Το Nano Banana 3 φέρνει layers, διαφάνεια και 8K στο μοντέλο εικόνας της Google</h4>
+<p>Η Google κυκλοφόρησε το Nano Banana 3 στις 8 Δεκεμβρίου. Μπορεί να αλλάξει ένα μόνο αντικείμενο χωρίς να πειράξει το υπόλοιπο κάδρο, να χωρίσει μια εικόνα σε ξεχωριστά επεξεργάσιμα layers, να δώσει διάφανο φόντο και να αποδώσει έως 8K, με τιμές HEX για ακριβή έλεγχο χρώματος και καλύτερη συνέπεια σε διαδοχικές διορθώσεις.</p>
+<p>Διατίθεται στην εφαρμογή Gemini, στο Flow, στο AI Studio και στο Workspace, ενώ συνεργάτες όπως Adobe Firefly, Figma, ComfyUI, Magnific και Unreal Engine το προσθέτουν. Οι τιμές API που αναφέρονται διαφέρουν ανά πάροχο, οπότε ελέγξτε πριν τον προϋπολογισμό.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Ένα αποτέλεσμα σε layers και χωρίς φόντο μπαίνει πολύ πιο εύκολα στο AE ή στο Nuke από ένα επίπεδο καρέ: τα στοιχεία κινούνται, ξαναφωτίζονται ή αλλάζουν χωρίς roto. Ο έλεγχος HEX βοηθά να ταιριάξουν οι παλέτες brand στα promo γραφικά.</div>
 </div></div>
-<div class="item has"><div class="n">02</div><div><div class="banner" data-label="VEED Fabric H3" data-page="https://www.veed.io/newsroom/fabric-h3-is-now-live-veed-api|https://api.veed.io/" data-src="/img/2026-12-07/veed-fabric-h3-1.jpg" data-credit="VEED|VEED"><img alt="" referrerpolicy="no-referrer"><div class="fb">VEED Fabric H3</div><span class="cr"></span></div>
-<span class="pill hot">Νέο</span><span class="pill">Talking video</span><span class="pill">API</span>
-<h4>VEED Fabric H3: μία φωτογραφία και μια φωνή γίνονται κλιπ που μιλάει</h4>
-<p>Η VEED άνοιξε το Fabric H3 σε όλους μέσω του API της την 1η Δεκεμβρίου. Παίρνει μια εικόνα και ένα αρχείο ήχου και επιστρέφει MP4 με lip-sync, ενώ ένα prompt καθοδηγεί συναίσθημα, χειρονομίες, αντικείμενα και κάμερα. Η VEED δίνει κλιπ έως 14 δευτερόλεπτα σε 768p με $0,125 το δευτερόλεπτο, και λέει ότι δουλεύει καλύτερα με ένα άτομο και καθαρά ορατό πρόσωπο. Το ComfyUI πρόσθεσε node για το Fabric H3 την επόμενη μέρα.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Ένα πλάνο παρουσιαστή 10 δευτερολέπτων κοστίζει περίπου $1,25, αρκετά φθηνό για animatics, social cutdowns και γλωσσικές εκδοχές. Στα 768p χρειάζεται upscale πριν βγει στον αέρα, και όποιος δίνει πρόσωπο ή φωνή πρέπει να έχει συναινέσει.</div>
+<div class="item has"><div class="n">02</div><div><div class="banner" data-label="HappyWan" data-page="https://fal.ai/happy-wan|https://app.runwayml.com/" data-src="" data-credit="Alibaba"><img alt="" referrerpolicy="no-referrer"><div class="fb">HappyWan</div><span class="cr"></span></div>
+<span class="pill hot">Νέο</span><span class="pill">Alibaba</span><span class="pill">Βίντεο</span>
+<h4>Το HappyWan της Alibaba φτιάχνει κλιπ 45 δευτερολέπτων με ήχο σε ένα πέρασμα</h4>
+<p>Το HappyWan, που αναφέρεται και ως Wan 4.0, έγινε διαθέσιμο στις 7 Δεκεμβρίου μέσω fal και Runway. Παράγει από 2 έως 45 δευτερόλεπτα βίντεο με συγχρονισμένους διαλόγους και μουσική έως 1080p, σε αναλογίες από 21:9 έως 9:16, και δέχεται έως 70 references (εικόνες, κλιπ και ήχο). Μπορεί επίσης να επεξεργαστεί και να επεκτείνει υπάρχοντα κλιπ.</p>
+<p>Στο fal κοστίζει από $0,05 το δευτερόλεπτο στα 480p έως $0,20 στα 1080p, με μισή τιμή έως τις 14 Δεκεμβρίου. Υπάρχει επίσης στο Higgsfield, στο Magnific και στο Alibaba Cloud. Δεν έχει διευκρινιστεί αν τα weights είναι ανοιχτά.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Ένα take 45 δευτερολέπτων φτάνει για ολόκληρο social spot ή πρόχειρο animatic χωρίς ράψιμο. Κατά τις πρώτες κριτικές το Seedance 2.5 χειρίζεται ακόμη καλύτερα τις ακραίες κινήσεις κάμερας και τα μεγάλα κλιπ μπορεί να «γλιστρήσουν», οπότε χρειάζεται έλεγχος συνέχειας αντικειμένων.</div>
 </div></div>
-<div class="item has"><div class="n">03</div><div><div class="banner" data-label="Tencent Hy3D 3.6" data-page="https://3d.hunyuan.tencent.com/|https://docs.comfy.org/changelog" data-src="" data-credit="Tencent|Tencent|Tencent"><img alt="" referrerpolicy="no-referrer"><div class="fb">Tencent Hy3D 3.6</div><span class="cr"></span></div>
-<span class="pill">3D</span><span class="pill">Textures</span><span class="pill">ComfyUI</span>
-<h4>Το Hy3D 3.6 της Tencent έρχεται στο ComfyUI με textures έως 8K</h4>
-<p>Η Tencent παρουσίασε το Hy3D 3.6 στις 27 Νοεμβρίου, με πιο λεπτομερή γεωμετρία και καλύτερα υλικά PBR για χαρακτήρες, πλάσματα, ρούχα και props. Από την 1η Δεκεμβρίου έχει nodes text-to-model και image-to-model στο ComfyUI (ως Hunyuan3D 3.6), με textures 2K, 4K ή 8K και PBR maps. Η web υπηρεσία της Tencent δίνει πέντε δωρεάν δημιουργίες τη μέρα.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Ένα concept art μπορεί να γίνει prop με textures για layout, previs ή σκηνικό φόντου μέσα σε ένα graph. Topology και UVs θέλουν έλεγχο πριν από hero πλάνα ή rigging.</div>
+<div class="item has"><div class="n">03</div><div><div class="banner" data-label="Vidu S3" data-page="https://vidu.com/vidu-stream|https://huggingface.co/GensPI/Vidu-S3" data-src="" data-credit="Vidu"><img alt="" referrerpolicy="no-referrer"><div class="fb">Vidu S3</div><span class="cr"></span></div>
+<span class="pill">Ανοιχτά weights</span><span class="pill">Πραγματικός χρόνος</span><span class="pill">Avatars</span>
+<h4>Το Vidu S3 ανοίγει μοντέλα για avatars και επεξεργασία βίντεο σε πραγματικό χρόνο</h4>
+<p>Η ομάδα Vidu της Shengshu δημοσίευσε το Vidu S3 στις 7 Δεκεμβρίου, με weights στο Hugging Face και paper στο arXiv. Καλύπτει avatars που μιλούν και ερμηνεύουν σε πραγματικό χρόνο και επεξεργασία βίντεο με οδηγίες στα 1080p, το καθένα σε μεγάλη έκδοση mixture-of-experts και σε μικρότερη dense. Η Vidu λέει ότι τρέχει σε πραγματικό χρόνο σε περισσότερες από μία καταναλωτικές GPU.</p>
+<p>Τα weights διατίθενται με community άδεια και πολιτική αποδεκτής χρήσης. Σύμφωνα με δημοσιεύματα, η χρήση στις ΗΠΑ και σε ορισμένες άλλες αγορές απαιτεί γραπτή άδεια της εταιρείας· διαβάστε την άδεια πριν από δουλειά για πελάτη.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Avatars και διορθώσεις σε πραγματικό χρόνο φέρνουν το AI βίντεο από το «render και περίμενε» προς τη ζωντανή προεπισκόπηση: χρήσιμο για εικονικούς παρουσιαστές, previs και γρήγορα reviews με πελάτες. Τα studios μπορούν να το τρέξουν εσωτερικά, αν το επιτρέπει η άδεια.</div>
+</div></div>
+<div class="item has"><div class="n">04</div><div><div class="banner" data-label="ElevenLabs Flows" data-page="https://elevenlabs.io/flows|https://elevenlabs.io/blog/whats-new-in-flows" data-src="" data-credit="ElevenLabs"><img alt="" referrerpolicy="no-referrer"><div class="fb">ElevenLabs Flows</div><span class="cr"></span></div>
+<span class="pill">ElevenLabs</span><span class="pill">Ήχος & μοντάζ</span>
+<h4>Το ElevenLabs Flows αποκτά multitrack timeline και φωνές από εικόνα</h4>
+<p>Στις 7 Δεκεμβρίου η ElevenLabs πρόσθεσε ένα Studio node στο Flows, τον καμβά της με nodes: ένα multitrack timeline όπου εικόνα, φωνή, μουσική και εφέ κόβονται μαζί και εξάγονται, και που μπορεί να το στήσει και να το διορθώσει το Flows Agent. Το node Voice Design δημιουργεί πλέον φωνή και από εικόνα χαρακτήρα, όχι μόνο από περιγραφή.</p>
+<p>Το Flows είναι ακόμη σε alpha και περιλαμβάνεται σε όλα τα επί πληρωμή πακέτα, από $6 τον μήνα· κάθε παραγωγή καταναλώνει credits.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Πρόχειρο VO, μουσική και temp μοντάζ μπορούν πια να βρίσκονται στο ίδιο graph με τα παραγόμενα πλάνα, βολικό για animatics και pitch films. Το τελικό μοντάζ παραμένει δουλειά για κανονικό NLE.</div>
 </div></div>
 <div class="grid">
-<div class="mini warn"><h4>⚠️ Προσοχή: το ComfyUI αφαιρεί το GPT Image 1.5</h4><p>Το ComfyUI 0.47.0 αφαιρεί το GPT Image 1.5 από τα nodes της OpenAI και αφήνει το gpt-image-2. Το legacy node χάνει και την επιλογή διαφανούς φόντου, οπότε αποθηκευμένα graphs που τη χρησιμοποιούσαν για cut-out στοιχεία χρειάζονται ξεχωριστό βήμα matting.</p></div>
-<div class="mini"><div class="banner" data-label="HyperFlow" data-page="https://www.videorebirth.com/lp/hyperflow-flash|https://huggingface.co/VideoRebirthAI/hyperflow-h3-flash" data-src="" data-credit="Video Rebirth|Video Rebirth|Video Rebirth"><img alt="" referrerpolicy="no-referrer"><div class="fb">HyperFlow</div><span class="cr"></span></div><h4>👀 Αξίζει προσοχή: το HyperFlow στη SIGGRAPH Asia</h4><p>Η Video Rebirth έφερε στη SIGGRAPH Asia, στην Κουάλα Λουμπούρ, το HyperFlow, τη μέθοδό της για ταχύτερη παραγωγή βίντεο και ήχου με το MiniMax-H3. Η μικρότερη έκδοση Flash βγάζει κλιπ 5 δευτερολέπτων σε περίπου 92 δευτερόλεπτα σε RTX 5090. Χρήστες σε ΕΕ, Ηνωμένο Βασίλειο, ΗΠΑ και Νότια Κορέα χρειάζονται άδεια της MiniMax για τα weights.</p></div>
+<div class="mini warn"><h4>⚠️ Προσοχή: το InvokeAI 7 αλλάζει τη βάση δεδομένων</h4><p>Το InvokeAI 7.0 φέρνει νέο interface, autosave και υποστήριξη πολλών χρηστών, αλλά απαιτεί Python 3.12, ενεργοποιεί από προεπιλογή τη σύνδεση με λογαριασμό και μετατρέπει τη βάση δεδομένων ώστε η έκδοση 6 να μην μπορεί πια να τη διαβάσει. Κρατήστε αντίγραφο πριν την αναβάθμιση.</p></div>
+<div class="mini"><div class="banner" data-label="Unlimited-SVG" data-page="https://huggingface.co/baidu/Unlimited-SVG|https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer" data-src="" data-credit="Baidu"><img alt="" referrerpolicy="no-referrer"><div class="fb">Unlimited-SVG</div><span class="cr"></span></div><h4>👀 Αξίζει προσοχή: από εικόνα σε SVG και layers</h4><p>Δύο ανοιχτά μοντέλα από τις αρχές Δεκεμβρίου κινούνται στην ίδια κατεύθυνση με το Nano Banana 3. Το Unlimited-SVG της Baidu μετατρέπει εικόνα σε επεξεργάσιμο SVG (άδεια MIT) και το Ming-Image-0.2-Design-Layer της inclusionAI χωρίζει μια εικόνα σε διάφανα PNG layers. Το SVG περνά κατευθείαν στο AE ως shape layers.</p></div>
 </div>
 
 <h2 class="c3">Η μεγάλη εικόνα · μοντέλα & έρευνα</h2>
 <div class="grid">
-<div class="mini"><div class="banner" data-label="MiniMax M4" data-page="https://www.minimax.io/blog/m4" data-src="/img/2026-12-07/minimax-m4-1.jpg" data-credit="MiniMax|MiniMax"><img alt="" referrerpolicy="no-referrer"><div class="fb">MiniMax M4</div><span class="cr"></span></div><h4>MiniMax M4, φτιαγμένο για chips της Huawei</h4><p>Η MiniMax κυκλοφόρησε στις 3 Δεκ το M4, μοντέλο 2,74 τρισεκατομμυρίων παραμέτρων με context ενός εκατομμυρίου tokens, σχεδιασμένο για chips Huawei Ascend αντί για NVIDIA. Το API κοστίζει $0,80 ανά εκατομμύριο tokens εισόδου και $3,10 εξόδου· τα ανοιχτά weights αναμένονται σε λίγες εβδομάδες. Οι επιδόσεις ταχύτητας είναι στοιχεία της ίδιας της εταιρείας.</p></div>
-<div class="mini"><div class="banner" data-label="Qwen4-35B" data-page="https://huggingface.co/blog/qwen4|https://huggingface.co/Qwen/Qwen4-35B-A3B" data-src="" data-credit="Qwen|Qwen|Qwen"><img alt="" referrerpolicy="no-referrer"><div class="fb">Qwen4-35B</div><span class="cr"></span></div><h4>Μικρό ανοιχτό multimodal μοντέλο από το Qwen4</h4><p>Η ομάδα Qwen της Alibaba δημοσίευσε το Qwen4-35B-A3B με ανοιχτά weights και άδεια Apache 2.0, που επιτρέπει εμπορική χρήση. Διαβάζει κείμενο, εικόνες και βίντεο με context ενός εκατομμυρίου tokens και ενεργοποιεί μόνο περίπου 3,8 δισ. παραμέτρους ανά token. Υποψήφιο για καταγραφή και αναζήτηση υλικού εντός του studio.</p></div>
-<div class="mini"><div class="banner" data-label="Gemini 4 Live" data-page="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" data-src="" data-credit="Google|Google|Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Gemini 4 Live</div><span class="cr"></span></div><h4>Το Gemini 4 Live επιταχύνει φωνή και μετάφραση</h4><p>Η Google παρουσίασε στις 2 Δεκ δύο μοντέλα ήχου πραγματικού χρόνου. Το Gemini 4 Live αρχίζει να απαντά πάνω από τρεις φορές ταχύτερα από τον προκάτοχό του· το Live Translate καλύπτει πάνω από 70 γλώσσες και μειώνει σχεδόν στο μισό την αρχική καθυστέρηση. Και τα δύο είναι διαθέσιμα σε developers, και ο ήχος φέρει υδατογράφημα SynthID.</p></div>
+<div class="mini"><div class="banner" data-label="Muse Ember 1.1" data-page="https://ai.meta.com/" data-src="" data-credit="Meta"><img alt="" referrerpolicy="no-referrer"><div class="fb">Muse Ember 1.1</div><span class="cr"></span></div><h4>Meta Muse Ember 1.1, φθηνότερο και ταχύτερο</h4><p>Η Meta αναβάθμισε το μικρό πολυτροπικό μοντέλο συλλογισμού της έναν μήνα μετά την 1.0. Οι τιμές πέφτουν περίπου 30%, στα $0,07 ανά εκατομμύριο tokens εισόδου και $0,35 εξόδου, και η Meta λέει ότι μια τυπική εργασία κοστίζει περίπου τα μισά. Στοχεύει σε μεγάλο όγκο εργασιών από agents.</p></div>
+<div class="mini"><div class="banner" data-label="Cohere Transcribe 2" data-page="https://cohere.com/blog/transcribe-2" data-src="" data-credit="Cohere"><img alt="" referrerpolicy="no-referrer"><div class="fb">Cohere Transcribe 2</div><span class="cr"></span></div><h4>Η Cohere ανοίγει το Transcribe 2</h4><p>Η Cohere κυκλοφόρησε στις 7 Δεκ το Transcribe 2 και μια μικρότερη έκδοση Nano ως ανοιχτά weights με άδεια Apache 2.0. Καλύπτουν 14 γλώσσες με timestamps ανά λέξη· η Cohere αναφέρει ποσοστό λάθους 4,39% στα αγγλικά. Υποψήφιο για τοπικές απομαγνητοφωνήσεις και υπότιτλους.</p></div>
+<div class="mini"><div class="banner" data-label="Microsoft AI safety" data-page="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" data-src="" data-credit="Microsoft"><img alt="" referrerpolicy="no-referrer"><div class="fb">Microsoft AI safety</div><span class="cr"></span></div><h4>Η Microsoft ζητά νόμο για την ασφάλεια της AI</h4><p>Στις 8 Δεκ η Microsoft δημοσίευσε κείμενο που ζητά από το Κογκρέσο των ΗΠΑ διακομματική νομοθεσία για την ασφάλεια της AI στο πρώτο εξάμηνο του 2027, με κρατικό έλεγχο των frontier μοντέλων και δυνατότητα να σταματούν κυκλοφορίες, καθώς και κανόνες «γνώρισε τον πελάτη σου» για τους παρόχους cloud.</p></div>
 </div>
 
 <h2>Πηγές</h2>
 <ul class="src">
-<li><a href="https://docs.comfy.org/changelog">ComfyUI: changelog</a></li>
-<li><a href="https://www.veed.io/newsroom/fabric-h3-is-now-live-veed-api">VEED: Fabric H3 is live on the API</a></li>
-<li><a href="https://technode.com/2026/11/27/tencent-launches-hy3d-3-6-for-professional-3d-asset-generation/">TechNode: Tencent launches Hy3D 3.6</a></li>
-<li><a href="https://www.animationxpress.com/latest-news/siggraph-asia-2026-opens-in-kuala-lumpur-putting-ai-animation-and-graphics-in-the-spotlight/">AnimationXpress: SIGGRAPH Asia 2026 opens</a></li>
-<li><a href="https://github.com/Video-Rebirth/hyperflow-h3-flash">Video Rebirth: HyperFlow H3 Flash</a></li>
-<li><a href="https://aiweekly.co/alerts/minimax-unveils-274t-m4-model-built-for-huawei-ascend-chips">AI Weekly: MiniMax M4</a></li>
-<li><a href="https://samonai.substack.com/p/ai-brief-december-4-2026">Sam on AI: brief, 4 Dec (Qwen4-35B-A3B)</a></li>
-<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen: Qwen4-35B-A3B</a></li>
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Google: Gemini 4 Live and Live Translate</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google: Nano Banana 3</a></li>
+<li><a href="https://journalarta.com/en/2026/12/09/ai-news-december-9-2026/">Journal Arta: AI news, 9 Δεκ</a></li>
+<li><a href="https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal">The Next Web: HappyWan, βίντεο 45 δευτερολέπτων</a></li>
+<li><a href="https://alphasignal.ai/news/alibaba-s-happywan-hits-runway-generating-45-second-videos-in-one-pass">AlphaSignal: HappyWan στο Runway</a></li>
+<li><a href="https://huggingface.co/GensPI/Vidu-S3">Vidu: Vidu S3 στο Hugging Face</a></li>
+<li><a href="https://arxiv.org/abs/2612.05429">arXiv: paper του Vidu S3</a></li>
+<li><a href="https://cryptobriefing.com/vidu-s3-video-models-usage-restrictions/">Crypto Briefing: περιορισμοί χρήσης Vidu S3</a></li>
+<li><a href="https://elevenlabs.io/blog/whats-new-in-flows">ElevenLabs: τι νέο υπάρχει στο Flows</a></li>
+<li><a href="https://invoke.ai/releases/version/invokeai-7-0-0/">Invoke: InvokeAI 7.0.0</a></li>
+<li><a href="https://www.kombitz.com/2026/12/05/ai-image-video-model-news-roundup-december-5-2026/">Kombitz: σύνοψη εικόνας & βίντεο, 5 Δεκ</a></li>
+<li><a href="https://huggingface.co/baidu/Unlimited-SVG">Baidu: Unlimited-SVG</a></li>
+<li><a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer">inclusionAI: Ming-Image-0.2-Design-Layer</a></li>
+<li><a href="https://dailyai.report/archive/2026-12-09">Daily AI Report: 9 Δεκ (Muse Ember 1.1)</a></li>
+<li><a href="https://cohere.com/blog/transcribe-2">Cohere: Transcribe 2</a></li>
+<li><a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft: AI safety can’t wait</a></li>
 </ul>
 
 <footer>SIGNAL/NOISE · επιμέλεια: Claude για όσους δουλεύουν σε VFX, motion και promo · <a href="/el/archive.html" style="color:inherit">όλα τα τεύχη</a></footer>

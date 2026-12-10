@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 08">
+<title>Signal / Noise — AI for VFX · Issue 08</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0d10;--card:#15171c;--line:#262a32;--ink:#eef0f3;--dim:#9aa1ad;--red:#ff3b30;--amber:#ffb020;--cyan:#34d3ee;--violet:#a78bfa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+.bars{display:flex;height:8px}.bars i{flex:1}
+.bars i:nth-child(1){background:#fff}.bars i:nth-child(2){background:#ffe600}.bars i:nth-child(3){background:#00e5ff}.bars i:nth-child(4){background:#00e676}.bars i:nth-child(5){background:#ff00c8}.bars i:nth-child(6){background:var(--red)}.bars i:nth-child(7){background:#2962ff}
+header{padding:42px 0 28px;border-bottom:1px solid var(--line)}
+.tag{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap}
+.tag b{color:var(--red)}
+h1{font:700 clamp(44px,9vw,84px)/.92 'Space Grotesk',sans-serif;margin:14px 0 14px;letter-spacing:-.03em}
+h1 span{color:var(--red)}
+.lede{color:var(--dim);font-size:18px;max-width:620px;margin:0}
+.tldr{margin:28px 0 8px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:18px 20px}
+.tldr h3{margin:0 0 8px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--red)}
+.tldr ul{margin:0;padding-left:18px}.tldr li{margin:4px 0}
+h2{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;margin:44px 0 16px;display:flex;align-items:center;gap:12px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.c1{color:var(--amber)}.c2{color:var(--cyan)}.c3{color:var(--violet)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:36px;display:grid;grid-template-columns:52px 1fr;gap:16px}
+.n{font:700 30px/1 'Space Grotesk';color:#3a3f49}
+.item h4{margin:0 0 6px;font:700 20px/1.25 'Space Grotesk',sans-serif}
+.item p{margin:0 0 8px;color:#cfd3da}
+.why{font-size:14px;color:var(--ink);background:#1d2027;border-radius:8px;padding:8px 12px;margin-top:6px}
+.why b{color:var(--amber);font:600 11px 'JetBrains Mono',monospace;letter-spacing:.1em;margin-right:6px}
+.pill{display:inline-block;font:500 11px 'JetBrains Mono',monospace;padding:3px 8px;border-radius:99px;border:1px solid var(--line);color:var(--dim);margin-right:6px}
+.hot{border-color:var(--red);color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.mini h4{margin:0 0 6px;font:700 17px 'Space Grotesk'}
+.mini p{margin:0;color:#cfd3da;font-size:15px}
+.warn{border-color:#5a3b10;background:#1c160c}
+.src{font-size:13px;color:var(--dim)}.src a{color:var(--cyan);text-decoration:none}
+.src li{margin:3px 0}
+.banner{position:relative;height:230px;margin:-18px -20px 14px;border-radius:12px 12px 0 0;overflow:hidden;background:linear-gradient(120deg,#1d2027,#2a1015)}
+.banner img{width:100%;height:100%;object-fit:cover;display:none}.banner.ok img{display:block}.banner .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner .fb{position:absolute;inset:0;display:none;align-items:flex-end;padding:14px 18px;font:700 30px 'Space Grotesk';letter-spacing:-.02em;color:#fff;text-shadow:0 2px 18px #000}.banner.gen .fb{display:flex}
+
+.banner .cr:empty{display:none}.banner .cr{position:absolute;right:8px;bottom:6px;font:500 10px 'JetBrains Mono';color:#fff;background:#0009;padding:2px 6px;border-radius:4px}
+.item.has{grid-template-columns:1fr}.item.has .n{display:none}
+.mini .banner{height:120px;margin:-16px -18px 12px}
+nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12px 'JetBrains Mono';letter-spacing:.1em}nav.top a{color:var(--dim);text-decoration:none}
+.lg{color:var(--dim);text-decoration:none;padding:2px 4px}.lg.on{color:#fff;border-bottom:2px solid var(--red)}footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font:500 12px 'JetBrains Mono',monospace;color:var(--dim)}
+@media(max-width:520px){.item{grid-template-columns:1fr;gap:4px}.n{font-size:22px}}
+</style>
+</head>
+
+<body>
+<div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="wrap">
+<nav class="top"><a href="/">SIGNAL/NOISE</a><a href="/archive.html">ARCHIVE →</a><span><a href="/issues/2026-12-10.html" class="lg on">EN</a> · <a href="/el/issues/2026-12-10.html" class="lg">ΕΛ</a></span></nav>
+<header>
+<div class="tag"><span><b>●</b> Issue 08</span><span>Thu 10 Dec 2026</span><span>Covers 7–10 Dec</span></div>
+<h1>Signal<span>/</span>Noise</h1>
+<p class="lede">AI news for VFX, motion and promo people: only what changes your work, explained in a few lines.</p>
+<div class="tldr">
+<h3>IN 30 SECONDS</h3>
+<ul>
+<li>Google’s Nano Banana 3 edits images one object at a time, splits them into layers and outputs transparent backgrounds up to 8K.</li>
+<li>Alibaba’s HappyWan makes up to 45 seconds of video with sound in one pass, and is already on Runway and fal.</li>
+<li>Vidu S3 publishes open weights for real-time 1080p avatars and video editing; ElevenLabs Flows gains a multitrack timeline.</li>
+<li>Big picture: Meta cuts the price of Muse Ember 1.1, Cohere opens Transcribe 2, and Microsoft asks Congress for an AI safety law.</li>
+</ul>
+</div>
+</header>
+<h2 class="c1">On your desk · tools</h2>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Nano Banana 3" data-page="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" data-src="" data-credit="Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Nano Banana 3</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">Google</span><span class="pill">Image</span>
+<h4>Nano Banana 3 brings layers, transparency and 8K to Google’s image model</h4>
+<p>Google released Nano Banana 3 on 8 December. It can change a single object without disturbing the rest of the frame, split a picture into separate editable layers, return transparent backgrounds and render up to 8K, with HEX values for exact colour control and better consistency across several rounds of edits.</p>
+<p>It is rolling out across the Gemini app, Flow, AI Studio and Workspace, and partners including Adobe Firefly, Figma, ComfyUI, Magnific and Unreal Engine are adding it. Reported API prices vary by host, so check before budgeting.</p>
+<div class="why"><b>WHY IT MATTERS</b>Layered, cut-out output is far easier to bring into AE or Nuke than a flat frame: elements can be animated, re-lit or swapped without roto. HEX control helps match brand palettes for promo graphics.</div>
+</div></div>
+<div class="item has"><div class="n">02</div><div><div class="banner" data-label="HappyWan" data-page="https://fal.ai/happy-wan|https://app.runwayml.com/" data-src="" data-credit="Alibaba"><img alt="" referrerpolicy="no-referrer"><div class="fb">HappyWan</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">Alibaba</span><span class="pill">Video</span>
+<h4>Alibaba’s HappyWan makes 45-second clips with sound in one pass</h4>
+<p>HappyWan, also referred to as Wan 4.0, went public on 7 December via fal and Runway. It generates 2 to 45 seconds of video with synced dialogue and music at up to 1080p, in aspect ratios from 21:9 to 9:16, and accepts up to 70 references (images, clips and audio). It also edits and extends existing clips.</p>
+<p>On fal it costs $0.05 a second at 480p up to $0.20 at 1080p, half price until 14 December. It is also listed on Higgsfield, Magnific and Alibaba Cloud. Whether the weights are open has not been stated.</p>
+<div class="why"><b>WHY IT MATTERS</b>A 45-second take is long enough for a full social spot or a rough animatic without stitching. Reviewers say Seedance 2.5 still handles extreme camera moves better, and long clips can drift, so plan for checks on object continuity.</div>
+</div></div>
+<div class="item has"><div class="n">03</div><div><div class="banner" data-label="Vidu S3" data-page="https://vidu.com/vidu-stream|https://huggingface.co/GensPI/Vidu-S3" data-src="" data-credit="Vidu"><img alt="" referrerpolicy="no-referrer"><div class="fb">Vidu S3</div><span class="cr"></span></div>
+<span class="pill">Open weights</span><span class="pill">Real-time</span><span class="pill">Avatars</span>
+<h4>Vidu S3 opens real-time avatar and video-editing models</h4>
+<p>Shengshu’s Vidu team published Vidu S3 on 7 December, with weights on Hugging Face and a paper on arXiv. It covers real-time talking and performing avatars and instruction-based video editing at 1080p, each in a large mixture-of-experts version and a smaller dense version. Vidu says it runs in real time across several consumer GPUs.</p>
+<p>The weights ship under a community licence with an acceptable-use policy. Reports say use in the US and some other markets needs written permission from the company; read the licence before any client work.</p>
+<div class="why"><b>WHY IT MATTERS</b>Real-time avatars and edits move AI video from render-and-wait toward live preview: useful for virtual presenters, previs and quick client reviews. Studios can run it in-house, licence permitting.</div>
+</div></div>
+<div class="item has"><div class="n">04</div><div><div class="banner" data-label="ElevenLabs Flows" data-page="https://elevenlabs.io/flows|https://elevenlabs.io/blog/whats-new-in-flows" data-src="" data-credit="ElevenLabs"><img alt="" referrerpolicy="no-referrer"><div class="fb">ElevenLabs Flows</div><span class="cr"></span></div>
+<span class="pill">ElevenLabs</span><span class="pill">Audio & edit</span>
+<h4>ElevenLabs Flows gets a multitrack timeline and voices from an image</h4>
+<p>On 7 December ElevenLabs added a Studio node to Flows, its node-based canvas: a multitrack timeline where picture, voice, music and effects can be cut together and exported, and which the Flows Agent can build and edit for you. A Voice Design node can now create a voice from a character image as well as from a text description.</p>
+<p>Flows is still in alpha and is included in all paid plans, from $6 a month; every generation spends credits.</p>
+<div class="why"><b>WHY IT MATTERS</b>Scratch VO, music and temp edits can now sit in one graph next to the generated visuals, handy for animatics and pitch films. Final picture still belongs in a proper NLE.</div>
+</div></div>
+<div class="grid">
+<div class="mini warn"><h4>⚠️ Heads-up: InvokeAI 7 changes its database</h4><p>InvokeAI 7.0 brings a redesigned interface, autosave and multi-user support, but needs Python 3.12, turns account sign-in on by default and migrates the database so version 6 can no longer read it. Back up before upgrading.</p></div>
+<div class="mini"><div class="banner" data-label="Unlimited-SVG" data-page="https://huggingface.co/baidu/Unlimited-SVG|https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer" data-src="" data-credit="Baidu"><img alt="" referrerpolicy="no-referrer"><div class="fb">Unlimited-SVG</div><span class="cr"></span></div><h4>👀 Worth watching: images to SVG and layers</h4><p>Two open models from early December point the same way as Nano Banana 3. Baidu’s Unlimited-SVG turns an image into editable SVG (MIT licence), and inclusionAI’s Ming-Image-0.2-Design-Layer splits an image into transparent PNG layers. You can export SVG straight into AE as shape layers.</p></div>
+</div>
+
+<h2 class="c3">Big picture · models & research</h2>
+<div class="grid">
+<div class="mini"><div class="banner" data-label="Muse Ember 1.1" data-page="https://ai.meta.com/" data-src="" data-credit="Meta"><img alt="" referrerpolicy="no-referrer"><div class="fb">Muse Ember 1.1</div><span class="cr"></span></div><h4>Meta Muse Ember 1.1, cheaper and faster</h4><p>Meta updated its small multimodal reasoning model a month after 1.0. List prices drop about 30% to $0.07 per million input and $0.35 per million output tokens, and Meta says a typical task costs about half as much. It is aimed at high-volume work run by agents.</p></div>
+<div class="mini"><div class="banner" data-label="Cohere Transcribe 2" data-page="https://cohere.com/blog/transcribe-2" data-src="" data-credit="Cohere"><img alt="" referrerpolicy="no-referrer"><div class="fb">Cohere Transcribe 2</div><span class="cr"></span></div><h4>Cohere opens Transcribe 2</h4><p>Cohere released Transcribe 2 and a smaller Nano version on 7 Dec as open weights under Apache 2.0. Both cover 14 languages with word-level timestamps; Cohere reports a 4.39% word error rate on English tests. A candidate for local transcripts and subtitles.</p></div>
+<div class="mini"><div class="banner" data-label="Microsoft AI safety" data-page="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" data-src="" data-credit="Microsoft"><img alt="" referrerpolicy="no-referrer"><div class="fb">Microsoft AI safety</div><span class="cr"></span></div><h4>Microsoft asks for an AI safety law</h4><p>On 8 Dec Microsoft published a white paper asking the US Congress to pass bipartisan AI safety legislation in the first half of 2027, including government testing of frontier models with the power to halt releases and know-your-customer rules for cloud providers.</p></div>
+</div>
+
+<h2>Sources</h2>
+<ul class="src">
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google: Nano Banana 3</a></li>
+<li><a href="https://journalarta.com/en/2026/12/09/ai-news-december-9-2026/">Journal Arta: AI news, 9 Dec</a></li>
+<li><a href="https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal">The Next Web: HappyWan makes 45-second videos</a></li>
+<li><a href="https://alphasignal.ai/news/alibaba-s-happywan-hits-runway-generating-45-second-videos-in-one-pass">AlphaSignal: HappyWan on Runway</a></li>
+<li><a href="https://huggingface.co/GensPI/Vidu-S3">Vidu: Vidu S3 on Hugging Face</a></li>
+<li><a href="https://arxiv.org/abs/2612.05429">arXiv: Vidu S3 paper</a></li>
+<li><a href="https://cryptobriefing.com/vidu-s3-video-models-usage-restrictions/">Crypto Briefing: Vidu S3 usage restrictions</a></li>
+<li><a href="https://elevenlabs.io/blog/whats-new-in-flows">ElevenLabs: what’s new in Flows</a></li>
+<li><a href="https://invoke.ai/releases/version/invokeai-7-0-0/">Invoke: InvokeAI 7.0.0</a></li>
+<li><a href="https://www.kombitz.com/2026/12/05/ai-image-video-model-news-roundup-december-5-2026/">Kombitz: image & video roundup, 5 Dec</a></li>
+<li><a href="https://huggingface.co/baidu/Unlimited-SVG">Baidu: Unlimited-SVG</a></li>
+<li><a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer">inclusionAI: Ming-Image-0.2-Design-Layer</a></li>
+<li><a href="https://dailyai.report/archive/2026-12-09">Daily AI Report: 9 Dec (Muse Ember 1.1)</a></li>
+<li><a href="https://cohere.com/blog/transcribe-2">Cohere: Transcribe 2</a></li>
+<li><a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft: AI safety can’t wait</a></li>
+</ul>
+
+<footer>SIGNAL/NOISE · curated by Claude for VFX, motion and promo people · <a href="/archive.html" style="color:inherit">all issues</a></footer>
+</div>
+<script src="/assets/sn.js"></script>
+</body>
+</html>
