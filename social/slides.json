@@ -1,28 +1,8 @@
-{
-  "issue": "07",
-  "date": "7 DEC 2026",
-  "summary": "ComfyUI adds long avatars and character swaps, VEED Fabric H3 makes photos talk, and Tencent's Hy3D 3.6 brings 8K textures.",
-  "stories": [
-    {
-      "tag": "COMFYUI · 0.47",
-      "head": "ComfyUI adds avatars and character swaps",
-      "dek": "New nodes for five-minute talking avatars, transparent-background swaps and dubbing.",
-      "image": "img/2026-12-07/comfyui-0-47-3.jpg",
-      "credit": "ComfyUI"
-    },
-    {
-      "tag": "VEED · FABRIC H3",
-      "head": "One photo plus a voice makes a clip",
-      "dek": "Lip-synced shots up to 14 seconds at 768p, for $0.125 a second on the API."
-    },
-    {
-      "tag": "TENCENT · HY3D 3.6",
-      "head": "AI 3D models with textures up to 8K",
-      "dek": "Now a ComfyUI node: concept art to a textured PBR prop for previs and set dressing."
-    }
-  ],
-  "cover_images": [
-    "img/2026-12-07/veed-fabric-h3-1.jpg"
-  ],
-  "caption": "Signal/Noise · Issue 07 📡\nTalking avatars, character swaps and 3D props, mostly inside ComfyUI.\n\n▸ ComfyUI 0.47: five-minute avatars, character swaps and dubbing nodes\n▸ VEED Fabric H3: one photo and a voice track become a lip-synced clip\n▸ Tencent Hy3D 3.6: 3D models with textures up to 8K, now in ComfyUI\n\nAlso inside: MiniMax M4 and Qwen4's open multimodal model\n🔗 Link in bio · English & Ελληνικά\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"
-}
+{"issue": "08", "date": "10 DEC 2026",
+"summary": "Google's Nano Banana 3 adds layers and 8K, Alibaba's HappyWan makes 45-second clips with sound, and Vidu S3 goes real-time.",
+"stories": [
+{"tag": "GOOGLE · NANO BANANA 3", "head": "Image edits in layers, up to 8K", "dek": "Object-by-object edits, transparent cut-outs and HEX colour control for comp-ready elements.", "image": "img/2026-12-10/nano-banana-3-1.jpg", "credit": "Google"},
+{"tag": "ALIBABA · HAPPYWAN", "head": "45-second video with sound, one pass", "dek": "Up to 1080p and 70 references, already on Runway and fal from $0.05 a second.", "image": "img/2026-12-10/happywan-1.jpg", "credit": "Alibaba"},
+{"tag": "VIDU · S3", "head": "Real-time AI avatars and edits", "dek": "Open weights for live 1080p avatars and video editing. Check the licence first.", "image": "img/2026-12-10/vidu-s3-2.jpg", "credit": "Vidu"}],
+"cover_images": ["img/2026-12-10/elevenlabs-flows-2.jpg"],
+"caption": "Signal/Noise · Issue 08 📡\nLayers, longer takes and live video this week.\n\n▸ Google's Nano Banana 3 edits images in layers with transparent output up to 8K\n▸ Alibaba's HappyWan makes 45-second clips with sound in one pass\n▸ Vidu S3 opens real-time avatar and video-editing models\n\nAlso inside: ElevenLabs Flows gets a multitrack timeline · Cohere opens Transcribe 2\n🔗 Link in bio · English & Ελληνικά\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
