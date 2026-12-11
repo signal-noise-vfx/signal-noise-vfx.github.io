@@ -65,10 +65,10 @@ def block(d, xy, text, font, fill, lh, draw=True):
     return y
 
 
-def footer(d, text):
+def footer(d, text, color=None):
     mono = fnt('jetbrains-mono-400', 24)
     d.line([(M, FOOT_Y), (W - M, FOOT_Y)], fill=(40, 40, 46), width=2)
-    d.text((M, H - 100), text, font=mono, fill=DIM)
+    d.text((M, H - 100), text, font=mono, fill=color or DIM)
     a = fnt('DejaVuSans-Bold', 30)
     d.text((W - M - d.textlength('→', font=a), H - 104), '→', font=a, fill=ACC)
 
@@ -124,7 +124,7 @@ def photo_cover(issue, date, summary, images):
         if block(d, (M, 950), summary, f, SUB, int(size * 1.44), draw=False) <= FOOT_Y - 20:
             break
     block(d, (M, 950), summary, f, SUB, int(size * 1.44))
-    footer(d, 'SWIPE FOR THE HEADLINES')
+    footer(d, 'AI-GENERATED · MAY CONTAIN MISTAKES', (255, 176, 32))
     return im
 
 
@@ -143,7 +143,7 @@ def cover(issue, date, summary, images=()):
         if block(d, (M, 975), summary, f, SUB, int(size * 1.44), draw=False) <= FOOT_Y - 20:
             break
     block(d, (M, 975), summary, f, SUB, int(size * 1.44))
-    footer(d, 'SWIPE FOR THE HEADLINES')
+    footer(d, 'AI-GENERATED · MAY CONTAIN MISTAKES', (255, 176, 32))
     return im
 
 
