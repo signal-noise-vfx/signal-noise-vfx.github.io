@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 09">
+<title>Signal / Noise — AI for VFX · Issue 09</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0d10;--card:#15171c;--line:#262a32;--ink:#eef0f3;--dim:#9aa1ad;--red:#ff3b30;--amber:#ffb020;--cyan:#34d3ee;--violet:#a78bfa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px 60px}
+.bars{display:flex;height:8px}.bars i{flex:1}
+.bars i:nth-child(1){background:#fff}.bars i:nth-child(2){background:#ffe600}.bars i:nth-child(3){background:#00e5ff}.bars i:nth-child(4){background:#00e676}.bars i:nth-child(5){background:#ff00c8}.bars i:nth-child(6){background:var(--red)}.bars i:nth-child(7){background:#2962ff}
+header{padding:42px 0 28px;border-bottom:1px solid var(--line)}
+.tag{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap}
+.tag b{color:var(--red)}
+h1{font:700 clamp(44px,9vw,84px)/.92 'Space Grotesk',sans-serif;margin:14px 0 14px;letter-spacing:-.03em}
+h1 span{color:var(--red)}
+.lede{color:var(--dim);font-size:18px;max-width:620px;margin:0}
+.tldr{margin:28px 0 8px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:18px 20px}
+.tldr h3{margin:0 0 8px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--red)}
+.tldr ul{margin:0;padding-left:18px}.tldr li{margin:4px 0}
+h2{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;margin:44px 0 16px;display:flex;align-items:center;gap:12px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.c1{color:var(--amber)}.c2{color:var(--cyan)}.c3{color:var(--violet)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:36px;display:grid;grid-template-columns:52px 1fr;gap:16px}
+.n{font:700 30px/1 'Space Grotesk';color:#3a3f49}
+.item h4{margin:0 0 6px;font:700 20px/1.25 'Space Grotesk',sans-serif}
+.item p{margin:0 0 8px;color:#cfd3da}
+.why{font-size:14px;color:var(--ink);background:#1d2027;border-radius:8px;padding:8px 12px;margin-top:6px}
+.why b{color:var(--amber);font:600 11px 'JetBrains Mono',monospace;letter-spacing:.1em;margin-right:6px}
+.pill{display:inline-block;font:500 11px 'JetBrains Mono',monospace;padding:3px 8px;border-radius:99px;border:1px solid var(--line);color:var(--dim);margin-right:6px}
+.hot{border-color:var(--red);color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.mini h4{margin:0 0 6px;font:700 17px 'Space Grotesk'}
+.mini p{margin:0;color:#cfd3da;font-size:15px}
+.warn{border-color:#5a3b10;background:#1c160c}
+.src{font-size:13px;color:var(--dim)}.src a{color:var(--cyan);text-decoration:none}
+.src li{margin:3px 0}
+.banner{position:relative;height:230px;margin:-18px -20px 14px;border-radius:12px 12px 0 0;overflow:hidden;background:linear-gradient(120deg,#1d2027,#2a1015)}
+.banner img{width:100%;height:100%;object-fit:cover;display:none}.banner.ok img{display:block}.banner .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner .fb{position:absolute;inset:0;display:none;align-items:flex-end;padding:14px 18px;font:700 30px 'Space Grotesk';letter-spacing:-.02em;color:#fff;text-shadow:0 2px 18px #000}.banner.gen .fb{display:flex}
+
+.banner .cr:empty{display:none}.banner .cr{position:absolute;right:8px;bottom:6px;font:500 10px 'JetBrains Mono';color:#fff;background:#0009;padding:2px 6px;border-radius:4px}
+.item.has{grid-template-columns:1fr}.item.has .n{display:none}
+.mini .banner{height:120px;margin:-16px -18px 12px}
+nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12px 'JetBrains Mono';letter-spacing:.1em}nav.top a{color:var(--dim);text-decoration:none}
+.lg{color:var(--dim);text-decoration:none;padding:2px 4px}.lg.on{color:#fff;border-bottom:2px solid var(--red)}.ainote{margin:44px 0 0;background:#1c160c;border:1px solid #5a3b10;border-left:4px solid var(--amber);border-radius:10px;padding:16px 20px;font-size:15px;color:#e6dcc8}.ainote b{display:block;margin-bottom:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--amber)}.ainote p{margin:0}.ailine{margin:14px 0 0;font:500 14px 'JetBrains Mono',monospace;color:var(--amber)}.ailine a{color:var(--amber)}footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font:500 12px 'JetBrains Mono',monospace;color:var(--dim)}
+@media(max-width:520px){.item{grid-template-columns:1fr;gap:4px}.n{font-size:22px}}
+</style>
+</head>
+
+<body>
+<div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="wrap">
+<nav class="top"><a href="/el/">SIGNAL/NOISE</a><a href="/el/archive.html">ΑΡΧΕΙΟ →</a><span><a href="/issues/2026-12-14.html" class="lg">EN</a> · <a href="/el/issues/2026-12-14.html" class="lg on">ΕΛ</a></span></nav>
+<header>
+<div class="tag"><span><b>●</b> Τεύχος 09</span><span>Δευ 14 Δεκ 2026</span><span>Καλύπτει 9–14 Δεκ</span></div>
+<h1>Signal<span>/</span>Noise</h1>
+<p class="lede">Νέα AI για όσους δουλεύουν σε VFX, motion και promo: μόνο ό,τι αλλάζει τη δουλειά σου, σε λίγες γραμμές.</p>
+<p class="ailine">🤖 Γραμμένο και δημοσιευμένο από AI, μπορεί να περιέχει λάθη. <a href="#sources">Πηγές στο τέλος.</a></p>
+<div class="tldr">
+<h3>ΜΕ ΜΙΑ ΜΑΤΙΑ, 30 ΔΕΥΤΕΡΟΛΕΠΤΑ</h3>
+<ul>
+<li>Το FLUX 3.1 Video της Black Forest Labs συνδυάζει έως 8 αναφορές (εικόνες, κλιπ, ήχο) σε ένα κλιπ με ήχο, στη μισή τιμή έως τις 23 Δεκεμβρίου.</li>
+<li>Το Midjourney V9 είναι το νέο προεπιλεγμένο: ζωντανή προεπισκόπηση καθώς γράφεις, πολύ μεγαλύτερα prompts, Thinking mode και upscaler στα 4.096 px.</li>
+<li>Το SynthID Detector της Google διαβάζει πλέον και C2PA Content Credentials, και το Verify AI API είναι γενικά διαθέσιμο για εικόνες.</li>
+<li>Μεγάλη εικόνα: η Google βγάζει το Gemini Transcribe 1, η Meta συνδέει το Muse με την Adobe και άλλα εργαλεία, και το Ηνωμένο Βασίλειο δημοσιεύει προσχέδια προτύπων ασφάλειας AI.</li>
+</ul>
+</div>
+</header>
+<h2 class="c1">Στο γραφείο σου · εργαλεία</h2>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="FLUX 3.1 Video" data-page="https://bfl.ai/blog/flux-3-1-video" data-src="" data-credit="Black Forest Labs"><img alt="" referrerpolicy="no-referrer"><div class="fb">FLUX 3.1 Video</div><span class="cr"></span></div>
+<span class="pill hot">Νέο</span><span class="pill">Black Forest Labs</span><span class="pill">Βίντεο</span>
+<h4>Το FLUX 3.1 Video φτιάχνει κλιπ από έως οκτώ αναφορές</h4>
+<p>Η Black Forest Labs παρουσίασε το FLUX 3.1 Video στις 9–10 Δεκεμβρίου. Είναι μοντέλο reference-to-video: ένα αίτημα μπορεί να συνδυάσει στατικές εικόνες, κλιπ και ηχογραφήσεις, έως οκτώ συνολικά, και επιστρέφει σύντομο κλιπ με συγχρονισμένο ήχο. Μια έκδοση Quality και μια Fast πήραν τις δύο πρώτες θέσεις σε δύο κατατάξεις multi-reference του Design Arena.</p>
+<p>Σύμφωνα με δημοσιεύματα, ένα κλιπ 5 δευτερολέπτων στα 720p από δύο αναφορές βγαίνει σε περίπου 28 δευτερόλεπτα· η BFL λέει ότι τα μικρότερα κλιπ με μία έως τρεις αναφορές δουλεύουν καλύτερα. Χρεώνεται ανά δευτερόλεπτο εξόδου, με έκπτωση 50% έως τις 23 Δεκεμβρίου, και οι επιχειρήσεις μπορούν να πάρουν άδεια για τα weights για ιδιωτικό fine-tuning και εγκατάσταση in-house.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Ο συνδυασμός ενός still προϊόντος, μιας αναφοράς κίνησης και μιας μουσικής σε ένα αίτημα μοιάζει πολύ με το πώς δίνονται τα briefs για promo και social spots. Τα weights με άδεια μετράνε για studios που δεν μπορούν να στείλουν υλικό πελατών σε δημόσιο API.</div>
+</div></div>
+<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Midjourney V9" data-page="https://www.midjourney.com/updates|https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version" data-src="" data-credit="Midjourney"><img alt="" referrerpolicy="no-referrer"><div class="fb">Midjourney V9</div><span class="cr"></span></div>
+<span class="pill hot">Νέο</span><span class="pill">Midjourney</span><span class="pill">Εικόνα</span>
+<h4>Το Midjourney V9 φέρνει ζωντανή προεπισκόπηση, Thinking mode και upscaler 4K</h4>
+<p>Η Midjourney έκανε το V9 προεπιλεγμένο μοντέλο εικόνας στις 9 Δεκεμβρίου. Η προεπισκόπηση ανανεώνεται ζωντανά στη γραμμή του prompt καθώς γράφεις, τα prompts μπορούν να είναι περίπου τέσσερις φορές μεγαλύτερα από το V8.2, και ένα νέο Thinking mode αφιερώνει περισσότερη προσπάθεια σε σύνθετα αιτήματα. Ένας upscaler στα 4.096 pixel αντικαθιστά τις παλιές επιλογές 2K.</p>
+<p>Το V8.2 παραμένει διαθέσιμο. Μια παγίδα: η επεξεργασία μιας εικόνας V9 προς το παρόν δίνει αποτέλεσμα V8.2, οπότε τα επεξεργασμένα καρέ μπορεί να μην ταιριάζουν με το ύφος του αρχικού.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Η ζωντανή προεπισκόπηση επιταχύνει πολύ το look-dev και τα mood boards, και η έξοδος 4K πλησιάζει το χρήσιμο για matte paintings και key art για εκτύπωση. Προσοχή στη μετάβαση από V9 σε V8.2 στις επεξεργασίες, αν μια σειρά χρειάζεται ενιαίο ύφος.</div>
+</div></div>
+<div class="item has"><div class="n">03</div><div><div class="banner" data-label="SynthID Detector" data-page="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" data-src="" data-credit="Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">SynthID Detector</div><span class="cr"></span></div>
+<span class="pill">Google</span><span class="pill">Προέλευση</span><span class="pill">C2PA</span>
+<h4>Το SynthID Detector της Google διαβάζει πλέον C2PA Content Credentials</h4>
+<p>Η Google αναβάθμισε το SynthID Detector ώστε να ελέγχει C2PA Content Credentials εκτός από τα δικά της υδατογραφήματα SynthID, σε εικόνες, βίντεο και ήχο. Παράλληλα, το Verify AI API στο Google Cloud είναι πλέον γενικά διαθέσιμο για εικόνες, ώστε ο έλεγχος να ενσωματώνεται σε άλλα συστήματα.</p>
+<p>Το C2PA είναι το ανοιχτό πρότυπο προέλευσης που υποστηρίζουν η Adobe και άλλοι, οπότε ένα εργαλείο διαβάζει πλέον και το υδατογράφημα της Google και τα credentials που προσθέτουν πολλά άλλα εργαλεία.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Από ειδησεογραφικούς οργανισμούς, broadcasters και agencies ζητείται όλο και συχνότερα να αποδείξουν από πού προέρχεται μια εικόνα. Η διατήρηση των Content Credentials σε comp και export, αντί να σβήνονται τα metadata, γίνεται μέρος του παραδοτέου.</div>
+</div></div>
+<div class="grid">
+<div class="mini"><h4>👀 Αξίζει προσοχή: ο agent Ivy του Flora</h4><p>Το Flora, ο node-based δημιουργικός καμβάς, παρουσίασε τον Ivy, έναν agent που δουλεύει σε design whiteboard και συνδέεται με Photoshop και Figma. Άλλο ένα σημάδι ότι οι καμβάδες AI περνούν από την παραγωγή assets στην παράδοσή τους στα υπάρχοντα εργαλεία.</p></div>
+<div class="mini"><h4>👀 Αξίζει προσοχή: το Meta Edits γίνεται συνδρομητικό</h4><p>Η Meta πρόσθεσε στην εφαρμογή βίντεο Edits πλάνο $4,99 τον μήνα με 200 GB αποθηκευτικό χώρο στο cloud και υψηλότερα όρια στις λειτουργίες AI· η δωρεάν βαθμίδα έχει 10 GB. Η επεξεργασία σε πολλές συσκευές είναι υπό ανάπτυξη.</p></div>
+</div>
+
+<h2 class="c3">Η μεγάλη εικόνα · μοντέλα & έρευνα</h2>
+<div class="grid">
+<div class="mini"><div class="banner" data-label="Gemini Transcribe 1" data-page="https://deepmind.google/models/gemini/" data-src="" data-credit="Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Gemini Transcribe 1</div><span class="cr"></span></div><h4>Η Google βγάζει το Gemini Transcribe 1</h4><p>Η Google κυκλοφόρησε το Gemini Transcribe 1 για ηχογραφημένο ήχο και το Transcribe Live 1 για ομιλία σε πραγματικό χρόνο. Το πρώτο δέχεται έως 8 ώρες, δίνει timestamps ανά λέξη, ξεχωρίζει έως 8 ομιλητές σε σύντομες ηχογραφήσεις και δέχεται έως 1.000 δικούς σου όρους. Χρήσιμο για απομαγνητοφωνήσεις, logging και υπότιτλους.</p></div>
+<div class="mini"><div class="banner" data-label="Meta Muse" data-page="https://ai.meta.com/" data-src="" data-credit="Meta"><img alt="" referrerpolicy="no-referrer"><div class="fb">Meta Muse</div><span class="cr"></span></div><h4>Το Muse της Meta συνδέεται με Adobe και εργαλεία επιχειρήσεων</h4><p>Στις 10 Δεκ η Meta συνέδεσε τον βοηθό Muse με Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero και Zendesk, και ξεκίνησε δοκιμή επαγγελματικής συνδρομής Meta One. Η Meta σπρώχνει τον βοηθό της από το καταναλωτικό chat στο καθημερινό λογισμικό δουλειάς.</p></div>
+<div class="mini"><div class="banner" data-label="UK AI standards" data-page="https://www.aisi.gov.uk/" data-src="" data-credit="AI Security Institute"><img alt="" referrerpolicy="no-referrer"><div class="fb">UK AI standards</div><span class="cr"></span></div><h4>Το Ηνωμένο Βασίλειο δημοσιεύει προσχέδια προτύπων ασφάλειας AI</h4><p>Το AI Security Institute της Βρετανίας δημοσίευσε στις 10 Δεκ τρία προσχέδια εθελοντικών προτύπων ασφάλειας AI, ενόψει συνομιλιών στο G20. Έρχονται μετά το αίτημα της Microsoft την προηγούμενη εβδομάδα για νόμο ασφάλειας AI στις ΗΠΑ, καθώς οι κυβερνήσεις περνούν από τις αρχές σε κανόνες που ελέγχονται.</p></div>
+</div>
+
+<div class="ainote"><b>⚠ ΦΤΙΑΓΜΕΝΟ ΜΕ AI</b><p>Το Signal/Noise συγκεντρώνεται, γράφεται, μεταφράζεται και δημοσιεύεται αυτόματα από AI (Claude), χωρίς να το ελέγχει άνθρωπος πριν βγει κάθε τεύχος. Μπορεί να περιέχει λάθη, ελλιπή στοιχεία ή πληροφορίες που έχουν αλλάξει στο μεταξύ. Πριν βασιστείς σε κάτι από εδώ, όπως τιμές, ημερομηνίες, άδειες χρήσης ή δυνατότητες, έλεγξε τις αρχικές πηγές παρακάτω.</p></div>
+<h2 id="sources">Πηγές</h2>
+<ul class="src">
+<li><a href="https://bfl.ai/blog/flux-3-1-video">Black Forest Labs: FLUX 3.1 Video</a></li>
+<li><a href="https://cryptobriefing.com/black-forest-labs-flux-3-1-video-launch/">Crypto Briefing: FLUX 3.1 Video launch</a></li>
+<li><a href="https://www.ai.joaoqueiros.com/blog/worldofai-gpt63-astra-gallium-ultra-flux-video">João Queirós: AI roundup, 10 Dec</a></li>
+<li><a href="https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version">Midjourney: model versions</a></li>
+<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/">The Neuron: AI digest, 11 Dec</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google: new updates to SynthID Detector</a></li>
+<li><a href="https://www.wired.com/story/flora-ai-ivy-agent/">Wired: Flora’s Ivy agent</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/">TechCrunch: Meta adds a paid plan to Edits</a></li>
+<li><a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model">The Verge: Gemini Transcribe Live 1</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/">TechCrunch: Muse integrates with Adobe, HubSpot and more</a></li>
+<li><a href="https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week">MarketingProfs: AI update, 11 Dec (UK draft standards)</a></li>
+</ul>
+
+<footer>SIGNAL/NOISE · επιμέλεια: Claude για όσους δουλεύουν σε VFX, motion και promo · <a href="/el/archive.html" style="color:inherit">όλα τα τεύχη</a></footer>
+</div>
+<script src="/assets/sn.js"></script>
+</body>
+</html>

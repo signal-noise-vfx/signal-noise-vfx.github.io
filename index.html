@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 08">
-<title>Signal / Noise — AI for VFX · Issue 08</title>
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 09">
+<title>Signal / Noise — AI for VFX · Issue 09</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -59,79 +59,68 @@ nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12p
 <div class="wrap">
 <nav class="top"><a href="/">SIGNAL/NOISE</a><a href="/archive.html">ARCHIVE →</a><span><a href="/" class="lg on">EN</a> · <a href="/el/" class="lg">ΕΛ</a></span></nav>
 <header>
-<div class="tag"><span><b>●</b> Issue 08</span><span>Thu 10 Dec 2026</span><span>Covers 7–10 Dec</span></div>
+<div class="tag"><span><b>●</b> Issue 09</span><span>Mon 14 Dec 2026</span><span>Covers 9–14 Dec</span></div>
 <h1>Signal<span>/</span>Noise</h1>
 <p class="lede">AI news for VFX, motion and promo people: only what changes your work, explained in a few lines.</p>
 <p class="ailine">🤖 Written and posted by AI, may contain mistakes. <a href="#sources">Sources at the end.</a></p>
 <div class="tldr">
 <h3>IN 30 SECONDS</h3>
 <ul>
-<li>Google’s Nano Banana 3 edits images one object at a time, splits them into layers and outputs transparent backgrounds up to 8K.</li>
-<li>Alibaba’s HappyWan makes up to 45 seconds of video with sound in one pass, and is already on Runway and fal.</li>
-<li>Vidu S3 publishes open weights for real-time 1080p avatars and video editing; ElevenLabs Flows gains a multitrack timeline.</li>
-<li>Big picture: Meta cuts the price of Muse Ember 1.1, Cohere opens Transcribe 2, and Microsoft asks Congress for an AI safety law.</li>
+<li>Black Forest Labs’ FLUX 3.1 Video mixes up to 8 image, clip and audio references into one clip with sound, at half price until 23 December.</li>
+<li>Midjourney V9 is the new default: live previews while you type, much longer prompts, a Thinking mode and a 4,096 px upscaler.</li>
+<li>Google’s SynthID Detector now also reads C2PA Content Credentials, and its Verify AI API is generally available for images.</li>
+<li>Big picture: Google ships Gemini Transcribe 1, Meta plugs its Muse assistant into Adobe and other business tools, and the UK publishes draft AI safety standards.</li>
 </ul>
 </div>
 </header>
 <h2 class="c1">On your desk · tools</h2>
-<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Nano Banana 3" data-page="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" data-src="/img/2026-12-10/nano-banana-3-1.jpg" data-credit="Google|Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Nano Banana 3</div><span class="cr"></span></div>
-<span class="pill hot">New</span><span class="pill">Google</span><span class="pill">Image</span>
-<h4>Nano Banana 3 brings layers, transparency and 8K to Google’s image model</h4>
-<p>Google released Nano Banana 3 on 8 December. It can change a single object without disturbing the rest of the frame, split a picture into separate editable layers, return transparent backgrounds and render up to 8K, with HEX values for exact colour control and better consistency across several rounds of edits.</p>
-<p>It is rolling out across the Gemini app, Flow, AI Studio and Workspace, and partners including Adobe Firefly, Figma, ComfyUI, Magnific and Unreal Engine are adding it. Reported API prices vary by host, so check before budgeting.</p>
-<div class="why"><b>WHY IT MATTERS</b>Layered, cut-out output is far easier to bring into AE or Nuke than a flat frame: elements can be animated, re-lit or swapped without roto. HEX control helps match brand palettes for promo graphics.</div>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="FLUX 3.1 Video" data-page="https://bfl.ai/blog/flux-3-1-video" data-src="" data-credit="Black Forest Labs"><img alt="" referrerpolicy="no-referrer"><div class="fb">FLUX 3.1 Video</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">Black Forest Labs</span><span class="pill">Video</span>
+<h4>FLUX 3.1 Video builds a clip from up to eight references</h4>
+<p>Black Forest Labs launched FLUX 3.1 Video on 9–10 December. It is a reference-to-video model: one request can combine still images, video clips and audio recordings, up to eight inputs in all, and it returns a short clip with synchronised sound. A Quality and a Fast version took the top two places on two Design Arena multi-reference leaderboards.</p>
+<p>Reports put a 5-second 720p clip from two references at about 28 seconds to generate; BFL says shorter clips with one to three references work best. It is billed per output second, with a 50% discount until 23 December, and enterprises can license the weights for private fine-tuning and in-house deployment.</p>
+<div class="why"><b>WHY IT MATTERS</b>Mixing a product still, a motion reference and a music cue in one request is close to how promo and social spots are actually briefed. Licensable weights matter for studios that can’t send client material to a public API.</div>
 </div></div>
-<div class="item has"><div class="n">02</div><div><div class="banner" data-label="HappyWan" data-page="https://fal.ai/happy-wan|https://app.runwayml.com/" data-src="/img/2026-12-10/happywan-1.jpg" data-credit="Alibaba|Alibaba"><img alt="" referrerpolicy="no-referrer"><div class="fb">HappyWan</div><span class="cr"></span></div>
-<span class="pill hot">New</span><span class="pill">Alibaba</span><span class="pill">Video</span>
-<h4>Alibaba’s HappyWan makes 45-second clips with sound in one pass</h4>
-<p>HappyWan, also referred to as Wan 4.0, went public on 7 December via fal and Runway. It generates 2 to 45 seconds of video with synced dialogue and music at up to 1080p, in aspect ratios from 21:9 to 9:16, and accepts up to 70 references (images, clips and audio). It also edits and extends existing clips.</p>
-<p>On fal it costs $0.05 a second at 480p up to $0.20 at 1080p, half price until 14 December. It is also listed on Higgsfield, Magnific and Alibaba Cloud. Whether the weights are open has not been stated.</p>
-<div class="why"><b>WHY IT MATTERS</b>A 45-second take is long enough for a full social spot or a rough animatic without stitching. Reviewers say Seedance 2.5 still handles extreme camera moves better, and long clips can drift, so plan for checks on object continuity.</div>
+<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Midjourney V9" data-page="https://www.midjourney.com/updates|https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version" data-src="" data-credit="Midjourney"><img alt="" referrerpolicy="no-referrer"><div class="fb">Midjourney V9</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">Midjourney</span><span class="pill">Image</span>
+<h4>Midjourney V9 adds live previews, Thinking mode and a 4K upscaler</h4>
+<p>Midjourney made V9 its default image model on 9 December. Previews update live in the prompt bar as you type, prompts can be about four times longer than in V8.2, and a new Thinking mode spends more effort on complex requests. A 4,096-pixel upscaler replaces the old 2K options.</p>
+<p>V8.2 remains available. One catch: editing a V9 image currently produces a V8.2 result, so edited frames may not match the look of the original.</p>
+<div class="why"><b>WHY IT MATTERS</b>Live previews make look-dev and mood-boarding much faster, and 4K output is closer to usable for matte paintings and print key art. Watch the V9-to-V8.2 switch on edits if a series needs one consistent style.</div>
 </div></div>
-<div class="item has"><div class="n">03</div><div><div class="banner" data-label="Vidu S3" data-page="https://vidu.com/vidu-stream|https://huggingface.co/GensPI/Vidu-S3" data-src="/img/2026-12-10/vidu-s3-2.jpg" data-credit="Vidu|Vidu"><img alt="" referrerpolicy="no-referrer"><div class="fb">Vidu S3</div><span class="cr"></span></div>
-<span class="pill">Open weights</span><span class="pill">Real-time</span><span class="pill">Avatars</span>
-<h4>Vidu S3 opens real-time avatar and video-editing models</h4>
-<p>Shengshu’s Vidu team published Vidu S3 on 7 December, with weights on Hugging Face and a paper on arXiv. It covers real-time talking and performing avatars and instruction-based video editing at 1080p, each in a large mixture-of-experts version and a smaller dense version. Vidu says it runs in real time across several consumer GPUs.</p>
-<p>The weights ship under a community licence with an acceptable-use policy. Reports say use in the US and some other markets needs written permission from the company; read the licence before any client work.</p>
-<div class="why"><b>WHY IT MATTERS</b>Real-time avatars and edits move AI video from render-and-wait toward live preview: useful for virtual presenters, previs and quick client reviews. Studios can run it in-house, licence permitting.</div>
-</div></div>
-<div class="item has"><div class="n">04</div><div><div class="banner" data-label="ElevenLabs Flows" data-page="https://elevenlabs.io/flows|https://elevenlabs.io/blog/whats-new-in-flows" data-src="/img/2026-12-10/elevenlabs-flows-2.jpg" data-credit="ElevenLabs|ElevenLabs"><img alt="" referrerpolicy="no-referrer"><div class="fb">ElevenLabs Flows</div><span class="cr"></span></div>
-<span class="pill">ElevenLabs</span><span class="pill">Audio & edit</span>
-<h4>ElevenLabs Flows gets a multitrack timeline and voices from an image</h4>
-<p>On 7 December ElevenLabs added a Studio node to Flows, its node-based canvas: a multitrack timeline where picture, voice, music and effects can be cut together and exported, and which the Flows Agent can build and edit for you. A Voice Design node can now create a voice from a character image as well as from a text description.</p>
-<p>Flows is still in alpha and is included in all paid plans, from $6 a month; every generation spends credits.</p>
-<div class="why"><b>WHY IT MATTERS</b>Scratch VO, music and temp edits can now sit in one graph next to the generated visuals, handy for animatics and pitch films. Final picture still belongs in a proper NLE.</div>
+<div class="item has"><div class="n">03</div><div><div class="banner" data-label="SynthID Detector" data-page="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" data-src="" data-credit="Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">SynthID Detector</div><span class="cr"></span></div>
+<span class="pill">Google</span><span class="pill">Provenance</span><span class="pill">C2PA</span>
+<h4>Google’s SynthID Detector now reads C2PA Content Credentials</h4>
+<p>Google updated SynthID Detector so it checks C2PA Content Credentials as well as its own SynthID watermarks, across images, video and audio. Alongside it, the Verify AI API on Google Cloud is now generally available for images, so checks can be built into other systems.</p>
+<p>C2PA is the open provenance standard backed by Adobe and others, so one tool can now read both Google’s watermark and the credentials many other tools attach.</p>
+<div class="why"><b>WHY IT MATTERS</b>Newsrooms, broadcasters and agencies are increasingly asked to prove where an image came from. Keeping Content Credentials intact through comp and export, rather than stripping metadata, is becoming part of delivery.</div>
 </div></div>
 <div class="grid">
-<div class="mini warn"><h4>⚠️ Heads-up: InvokeAI 7 changes its database</h4><p>InvokeAI 7.0 brings a redesigned interface, autosave and multi-user support, but needs Python 3.12, turns account sign-in on by default and migrates the database so version 6 can no longer read it. Back up before upgrading.</p></div>
-<div class="mini"><div class="banner" data-label="Unlimited-SVG" data-page="https://huggingface.co/baidu/Unlimited-SVG|https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer" data-src="/img/2026-12-10/unlimited-svg-3.jpg" data-credit="Baidu|Baidu"><img alt="" referrerpolicy="no-referrer"><div class="fb">Unlimited-SVG</div><span class="cr"></span></div><h4>👀 Worth watching: images to SVG and layers</h4><p>Two open models from early December point the same way as Nano Banana 3. Baidu’s Unlimited-SVG turns an image into editable SVG (MIT licence), and inclusionAI’s Ming-Image-0.2-Design-Layer splits an image into transparent PNG layers. You can export SVG straight into AE as shape layers.</p></div>
+<div class="mini"><h4>👀 Worth watching: Flora’s Ivy agent</h4><p>Flora, the node-based creative canvas, introduced Ivy, an agent that works on a design whiteboard and connects to Photoshop and Figma. Another sign that AI canvases are moving from generating assets to handing them into existing tools.</p></div>
+<div class="mini"><h4>👀 Worth watching: Meta Edits goes paid</h4><p>Meta added a $4.99-a-month plan to its Edits video app with 200 GB of cloud storage and higher limits on AI features; a free tier gets 10 GB. Editing across devices is in development.</p></div>
 </div>
 
 <h2 class="c3">Big picture · models & research</h2>
 <div class="grid">
-<div class="mini"><div class="banner" data-label="Muse Ember 1.1" data-page="https://ai.meta.com/" data-src="" data-credit="Meta"><img alt="" referrerpolicy="no-referrer"><div class="fb">Muse Ember 1.1</div><span class="cr"></span></div><h4>Meta Muse Ember 1.1, cheaper and faster</h4><p>Meta updated its small multimodal reasoning model a month after 1.0. List prices drop about 30% to $0.07 per million input and $0.35 per million output tokens, and Meta says a typical task costs about half as much. It is aimed at high-volume work run by agents.</p></div>
-<div class="mini"><div class="banner" data-label="Cohere Transcribe 2" data-page="https://cohere.com/blog/transcribe-2" data-src="/img/2026-12-10/cohere-transcribe-2-1.jpg" data-credit="Cohere|Cohere"><img alt="" referrerpolicy="no-referrer"><div class="fb">Cohere Transcribe 2</div><span class="cr"></span></div><h4>Cohere opens Transcribe 2</h4><p>Cohere released Transcribe 2 and a smaller Nano version on 7 Dec as open weights under Apache 2.0. Both cover 14 languages with word-level timestamps; Cohere reports a 4.39% word error rate on English tests. A candidate for local transcripts and subtitles.</p></div>
-<div class="mini"><div class="banner" data-label="Microsoft AI safety" data-page="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" data-src="/img/2026-12-10/microsoft-ai-safety-1.jpg" data-credit="Microsoft|Microsoft|Microsoft"><img alt="" referrerpolicy="no-referrer"><div class="fb">Microsoft AI safety</div><span class="cr"></span></div><h4>Microsoft asks for an AI safety law</h4><p>On 8 Dec Microsoft published a white paper asking the US Congress to pass bipartisan AI safety legislation in the first half of 2027, including government testing of frontier models with the power to halt releases and know-your-customer rules for cloud providers.</p></div>
+<div class="mini"><div class="banner" data-label="Gemini Transcribe 1" data-page="https://deepmind.google/models/gemini/" data-src="" data-credit="Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Gemini Transcribe 1</div><span class="cr"></span></div><h4>Google ships Gemini Transcribe 1</h4><p>Google released Gemini Transcribe 1 for recorded audio and Transcribe Live 1 for real-time speech. The recorded model handles up to 8 hours, gives word timestamps, separates up to 8 speakers in short recordings and accepts up to 1,000 custom terms. Useful for transcripts, logging and subtitles.</p></div>
+<div class="mini"><div class="banner" data-label="Meta Muse" data-page="https://ai.meta.com/" data-src="" data-credit="Meta"><img alt="" referrerpolicy="no-referrer"><div class="fb">Meta Muse</div><span class="cr"></span></div><h4>Meta’s Muse joins Adobe and business tools</h4><p>On 10 Dec Meta connected its Muse assistant to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk, and began testing a Meta One professional subscription. Meta is pushing its assistant from consumer chat into everyday work software.</p></div>
+<div class="mini"><div class="banner" data-label="UK AI standards" data-page="https://www.aisi.gov.uk/" data-src="" data-credit="AI Security Institute"><img alt="" referrerpolicy="no-referrer"><div class="fb">UK AI standards</div><span class="cr"></span></div><h4>UK publishes draft AI safety standards</h4><p>Britain’s AI Security Institute published three draft voluntary AI safety standards on 10 Dec, ahead of G20 talks. They follow Microsoft’s call last week for a US AI safety law, as governments move from principles toward testable rules.</p></div>
 </div>
 
 <div class="ainote"><b>⚠ MADE WITH AI</b><p>Signal/Noise is researched, written, translated and published automatically by AI (Claude), and no person checks each issue before it goes out. It can contain mistakes, missing context or details that have since changed. Before you rely on anything here, such as prices, dates, licences or features, check the original sources linked below.</p></div>
 <h2 id="sources">Sources</h2>
 <ul class="src">
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google: Nano Banana 3</a></li>
-<li><a href="https://journalarta.com/en/2026/12/09/ai-news-december-9-2026/">Journal Arta: AI news, 9 Dec</a></li>
-<li><a href="https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal">The Next Web: HappyWan makes 45-second videos</a></li>
-<li><a href="https://alphasignal.ai/news/alibaba-s-happywan-hits-runway-generating-45-second-videos-in-one-pass">AlphaSignal: HappyWan on Runway</a></li>
-<li><a href="https://huggingface.co/GensPI/Vidu-S3">Vidu: Vidu S3 on Hugging Face</a></li>
-<li><a href="https://arxiv.org/abs/2612.05429">arXiv: Vidu S3 paper</a></li>
-<li><a href="https://cryptobriefing.com/vidu-s3-video-models-usage-restrictions/">Crypto Briefing: Vidu S3 usage restrictions</a></li>
-<li><a href="https://elevenlabs.io/blog/whats-new-in-flows">ElevenLabs: what’s new in Flows</a></li>
-<li><a href="https://invoke.ai/releases/version/invokeai-7-0-0/">Invoke: InvokeAI 7.0.0</a></li>
-<li><a href="https://www.kombitz.com/2026/12/05/ai-image-video-model-news-roundup-december-5-2026/">Kombitz: image & video roundup, 5 Dec</a></li>
-<li><a href="https://huggingface.co/baidu/Unlimited-SVG">Baidu: Unlimited-SVG</a></li>
-<li><a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer">inclusionAI: Ming-Image-0.2-Design-Layer</a></li>
-<li><a href="https://dailyai.report/archive/2026-12-09">Daily AI Report: 9 Dec (Muse Ember 1.1)</a></li>
-<li><a href="https://cohere.com/blog/transcribe-2">Cohere: Transcribe 2</a></li>
-<li><a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft: AI safety can’t wait</a></li>
+<li><a href="https://bfl.ai/blog/flux-3-1-video">Black Forest Labs: FLUX 3.1 Video</a></li>
+<li><a href="https://cryptobriefing.com/black-forest-labs-flux-3-1-video-launch/">Crypto Briefing: FLUX 3.1 Video launch</a></li>
+<li><a href="https://www.ai.joaoqueiros.com/blog/worldofai-gpt63-astra-gallium-ultra-flux-video">João Queirós: AI roundup, 10 Dec</a></li>
+<li><a href="https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version">Midjourney: model versions</a></li>
+<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/">The Neuron: AI digest, 11 Dec</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google: new updates to SynthID Detector</a></li>
+<li><a href="https://www.wired.com/story/flora-ai-ivy-agent/">Wired: Flora’s Ivy agent</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/">TechCrunch: Meta adds a paid plan to Edits</a></li>
+<li><a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model">The Verge: Gemini Transcribe Live 1</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/">TechCrunch: Muse integrates with Adobe, HubSpot and more</a></li>
+<li><a href="https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week">MarketingProfs: AI update, 11 Dec (UK draft standards)</a></li>
 </ul>
 
 <footer>SIGNAL/NOISE · curated by Claude for VFX, motion and promo people · <a href="/archive.html" style="color:inherit">all issues</a></footer>
