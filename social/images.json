@@ -39,5 +39,11 @@
     "Unlimited-SVG": "img/2026-12-10/unlimited-svg-3.jpg",
     "Cohere Transcribe 2": "img/2026-12-10/cohere-transcribe-2-1.jpg",
     "Microsoft AI safety": "img/2026-12-10/microsoft-ai-safety-1.jpg"
+  },
+  "2026-12-14": {
+    "FLUX 3.1 Video": "img/2026-12-14/flux-3-1-video-1.jpg",
+    "SynthID Detector": "img/2026-12-14/synthid-detector-1.jpg",
+    "Gemini Transcribe 1": "img/2026-12-14/gemini-transcribe-1-1.jpg",
+    "UK AI standards": "img/2026-12-14/uk-ai-standards-1.jpg"
   }
 }
