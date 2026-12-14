@@ -1,8 +1,8 @@
-{"issue": "08", "date": "10 DEC 2026",
-"summary": "Google's Nano Banana 3 adds layers and 8K, Alibaba's HappyWan makes 45-second clips with sound, and Vidu S3 goes real-time.",
-"stories": [
-{"tag": "GOOGLE · NANO BANANA 3", "head": "Image edits in layers, up to 8K", "dek": "Object-by-object edits, transparent cut-outs and HEX colour control for comp-ready elements.", "image": "img/2026-12-10/nano-banana-3-1.jpg", "credit": "Google"},
-{"tag": "ALIBABA · HAPPYWAN", "head": "45-second video with sound, one pass", "dek": "Up to 1080p and 70 references, already on Runway and fal from $0.05 a second.", "image": "img/2026-12-10/happywan-1.jpg", "credit": "Alibaba"},
-{"tag": "VIDU · S3", "head": "Real-time AI avatars and edits", "dek": "Open weights for live 1080p avatars and video editing. Check the licence first.", "image": "img/2026-12-10/vidu-s3-2.jpg", "credit": "Vidu"}],
-"cover_images": ["img/2026-12-10/elevenlabs-flows-2.jpg"],
-"caption": "Signal/Noise · Issue 08 📡\nLayers, longer takes and live video this week.\n\n▸ Google's Nano Banana 3 edits images in layers with transparent output up to 8K\n▸ Alibaba's HappyWan makes 45-second clips with sound in one pass\n▸ Vidu S3 opens real-time avatar and video-editing models\n\nAlso inside: ElevenLabs Flows gets a multitrack timeline · Cohere opens Transcribe 2\n🔗 Link in bio · English & Ελληνικά\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
+{"issue":"09","date":"14 DEC 2026",
+"summary":"FLUX 3.1 Video builds clips from up to 8 references, Midjourney V9 adds live previews and 4K, and Google's SynthID Detector now reads C2PA.",
+"stories":[
+{"tag":"BFL · FLUX 3.1 VIDEO","head":"One clip from up to eight references","dek":"Images, clips and audio in one request, with sound; licensable weights for in-house use.","image":"img/2026-12-14/flux-3-1-video-3.jpg","credit":"Black Forest Labs"},
+{"tag":"MIDJOURNEY · V9","head":"Live previews, Thinking mode, 4K","dek":"Faster look-dev and mood boards; edits still fall back to V8.2 for now."},
+{"tag":"GOOGLE · SYNTHID","head":"SynthID Detector now reads C2PA","dek":"One check for Google watermarks and Content Credentials across image, video and audio.","image":"img/2026-12-14/synthid-detector-1.jpg","credit":"Google"}],
+"cover_images":["img/2026-12-14/flux-3-1-video-3.jpg"],
+"caption":"Signal/Noise · Issue 09 📡\nReference-driven video, a faster Midjourney and provenance checks.\n\n▸ FLUX 3.1 Video turns up to 8 image, clip and audio references into one clip with sound\n▸ Midjourney V9: live previews, Thinking mode and a 4K upscaler\n▸ Google's SynthID Detector now reads C2PA Content Credentials\n\nAlso inside: Gemini Transcribe 1 · Flora's Ivy agent\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
