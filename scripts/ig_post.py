@@ -82,7 +82,8 @@ def main():
             if not 1 <= len(slides) <= 10:
                 raise RuntimeError(f"a post needs 1-10 slides, got {len(slides)}")
             if len(slides) == 1:
-                car = api("POST", f"{IG_ID}/media", image_url=urls[0], caption=job.get("caption", ""))["id"]
+                car = api("POST", f"{IG_ID}/media", image_url=urls[0], caption=job.get("caption", ""),
+                          is_ai_generated="true")["id"]  # Instagram's "AI info" label
                 wait_ready(car, "image")
             else:
                 children = []
@@ -91,7 +92,8 @@ def main():
                     wait_ready(c, n)
                     children.append(c)
                 car = api("POST", f"{IG_ID}/media", media_type="CAROUSEL",
-                          children=",".join(children), caption=job.get("caption", ""))["id"]
+                          children=",".join(children), caption=job.get("caption", ""),
+                          is_ai_generated="true")["id"]  # Instagram's "AI info" label (not allowed on children)
                 wait_ready(car, "carousel")
             pid = api("POST", f"{IG_ID}/media_publish", creation_id=car)["id"]
             status["post_id"] = pid
