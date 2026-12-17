@@ -1,8 +1,8 @@
-{"issue":"09","date":"14 DEC 2026",
-"summary":"FLUX 3.1 Video builds clips from up to 8 references, Midjourney V9 adds live previews and 4K, and Google's SynthID Detector now reads C2PA.",
+{"issue":"10","date":"17 DEC 2026",
+"summary":"Google's Lyria 4 makes AI music editable section by section, ElevenLabs dubs songs, and MPEG-Diffusion speeds up video models 4.8×.",
 "stories":[
-{"tag":"BFL · FLUX 3.1 VIDEO","head":"One clip from up to eight references","dek":"Images, clips and audio in one request, with sound; licensable weights for in-house use.","image":"img/2026-12-14/flux-3-1-video-3.jpg","credit":"Black Forest Labs"},
-{"tag":"MIDJOURNEY · V9","head":"Live previews, Thinking mode, 4K","dek":"Faster look-dev and mood boards; edits still fall back to V8.2 for now."},
-{"tag":"GOOGLE · SYNTHID","head":"SynthID Detector now reads C2PA","dek":"One check for Google watermarks and Content Credentials across image, video and audio.","image":"img/2026-12-14/synthid-detector-1.jpg","credit":"Google"}],
-"cover_images":["img/2026-12-14/flux-3-1-video-3.jpg"],
-"caption":"Signal/Noise · Issue 09 📡\nReference-driven video, a faster Midjourney and provenance checks.\n\n▸ FLUX 3.1 Video turns up to 8 image, clip and audio references into one clip with sound\n▸ Midjourney V9: live previews, Thinking mode and a 4K upscaler\n▸ Google's SynthID Detector now reads C2PA Content Credentials\n\nAlso inside: Gemini Transcribe 1 · Flora's Ivy agent\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
+{"tag":"GOOGLE · LYRIA 4","head":"AI music you can edit by section","dek":"Five-minute 48 kHz tracks with stem swaps, section redos and audio references, in Flow Music and Gemini API.","image":"img/2026-12-17/lyria-4-3.jpg","credit":"Google"},
+{"tag":"ELEVENLABS · DUBBING V2.5","head":"A dubbing model that can sing","dek":"Speech and songs dubbed into 90+ languages while keeping the original voice.","image":"img/2026-12-17/eleven-dubbing-v2-5-2.jpg","credit":"ElevenLabs"},
+{"tag":"RESEARCH · MPEG-DIFFUSION","head":"Video models up to 4.8× faster","dek":"Full resolution only where it matters: ~70% fewer tokens on Wan 2.1 with a small quality cost."}],
+"cover_images":["img/2026-12-17/genmo-mochi-2-2.jpg"],
+"caption":"Signal/Noise · Issue 10 📡\nAI music gets editable, dubbing learns to sing.\n\n▸ Google Lyria 4: five-minute AI tracks you can edit stem by stem and section by section\n▸ ElevenLabs Dubbing v2.5 dubs songs as well as speech into 90+ languages\n▸ MPEG-Diffusion research makes open video models up to 4.8× faster\n\nAlso inside: OpenAI's Skydive operates a Mac, Genmo's Mochi 2 world model\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
