@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 09">
-<title>Signal / Noise — AI for VFX · Issue 09</title>
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 10">
+<title>Signal / Noise — AI for VFX · Issue 10</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -54,73 +54,74 @@ nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12p
 </style>
 </head>
 
+
 <body>
 <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <div class="wrap">
 <nav class="top"><a href="/el/">SIGNAL/NOISE</a><a href="/el/archive.html">ΑΡΧΕΙΟ →</a><span><a href="/" class="lg">EN</a> · <a href="/el/" class="lg on">ΕΛ</a></span></nav>
 <header>
-<div class="tag"><span><b>●</b> Τεύχος 09</span><span>Δευ 14 Δεκ 2026</span><span>Καλύπτει 9–14 Δεκ</span></div>
+<div class="tag"><span><b>●</b> Τεύχος 10</span><span>Πεμ 17 Δεκ 2026</span><span>Καλύπτει 14–17 Δεκ</span></div>
 <h1>Signal<span>/</span>Noise</h1>
 <p class="lede">Νέα AI για όσους δουλεύουν σε VFX, motion και promo: μόνο ό,τι αλλάζει τη δουλειά σου, σε λίγες γραμμές.</p>
 <p class="ailine">🤖 Γραμμένο και δημοσιευμένο από AI, μπορεί να περιέχει λάθη. <a href="#sources">Πηγές στο τέλος.</a></p>
 <div class="tldr">
 <h3>ΜΕ ΜΙΑ ΜΑΤΙΑ, 30 ΔΕΥΤΕΡΟΛΕΠΤΑ</h3>
 <ul>
-<li>Το FLUX 3.1 Video της Black Forest Labs συνδυάζει έως 8 αναφορές (εικόνες, κλιπ, ήχο) σε ένα κλιπ με ήχο, στη μισή τιμή έως τις 23 Δεκεμβρίου.</li>
-<li>Το Midjourney V9 είναι το νέο προεπιλεγμένο: ζωντανή προεπισκόπηση καθώς γράφεις, πολύ μεγαλύτερα prompts, Thinking mode και upscaler στα 4.096 px.</li>
-<li>Το SynthID Detector της Google διαβάζει πλέον και C2PA Content Credentials, και το Verify AI API είναι γενικά διαθέσιμο για εικόνες.</li>
-<li>Μεγάλη εικόνα: η Google βγάζει το Gemini Transcribe 1, η Meta συνδέει το Muse με την Adobe και άλλα εργαλεία, και το Ηνωμένο Βασίλειο δημοσιεύει προσχέδια προτύπων ασφάλειας AI.</li>
+<li>Το Lyria 4 της Google γράφει ολόκληρα κομμάτια έως πέντε λεπτά στα 48 kHz, με αλλαγή stems και επεξεργασία ανά ενότητα, στο Flow Music και στο Gemini API.</li>
+<li>Η ElevenLabs λέει ότι το Eleven Dubbing v2.5 μεταγλωττίζει και τραγούδια, όχι μόνο ομιλία, σε 90+ γλώσσες, κρατώντας την αρχική φωνή.</li>
+<li>Το MPEG-Diffusion, ερευνητική μέθοδος από UT Austin και Roblox, ξοδεύει υπολογιστική ισχύ μόνο στα σημαντικά σημεία του κάδρου και τρέχει έως 4,8× ταχύτερα στο Wan 2.1.</li>
+<li>Μεγάλη εικόνα: το Skydive της OpenAI αφήνει το ChatGPT να βλέπει και να χειρίζεται ένα Mac, το world model Mochi 2 (45B) της Genmo οδηγεί πραγματικά ρομπότ, και η NVIDIA ανοίγει ένα μικρό μοντέλο αποφάσεων για agents.</li>
 </ul>
 </div>
 </header>
 <h2 class="c1">Στο γραφείο σου · εργαλεία</h2>
-<div class="item has"><div class="n">01</div><div><div class="banner" data-label="FLUX 3.1 Video" data-page="https://bfl.ai/blog/flux-3-1-video" data-src="/img/2026-12-14/flux-3-1-video-3.jpg" data-credit="Black Forest Labs|Black Forest Labs"><img alt="" referrerpolicy="no-referrer"><div class="fb">FLUX 3.1 Video</div><span class="cr"></span></div>
-<span class="pill hot">Νέο</span><span class="pill">Black Forest Labs</span><span class="pill">Βίντεο</span>
-<h4>Το FLUX 3.1 Video φτιάχνει κλιπ από έως οκτώ αναφορές</h4>
-<p>Η Black Forest Labs παρουσίασε το FLUX 3.1 Video στις 9–10 Δεκεμβρίου. Είναι μοντέλο reference-to-video: ένα αίτημα μπορεί να συνδυάσει στατικές εικόνες, κλιπ και ηχογραφήσεις, έως οκτώ συνολικά, και επιστρέφει σύντομο κλιπ με συγχρονισμένο ήχο. Μια έκδοση Quality και μια Fast πήραν τις δύο πρώτες θέσεις σε δύο κατατάξεις multi-reference του Design Arena.</p>
-<p>Σύμφωνα με δημοσιεύματα, ένα κλιπ 5 δευτερολέπτων στα 720p από δύο αναφορές βγαίνει σε περίπου 28 δευτερόλεπτα· η BFL λέει ότι τα μικρότερα κλιπ με μία έως τρεις αναφορές δουλεύουν καλύτερα. Χρεώνεται ανά δευτερόλεπτο εξόδου, με έκπτωση 50% έως τις 23 Δεκεμβρίου, και οι επιχειρήσεις μπορούν να πάρουν άδεια για τα weights για ιδιωτικό fine-tuning και εγκατάσταση in-house.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Ο συνδυασμός ενός still προϊόντος, μιας αναφοράς κίνησης και μιας μουσικής σε ένα αίτημα μοιάζει πολύ με το πώς δίνονται τα briefs για promo και social spots. Τα weights με άδεια μετράνε για studios που δεν μπορούν να στείλουν υλικό πελατών σε δημόσιο API.</div>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Lyria 4" data-page="https://deepmind.google/models/lyria/|https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" data-src="" data-credit="Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Lyria 4</div><span class="cr"></span></div>
+<span class="pill hot">Νέο</span><span class="pill">Google DeepMind</span><span class="pill">Μουσική</span>
+<h4>Με το Lyria 4 η μουσική AI γίνεται επεξεργάσιμη ανά ενότητα</h4>
+<p>Η Google DeepMind κυκλοφόρησε το Lyria 4 στις 15 Δεκεμβρίου. Πρώτα φτιάχνει ένα περίγραμμα του κομματιού με χρονικές σημάνσεις και μετά αποδίδει κομμάτια από 45 δευτερόλεπτα έως πέντε λεπτά στα 48 kHz. Μπορείς να αλλάξεις μεμονωμένα stems, να ξαναφτιάξεις μία ενότητα χωρίς να αγγίξεις τις υπόλοιπες, να αλλάξεις είδος ή να το κατευθύνεις με ένα audio reference 5–20 δευτερολέπτων.</p>
+<p>Είναι διαθέσιμο στο Google Flow Music, στο Google AI Studio και στο Gemini API (όπου ως reference επιτρέπονται μόνο instrumental αρχεία). Στην εφαρμογή Gemini είναι πρώιμη προεπισκόπηση για συνδρομητές AI Ultra. Κάθε αποτέλεσμα φέρει υδατογράφημα SynthID· η Google δεν ανακοίνωσε τιμές ή όρους άδειας.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Τα temp tracks και τα μουσικά χαλιά για promos και social cuts μπορούν πλέον να προσαρμόζονται στην εικόνα ανά ενότητα, αντί να ξαναβγαίνουν από την αρχή. Έλεγξε την άδεια πριν βγει κάτι στον αέρα· το SynthID μένει μέσα στον ήχο.</div>
 </div></div>
-<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Midjourney V9" data-page="https://www.midjourney.com/updates|https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version" data-src="" data-credit="Midjourney"><img alt="" referrerpolicy="no-referrer"><div class="fb">Midjourney V9</div><span class="cr"></span></div>
-<span class="pill hot">Νέο</span><span class="pill">Midjourney</span><span class="pill">Εικόνα</span>
-<h4>Το Midjourney V9 φέρνει ζωντανή προεπισκόπηση, Thinking mode και upscaler 4K</h4>
-<p>Η Midjourney έκανε το V9 προεπιλεγμένο μοντέλο εικόνας στις 9 Δεκεμβρίου. Η προεπισκόπηση ανανεώνεται ζωντανά στη γραμμή του prompt καθώς γράφεις, τα prompts μπορούν να είναι περίπου τέσσερις φορές μεγαλύτερα από το V8.2, και ένα νέο Thinking mode αφιερώνει περισσότερη προσπάθεια σε σύνθετα αιτήματα. Ένας upscaler στα 4.096 pixel αντικαθιστά τις παλιές επιλογές 2K.</p>
-<p>Το V8.2 παραμένει διαθέσιμο. Μια παγίδα: η επεξεργασία μιας εικόνας V9 προς το παρόν δίνει αποτέλεσμα V8.2, οπότε τα επεξεργασμένα καρέ μπορεί να μην ταιριάζουν με το ύφος του αρχικού.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Η ζωντανή προεπισκόπηση επιταχύνει πολύ το look-dev και τα mood boards, και η έξοδος 4K πλησιάζει το χρήσιμο για matte paintings και key art για εκτύπωση. Προσοχή στη μετάβαση από V9 σε V8.2 στις επεξεργασίες, αν μια σειρά χρειάζεται ενιαίο ύφος.</div>
+<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Eleven Dubbing v2.5" data-page="https://elevenlabs.io/blog/eleven-dubbing-v2-5" data-src="" data-credit="ElevenLabs"><img alt="" referrerpolicy="no-referrer"><div class="fb">Eleven Dubbing v2.5</div><span class="cr"></span></div>
+<span class="pill hot">Νέο</span><span class="pill">ElevenLabs</span><span class="pill">Ήχος</span>
+<h4>Το νέο μοντέλο μεταγλώττισης της ElevenLabs τραγουδάει κιόλας</h4>
+<p>Η ElevenLabs παρουσίασε το Eleven Dubbing v2.5 στις 15 Δεκεμβρίου και το περιγράφει ως το πρώτο μοντέλο μεταγλώττισης που μπορεί να τραγουδήσει. Μεταφράζει ομιλία και τραγούδια μέσα σε βίντεο σε πάνω από 90 γλώσσες, κρατώντας τη φωνή του αρχικού ομιλητή ή τραγουδιστή.</p>
+<p>Δεν μπορέσαμε να ανοίξουμε την ίδια την ανακοίνωση, οπότε λεπτομέρειες όπως τιμές και όρια δεν επιβεβαιώνονται εδώ· οι ισχυρισμοί είναι της ElevenLabs, όπως μεταφέρθηκαν σε συνόψεις ειδήσεων.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Η τοπικοποίηση trailers, promos και branded content με μουσική σήμαινε συνήθως νέα ηχογράφηση ή αμετάφραστα τραγούδια. Δοκίμασε την ποιότητα και εξασφάλισε τα δικαιώματα για τα φωνητικά πριν το χρησιμοποιήσεις σε δουλειά πελάτη.</div>
 </div></div>
-<div class="item has"><div class="n">03</div><div><div class="banner" data-label="SynthID Detector" data-page="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" data-src="/img/2026-12-14/synthid-detector-1.jpg" data-credit="Google|Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">SynthID Detector</div><span class="cr"></span></div>
-<span class="pill">Google</span><span class="pill">Προέλευση</span><span class="pill">C2PA</span>
-<h4>Το SynthID Detector της Google διαβάζει πλέον C2PA Content Credentials</h4>
-<p>Η Google αναβάθμισε το SynthID Detector ώστε να ελέγχει C2PA Content Credentials εκτός από τα δικά της υδατογραφήματα SynthID, σε εικόνες, βίντεο και ήχο. Παράλληλα, το Verify AI API στο Google Cloud είναι πλέον γενικά διαθέσιμο για εικόνες, ώστε ο έλεγχος να ενσωματώνεται σε άλλα συστήματα.</p>
-<p>Το C2PA είναι το ανοιχτό πρότυπο προέλευσης που υποστηρίζουν η Adobe και άλλοι, οπότε ένα εργαλείο διαβάζει πλέον και το υδατογράφημα της Google και τα credentials που προσθέτουν πολλά άλλα εργαλεία.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Από ειδησεογραφικούς οργανισμούς, broadcasters και agencies ζητείται όλο και συχνότερα να αποδείξουν από πού προέρχεται μια εικόνα. Η διατήρηση των Content Credentials σε comp και export, αντί να σβήνονται τα metadata, γίνεται μέρος του παραδοτέου.</div>
+<div class="item has"><div class="n">03</div><div><div class="banner" data-label="MPEG-Diffusion" data-page="https://dennismenn.github.io/mpeg-diffusion/" data-src="" data-credit="UT Austin / Roblox"><img alt="" referrerpolicy="no-referrer"><div class="fb">MPEG-Diffusion</div><span class="cr"></span></div>
+<span class="pill">Έρευνα</span><span class="pill">UT Austin · Roblox</span><span class="pill">Βίντεο</span>
+<h4>Το MPEG-Diffusion κάνει τα video models έως 4,8× ταχύτερα, αγνοώντας τα βαρετά σημεία</h4>
+<p>Μια ερευνητική μέθοδος από το UT Austin και τη Roblox, που δημοσιεύτηκε γύρω στις 14 Δεκεμβρίου, αποδίδει σε πλήρη ανάλυση μόνο τις οπτικά σημαντικές περιοχές του βίντεο και τις υπόλοιπες σε χαμηλή, και τις ενώνει με decoder μικτής ανάλυσης. Στο Wan 2.1 14B στα 720p χρησιμοποίησε περίπου 70% λιγότερα tokens και έτρεξε έως 4,8× ταχύτερα.</p>
+<p>Η ποιότητα πέφτει λίγο στις τυπικές μετρήσεις (VBench 85,3 → 83,9). Χρειάζεται υποστήριξη μέσα στην αρχιτεκτονική του μοντέλου, άρα δεν είναι ακόμη έτοιμο node για ComfyUI, και η άδεια δεν αναφέρεται.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Ο χρόνος παραγωγής είναι το βασικό κόστος των ανοιχτών video models σε τοπικές GPU. Αν τέτοιες μέθοδοι φτάσουν στο Wan και σε παρόμοια μοντέλα στο ComfyUI, οι επαναλήψεις σε previs και look-dev γίνονται πολύ φθηνότερες.</div>
 </div></div>
 <div class="grid">
-<div class="mini"><h4>👀 Αξίζει προσοχή: ο agent Ivy του Flora</h4><p>Το Flora, ο node-based δημιουργικός καμβάς, παρουσίασε τον Ivy, έναν agent που δουλεύει σε design whiteboard και συνδέεται με Photoshop και Figma. Άλλο ένα σημάδι ότι οι καμβάδες AI περνούν από την παραγωγή assets στην παράδοσή τους στα υπάρχοντα εργαλεία.</p></div>
-<div class="mini"><h4>👀 Αξίζει προσοχή: το Meta Edits γίνεται συνδρομητικό</h4><p>Η Meta πρόσθεσε στην εφαρμογή βίντεο Edits πλάνο $4,99 τον μήνα με 200 GB αποθηκευτικό χώρο στο cloud και υψηλότερα όρια στις λειτουργίες AI· η δωρεάν βαθμίδα έχει 10 GB. Η επεξεργασία σε πολλές συσκευές είναι υπό ανάπτυξη.</p></div>
+<div class="mini"><h4>👀 Αξίζει προσοχή: νέο Seedance</h4><p>Η Volcano Engine, το cloud της ByteDance, επιβεβαίωσε νέο video model Seedance για το συνέδριο FORCE στη Σαγκάη (16–18 Δεκ). Ανεπιβεβαίωτες αναφορές το λένε 2.6, με λήψεις 45 δευτερολέπτων και έως 70 αναφορές.</p></div>
+<div class="mini warn"><h4>⚠ Προσοχή: το GPT-5.2 φεύγει από το ChatGPT</h4><p>Η OpenAI απέσυρε το GPT-5.2 από το ChatGPT· οι παραλλαγές του πάνε πλέον στο GPT-5.5. Αποθηκευμένα prompts και custom GPTs ρυθμισμένα για το παλιό μοντέλο μπορεί να συμπεριφέρονται διαφορετικά.</p></div>
 </div>
 
 <h2 class="c3">Η μεγάλη εικόνα · μοντέλα & έρευνα</h2>
 <div class="grid">
-<div class="mini"><div class="banner" data-label="Gemini Transcribe 1" data-page="https://deepmind.google/models/gemini/" data-src="/img/2026-12-14/gemini-transcribe-1-3.jpg" data-credit="Google|Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Gemini Transcribe 1</div><span class="cr"></span></div><h4>Η Google βγάζει το Gemini Transcribe 1</h4><p>Η Google κυκλοφόρησε το Gemini Transcribe 1 για ηχογραφημένο ήχο και το Transcribe Live 1 για ομιλία σε πραγματικό χρόνο. Το πρώτο δέχεται έως 8 ώρες, δίνει timestamps ανά λέξη, ξεχωρίζει έως 8 ομιλητές σε σύντομες ηχογραφήσεις και δέχεται έως 1.000 δικούς σου όρους. Χρήσιμο για απομαγνητοφωνήσεις, logging και υπότιτλους.</p></div>
-<div class="mini"><div class="banner" data-label="Meta Muse" data-page="https://ai.meta.com/" data-src="" data-credit="Meta"><img alt="" referrerpolicy="no-referrer"><div class="fb">Meta Muse</div><span class="cr"></span></div><h4>Το Muse της Meta συνδέεται με Adobe και εργαλεία επιχειρήσεων</h4><p>Στις 10 Δεκ η Meta συνέδεσε τον βοηθό Muse με Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero και Zendesk, και ξεκίνησε δοκιμή επαγγελματικής συνδρομής Meta One. Η Meta σπρώχνει τον βοηθό της από το καταναλωτικό chat στο καθημερινό λογισμικό δουλειάς.</p></div>
-<div class="mini"><div class="banner" data-label="UK AI standards" data-page="https://www.aisi.gov.uk/" data-src="/img/2026-12-14/uk-ai-standards-1.jpg" data-credit="AI Security Institute|AI Security Institute|AI Security Institute"><img alt="" referrerpolicy="no-referrer"><div class="fb">UK AI standards</div><span class="cr"></span></div><h4>Το Ηνωμένο Βασίλειο δημοσιεύει προσχέδια προτύπων ασφάλειας AI</h4><p>Το AI Security Institute της Βρετανίας δημοσίευσε στις 10 Δεκ τρία προσχέδια εθελοντικών προτύπων ασφάλειας AI, ενόψει συνομιλιών στο G20. Έρχονται μετά το αίτημα της Microsoft την προηγούμενη εβδομάδα για νόμο ασφάλειας AI στις ΗΠΑ, καθώς οι κυβερνήσεις περνούν από τις αρχές σε κανόνες που ελέγχονται.</p></div>
+<div class="mini"><div class="banner" data-label="OpenAI Skydive" data-page="https://openai.com/" data-src="" data-credit="OpenAI"><img alt="" referrerpolicy="no-referrer"><div class="fb">OpenAI Skydive</div><span class="cr"></span></div><h4>Το Skydive της OpenAI χειρίζεται ένα Mac για σένα</h4><p>Το Skydive, που κυκλοφόρησε στις 14 Δεκ, είναι λειτουργία του ChatGPT για macOS που βλέπει ζωντανά την οθόνη και εκτελεί οδηγίες με φωνή ή κείμενο. Σύμφωνα με αναφορές είναι για Plus και πάνω, με την ταχύτερη ρύθμιση στο Pro· η διαθεσιμότητα στον ΕΟΧ δεν είναι σαφής.</p></div>
+<div class="mini"><div class="banner" data-label="Genmo Mochi 2" data-page="https://genmo.ai/blog/mochi2" data-src="" data-credit="Genmo"><img alt="" referrerpolicy="no-referrer"><div class="fb">Genmo Mochi 2</div><span class="cr"></span></div><h4>Το Mochi 2 της Genmo είναι world model 45B</h4><p>Η startup πίσω από το Mochi 1 κυκλοφόρησε στις 14 Δεκ το Mochi 2, ένα world model mixture-of-experts 45B που προβλέπει βίντεο και ελέγχει πραγματικά ρομπότ, με 59,6% στο MolmoSpaces. Δεν διευκρινίστηκε αν τα weights είναι ανοιχτά.</p></div>
+<div class="mini"><div class="banner" data-label="Nemotron 3.5 Decision" data-page="https://huggingface.co/nvidia" data-src="" data-credit="NVIDIA"><img alt="" referrerpolicy="no-referrer"><div class="fb">Nemotron 3.5 Decision</div><span class="cr"></span></div><h4>Η NVIDIA ανοίγει μικρό μοντέλο αποφάσεων για agents</h4><p>Το Nemotron 3.5 Decision είναι ανοιχτό μοντέλο 8B που επιλέγει το επόμενο βήμα ενός agent από επιτρεπτές επιλογές και βαθμολογεί τη βεβαιότητά του, με διάμεση καθυστέρηση περίπου 18 ms. Διατίθεται στο Hugging Face και στο OpenRouter.</p></div>
 </div>
 
 <div class="ainote"><b>⚠ ΦΤΙΑΓΜΕΝΟ ΜΕ AI</b><p>Το Signal/Noise συγκεντρώνεται, γράφεται, μεταφράζεται και δημοσιεύεται αυτόματα από AI (Claude), χωρίς να το ελέγχει άνθρωπος πριν βγει κάθε τεύχος. Μπορεί να περιέχει λάθη, ελλιπή στοιχεία ή πληροφορίες που έχουν αλλάξει στο μεταξύ. Πριν βασιστείς σε κάτι από εδώ, όπως τιμές, ημερομηνίες, άδειες χρήσης ή δυνατότητες, έλεγξε τις αρχικές πηγές παρακάτω.</p></div>
 <h2 id="sources">Πηγές</h2>
 <ul class="src">
-<li><a href="https://bfl.ai/blog/flux-3-1-video">Black Forest Labs: FLUX 3.1 Video</a></li>
-<li><a href="https://cryptobriefing.com/black-forest-labs-flux-3-1-video-launch/">Crypto Briefing: FLUX 3.1 Video launch</a></li>
-<li><a href="https://www.ai.joaoqueiros.com/blog/worldofai-gpt63-astra-gallium-ultra-flux-video">João Queirós: AI roundup, 10 Dec</a></li>
-<li><a href="https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version">Midjourney: model versions</a></li>
-<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/">The Neuron: AI digest, 11 Dec</a></li>
-<li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google: new updates to SynthID Detector</a></li>
-<li><a href="https://www.wired.com/story/flora-ai-ivy-agent/">Wired: Flora’s Ivy agent</a></li>
-<li><a href="https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/">TechCrunch: Meta adds a paid plan to Edits</a></li>
-<li><a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model">The Verge: Gemini Transcribe Live 1</a></li>
-<li><a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/">TechCrunch: Muse integrates with Adobe, HubSpot and more</a></li>
-<li><a href="https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week">MarketingProfs: AI update, 11 Dec (UK draft standards)</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Google DeepMind: Lyria 4</a></li>
+<li><a href="https://9to5google.com/2026/12/15/lyria-4-music/">9to5Google: Lyria 4</a></li>
+<li><a href="https://elevenlabs.io/blog/eleven-dubbing-v2-5">ElevenLabs: Eleven Dubbing v2.5</a></li>
+<li><a href="https://aienews.org/digest/2026-12-15/">AI News Hub: digest, 15 Dec</a></li>
+<li><a href="https://www.kombitz.com/2026/12/14/mpeg-diffusion-4-8x-faster-ai-video-generation/">Kombitz: MPEG-Diffusion</a></li>
+<li><a href="https://dennismenn.github.io/mpeg-diffusion/">MPEG-Diffusion project page</a></li>
+<li><a href="https://kie.ai/blog/what-is-seedance-2-6">Kie.ai: what is Seedance 2.6 (reports)</a></li>
+<li><a href="https://aiweekly.co/ai-news-today/edition/2026-12-16">AI Weekly: 16 Dec (Skydive, GPT-5.2, Nemotron)</a></li>
+<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron: AI digest, 16 Dec</a></li>
+<li><a href="https://alphasignal.ai/news/genmo-s-mochi-2-controls-real-robots-and-simulates-physics-with-one-45b-model">AlphaSignal: Genmo Mochi 2</a></li>
+<li><a href="https://genmo.ai/blog/mochi2">Genmo: Mochi 2</a></li>
 </ul>
 
 <footer>SIGNAL/NOISE · επιμέλεια: Claude για όσους δουλεύουν σε VFX, motion και promo · <a href="/el/archive.html" style="color:inherit">όλα τα τεύχη</a></footer>

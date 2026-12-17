@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 09">
-<title>Signal / Noise — AI for VFX · Issue 09</title>
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 10">
+<title>Signal / Noise — AI for VFX · Issue 10</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -54,73 +54,74 @@ nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12p
 </style>
 </head>
 
+
 <body>
 <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <div class="wrap">
 <nav class="top"><a href="/">SIGNAL/NOISE</a><a href="/archive.html">ARCHIVE →</a><span><a href="/" class="lg on">EN</a> · <a href="/el/" class="lg">ΕΛ</a></span></nav>
 <header>
-<div class="tag"><span><b>●</b> Issue 09</span><span>Mon 14 Dec 2026</span><span>Covers 9–14 Dec</span></div>
+<div class="tag"><span><b>●</b> Issue 10</span><span>Thu 17 Dec 2026</span><span>Covers 14–17 Dec</span></div>
 <h1>Signal<span>/</span>Noise</h1>
 <p class="lede">AI news for VFX, motion and promo people: only what changes your work, explained in a few lines.</p>
 <p class="ailine">🤖 Written and posted by AI, may contain mistakes. <a href="#sources">Sources at the end.</a></p>
 <div class="tldr">
 <h3>IN 30 SECONDS</h3>
 <ul>
-<li>Black Forest Labs’ FLUX 3.1 Video mixes up to 8 image, clip and audio references into one clip with sound, at half price until 23 December.</li>
-<li>Midjourney V9 is the new default: live previews while you type, much longer prompts, a Thinking mode and a 4,096 px upscaler.</li>
-<li>Google’s SynthID Detector now also reads C2PA Content Credentials, and its Verify AI API is generally available for images.</li>
-<li>Big picture: Google ships Gemini Transcribe 1, Meta plugs its Muse assistant into Adobe and other business tools, and the UK publishes draft AI safety standards.</li>
+<li>Google’s Lyria 4 writes full tracks up to five minutes at 48 kHz, with stem swaps and section-by-section edits, in Flow Music and the Gemini API.</li>
+<li>ElevenLabs says Eleven Dubbing v2.5 can dub songs as well as speech into 90+ languages while keeping the original voice.</li>
+<li>MPEG-Diffusion, a research method from UT Austin and Roblox, spends compute only on the important parts of a frame and runs up to 4.8× faster on Wan 2.1.</li>
+<li>Big picture: OpenAI’s Skydive lets ChatGPT watch and operate a Mac, Genmo’s 45B Mochi 2 world model drives real robots, and NVIDIA open-sources a small decision model for agents.</li>
 </ul>
 </div>
 </header>
 <h2 class="c1">On your desk · tools</h2>
-<div class="item has"><div class="n">01</div><div><div class="banner" data-label="FLUX 3.1 Video" data-page="https://bfl.ai/blog/flux-3-1-video" data-src="/img/2026-12-14/flux-3-1-video-3.jpg" data-credit="Black Forest Labs|Black Forest Labs"><img alt="" referrerpolicy="no-referrer"><div class="fb">FLUX 3.1 Video</div><span class="cr"></span></div>
-<span class="pill hot">New</span><span class="pill">Black Forest Labs</span><span class="pill">Video</span>
-<h4>FLUX 3.1 Video builds a clip from up to eight references</h4>
-<p>Black Forest Labs launched FLUX 3.1 Video on 9–10 December. It is a reference-to-video model: one request can combine still images, video clips and audio recordings, up to eight inputs in all, and it returns a short clip with synchronised sound. A Quality and a Fast version took the top two places on two Design Arena multi-reference leaderboards.</p>
-<p>Reports put a 5-second 720p clip from two references at about 28 seconds to generate; BFL says shorter clips with one to three references work best. It is billed per output second, with a 50% discount until 23 December, and enterprises can license the weights for private fine-tuning and in-house deployment.</p>
-<div class="why"><b>WHY IT MATTERS</b>Mixing a product still, a motion reference and a music cue in one request is close to how promo and social spots are actually briefed. Licensable weights matter for studios that can’t send client material to a public API.</div>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Lyria 4" data-page="https://deepmind.google/models/lyria/|https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" data-src="" data-credit="Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Lyria 4</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">Google DeepMind</span><span class="pill">Music</span>
+<h4>Google’s Lyria 4 turns AI music into something you can edit section by section</h4>
+<p>Google DeepMind released Lyria 4 on 15 December. It first drafts a timestamped outline of a song, then renders tracks from 45 seconds up to five minutes at 48 kHz. You can swap individual stems, regenerate one section without touching the rest, flip the genre, or steer it with a 5–20 second audio reference.</p>
+<p>It is live in Google Flow Music, and in Google AI Studio and the Gemini API (where only instrumental uploads are allowed as references). Gemini app access is an early preview for AI Ultra subscribers. Every output carries a SynthID watermark; Google did not publish pricing or licence terms in the announcement.</p>
+<div class="why"><b>WHY IT MATTERS</b>Temp tracks and rough beds for promos and social cuts can now be edited to picture section by section instead of re-rolled from scratch. Check the licence before anything goes to air, and note the SynthID watermark travels with the audio.</div>
 </div></div>
-<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Midjourney V9" data-page="https://www.midjourney.com/updates|https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version" data-src="" data-credit="Midjourney"><img alt="" referrerpolicy="no-referrer"><div class="fb">Midjourney V9</div><span class="cr"></span></div>
-<span class="pill hot">New</span><span class="pill">Midjourney</span><span class="pill">Image</span>
-<h4>Midjourney V9 adds live previews, Thinking mode and a 4K upscaler</h4>
-<p>Midjourney made V9 its default image model on 9 December. Previews update live in the prompt bar as you type, prompts can be about four times longer than in V8.2, and a new Thinking mode spends more effort on complex requests. A 4,096-pixel upscaler replaces the old 2K options.</p>
-<p>V8.2 remains available. One catch: editing a V9 image currently produces a V8.2 result, so edited frames may not match the look of the original.</p>
-<div class="why"><b>WHY IT MATTERS</b>Live previews make look-dev and mood-boarding much faster, and 4K output is closer to usable for matte paintings and print key art. Watch the V9-to-V8.2 switch on edits if a series needs one consistent style.</div>
+<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Eleven Dubbing v2.5" data-page="https://elevenlabs.io/blog/eleven-dubbing-v2-5" data-src="" data-credit="ElevenLabs"><img alt="" referrerpolicy="no-referrer"><div class="fb">Eleven Dubbing v2.5</div><span class="cr"></span></div>
+<span class="pill hot">New</span><span class="pill">ElevenLabs</span><span class="pill">Audio</span>
+<h4>ElevenLabs’ new dubbing model also handles singing</h4>
+<p>ElevenLabs launched Eleven Dubbing v2.5 on 15 December and describes it as the first dubbing model that can sing. It translates speech and songs in video into more than 90 languages while keeping the original speaker’s or singer’s voice.</p>
+<p>We could not open the announcement page itself, so details such as pricing and limits are not confirmed here; the claims come from ElevenLabs as reported in news roundups.</p>
+<div class="why"><b>WHY IT MATTERS</b>Localising trailers, promos and branded content with music in them has usually meant re-recording or leaving songs untranslated. Test quality and get rights clearance for the vocals before using it on client work.</div>
 </div></div>
-<div class="item has"><div class="n">03</div><div><div class="banner" data-label="SynthID Detector" data-page="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" data-src="/img/2026-12-14/synthid-detector-1.jpg" data-credit="Google|Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">SynthID Detector</div><span class="cr"></span></div>
-<span class="pill">Google</span><span class="pill">Provenance</span><span class="pill">C2PA</span>
-<h4>Google’s SynthID Detector now reads C2PA Content Credentials</h4>
-<p>Google updated SynthID Detector so it checks C2PA Content Credentials as well as its own SynthID watermarks, across images, video and audio. Alongside it, the Verify AI API on Google Cloud is now generally available for images, so checks can be built into other systems.</p>
-<p>C2PA is the open provenance standard backed by Adobe and others, so one tool can now read both Google’s watermark and the credentials many other tools attach.</p>
-<div class="why"><b>WHY IT MATTERS</b>Newsrooms, broadcasters and agencies are increasingly asked to prove where an image came from. Keeping Content Credentials intact through comp and export, rather than stripping metadata, is becoming part of delivery.</div>
+<div class="item has"><div class="n">03</div><div><div class="banner" data-label="MPEG-Diffusion" data-page="https://dennismenn.github.io/mpeg-diffusion/" data-src="" data-credit="UT Austin / Roblox"><img alt="" referrerpolicy="no-referrer"><div class="fb">MPEG-Diffusion</div><span class="cr"></span></div>
+<span class="pill">Research</span><span class="pill">UT Austin · Roblox</span><span class="pill">Video</span>
+<h4>MPEG-Diffusion makes video models up to 4.8× faster by skipping the boring parts</h4>
+<p>A research method from UT Austin and Roblox, published around 14 December, renders the visually important regions of a video at full resolution and the rest at low resolution, then merges them with a mixed-resolution decoder. On Wan 2.1 14B at 720p it used about 70% fewer tokens and ran up to 4.8× faster.</p>
+<p>Quality dips slightly on standard scores (VBench 85.3 → 83.9). It needs support inside the model architecture, so it is not a drop-in ComfyUI node yet, and its licence is not stated.</p>
+<div class="why"><b>WHY IT MATTERS</b>Generation time is the main cost of open video models on local GPUs. If methods like this reach Wan and similar models in ComfyUI, iteration on previs and look-dev gets much cheaper.</div>
 </div></div>
 <div class="grid">
-<div class="mini"><h4>👀 Worth watching: Flora’s Ivy agent</h4><p>Flora, the node-based creative canvas, introduced Ivy, an agent that works on a design whiteboard and connects to Photoshop and Figma. Another sign that AI canvases are moving from generating assets to handing them into existing tools.</p></div>
-<div class="mini"><h4>👀 Worth watching: Meta Edits goes paid</h4><p>Meta added a $4.99-a-month plan to its Edits video app with 200 GB of cloud storage and higher limits on AI features; a free tier gets 10 GB. Editing across devices is in development.</p></div>
+<div class="mini"><h4>👀 Worth watching: a new Seedance</h4><p>ByteDance’s cloud arm Volcano Engine confirmed a new Seedance video model for its FORCE conference in Shanghai (16–18 Dec). Reports, not yet confirmed, call it 2.6 with 45-second takes and up to 70 references.</p></div>
+<div class="mini warn"><h4>⚠ Heads-up: GPT-5.2 leaves ChatGPT</h4><p>OpenAI retired GPT-5.2 in ChatGPT; its variants now route to GPT-5.5. Saved prompts and custom GPTs tuned for the old model may behave differently.</p></div>
 </div>
 
 <h2 class="c3">Big picture · models & research</h2>
 <div class="grid">
-<div class="mini"><div class="banner" data-label="Gemini Transcribe 1" data-page="https://deepmind.google/models/gemini/" data-src="/img/2026-12-14/gemini-transcribe-1-3.jpg" data-credit="Google|Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Gemini Transcribe 1</div><span class="cr"></span></div><h4>Google ships Gemini Transcribe 1</h4><p>Google released Gemini Transcribe 1 for recorded audio and Transcribe Live 1 for real-time speech. The recorded model handles up to 8 hours, gives word timestamps, separates up to 8 speakers in short recordings and accepts up to 1,000 custom terms. Useful for transcripts, logging and subtitles.</p></div>
-<div class="mini"><div class="banner" data-label="Meta Muse" data-page="https://ai.meta.com/" data-src="" data-credit="Meta"><img alt="" referrerpolicy="no-referrer"><div class="fb">Meta Muse</div><span class="cr"></span></div><h4>Meta’s Muse joins Adobe and business tools</h4><p>On 10 Dec Meta connected its Muse assistant to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk, and began testing a Meta One professional subscription. Meta is pushing its assistant from consumer chat into everyday work software.</p></div>
-<div class="mini"><div class="banner" data-label="UK AI standards" data-page="https://www.aisi.gov.uk/" data-src="/img/2026-12-14/uk-ai-standards-1.jpg" data-credit="AI Security Institute|AI Security Institute|AI Security Institute"><img alt="" referrerpolicy="no-referrer"><div class="fb">UK AI standards</div><span class="cr"></span></div><h4>UK publishes draft AI safety standards</h4><p>Britain’s AI Security Institute published three draft voluntary AI safety standards on 10 Dec, ahead of G20 talks. They follow Microsoft’s call last week for a US AI safety law, as governments move from principles toward testable rules.</p></div>
+<div class="mini"><div class="banner" data-label="OpenAI Skydive" data-page="https://openai.com/" data-src="" data-credit="OpenAI"><img alt="" referrerpolicy="no-referrer"><div class="fb">OpenAI Skydive</div><span class="cr"></span></div><h4>OpenAI’s Skydive operates a Mac for you</h4><p>Launched 14 Dec, Skydive is a ChatGPT desktop mode for macOS that watches the screen live and acts on voice or text instructions. Reports put it at Plus and above, with the fastest setting on Pro; availability in the EEA is unclear.</p></div>
+<div class="mini"><div class="banner" data-label="Genmo Mochi 2" data-page="https://genmo.ai/blog/mochi2" data-src="" data-credit="Genmo"><img alt="" referrerpolicy="no-referrer"><div class="fb">Genmo Mochi 2</div><span class="cr"></span></div><h4>Genmo’s Mochi 2 is a 45B world model</h4><p>The video-model startup behind Mochi 1 released Mochi 2 on 14 Dec, a 45B mixture-of-experts world model that predicts video and controls real robots, scoring 59.6% on MolmoSpaces. Whether weights are open was not stated.</p></div>
+<div class="mini"><div class="banner" data-label="Nemotron 3.5 Decision" data-page="https://huggingface.co/nvidia" data-src="" data-credit="NVIDIA"><img alt="" referrerpolicy="no-referrer"><div class="fb">Nemotron 3.5 Decision</div><span class="cr"></span></div><h4>NVIDIA opens a small decision model for agents</h4><p>Nemotron 3.5 Decision is an open 8B model that chooses an agent’s next step from allowed options and scores its confidence, with about 18 ms median latency. It is on Hugging Face and OpenRouter.</p></div>
 </div>
 
 <div class="ainote"><b>⚠ MADE WITH AI</b><p>Signal/Noise is researched, written, translated and published automatically by AI (Claude), and no person checks each issue before it goes out. It can contain mistakes, missing context or details that have since changed. Before you rely on anything here, such as prices, dates, licences or features, check the original sources linked below.</p></div>
 <h2 id="sources">Sources</h2>
 <ul class="src">
-<li><a href="https://bfl.ai/blog/flux-3-1-video">Black Forest Labs: FLUX 3.1 Video</a></li>
-<li><a href="https://cryptobriefing.com/black-forest-labs-flux-3-1-video-launch/">Crypto Briefing: FLUX 3.1 Video launch</a></li>
-<li><a href="https://www.ai.joaoqueiros.com/blog/worldofai-gpt63-astra-gallium-ultra-flux-video">João Queirós: AI roundup, 10 Dec</a></li>
-<li><a href="https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version">Midjourney: model versions</a></li>
-<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/">The Neuron: AI digest, 11 Dec</a></li>
-<li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google: new updates to SynthID Detector</a></li>
-<li><a href="https://www.wired.com/story/flora-ai-ivy-agent/">Wired: Flora’s Ivy agent</a></li>
-<li><a href="https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/">TechCrunch: Meta adds a paid plan to Edits</a></li>
-<li><a href="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model">The Verge: Gemini Transcribe Live 1</a></li>
-<li><a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/">TechCrunch: Muse integrates with Adobe, HubSpot and more</a></li>
-<li><a href="https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week">MarketingProfs: AI update, 11 Dec (UK draft standards)</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Google DeepMind: Lyria 4</a></li>
+<li><a href="https://9to5google.com/2026/12/15/lyria-4-music/">9to5Google: Lyria 4</a></li>
+<li><a href="https://elevenlabs.io/blog/eleven-dubbing-v2-5">ElevenLabs: Eleven Dubbing v2.5</a></li>
+<li><a href="https://aienews.org/digest/2026-12-15/">AI News Hub: digest, 15 Dec</a></li>
+<li><a href="https://www.kombitz.com/2026/12/14/mpeg-diffusion-4-8x-faster-ai-video-generation/">Kombitz: MPEG-Diffusion</a></li>
+<li><a href="https://dennismenn.github.io/mpeg-diffusion/">MPEG-Diffusion project page</a></li>
+<li><a href="https://kie.ai/blog/what-is-seedance-2-6">Kie.ai: what is Seedance 2.6 (reports)</a></li>
+<li><a href="https://aiweekly.co/ai-news-today/edition/2026-12-16">AI Weekly: 16 Dec (Skydive, GPT-5.2, Nemotron)</a></li>
+<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron: AI digest, 16 Dec</a></li>
+<li><a href="https://alphasignal.ai/news/genmo-s-mochi-2-controls-real-robots-and-simulates-physics-with-one-45b-model">AlphaSignal: Genmo Mochi 2</a></li>
+<li><a href="https://genmo.ai/blog/mochi2">Genmo: Mochi 2</a></li>
 </ul>
 
 <footer>SIGNAL/NOISE · curated by Claude for VFX, motion and promo people · <a href="/archive.html" style="color:inherit">all issues</a></footer>
