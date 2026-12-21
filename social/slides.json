@@ -1,8 +1,9 @@
-{"issue":"10","date":"17 DEC 2026",
-"summary":"Google's Lyria 4 makes AI music editable section by section, ElevenLabs dubs songs, and MPEG-Diffusion speeds up video models 4.8×.",
-"stories":[
-{"tag":"GOOGLE · LYRIA 4","head":"AI music you can edit by section","dek":"Five-minute 48 kHz tracks with stem swaps, section redos and audio references, in Flow Music and Gemini API.","image":"img/2026-12-17/lyria-4-3.jpg","credit":"Google"},
-{"tag":"ELEVENLABS · DUBBING V2.5","head":"A dubbing model that can sing","dek":"Speech and songs dubbed into 90+ languages while keeping the original voice.","image":"img/2026-12-17/eleven-dubbing-v2-5-2.jpg","credit":"ElevenLabs"},
-{"tag":"RESEARCH · MPEG-DIFFUSION","head":"Video models up to 4.8× faster","dek":"Full resolution only where it matters: ~70% fewer tokens on Wan 2.1 with a small quality cost."}],
-"cover_images":["img/2026-12-17/genmo-mochi-2-2.jpg"],
-"caption":"Signal/Noise · Issue 10 📡\nAI music gets editable, dubbing learns to sing.\n\n▸ Google Lyria 4: five-minute AI tracks you can edit stem by stem and section by section\n▸ ElevenLabs Dubbing v2.5 dubs songs as well as speech into 90+ languages\n▸ MPEG-Diffusion research makes open video models up to 4.8× faster\n\nAlso inside: OpenAI's Skydive operates a Mac, Genmo's Mochi 2 world model\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
+{"issue": "11", "date": "21 DEC 2026",
+"summary": "ByteDance's Seedance 2.6 goes native 4K, Meta's Muse Video 2 makes 30-second clips with sound, and Seedream 5.5 outputs layered images.",
+"stories": [
+{"tag": "BYTEDANCE · SEEDANCE 2.6", "head": "Seedance 2.6 goes native 4K", "dek": "Better editing, clip extension and shot-to-shot consistency, plus a faster Flash version."},
+{"tag": "META · MUSE VIDEO 2", "head": "30-second clips with sound and keyframe edits", "dek": "Image, video or audio references, and API pricing of $0.08 per second.", "image": "img/2026-12-21/muse-video-2-2.jpg", "credit": "Meta"},
+{"tag": "BYTEDANCE · SEEDREAM 5.5", "head": "Layered images with transparent backgrounds", "dek": "Plus SeedAudio 1.5 for sound from picture and Seed3D 3.0 with 8K textures.", "image": "img/2026-12-21/seedream-5-5-1.jpg", "credit": "ByteDance"}
+],
+"cover_images": ["img/2026-12-21/muse-video-2-2.jpg"],
+"caption": "Signal/Noise · Issue 11 📡\nThe week's AI news for VFX, motion and promo.\n\n▸ ByteDance's Seedance 2.6 adds native 4K and better editing\n▸ Meta's Muse Video 2: 30-second clips with sound and keyframe edits\n▸ Seedream 5.5 outputs layered images with transparent backgrounds\n\nAlso inside: HeyGen open-sources Hyperframes · Mistral 5 open weights\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
