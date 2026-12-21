@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 10">
-<title>Signal / Noise — AI for VFX · Issue 10</title>
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 11">
+<title>Signal / Noise — AI for VFX · Issue 11</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -60,68 +60,75 @@ nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12p
 <div class="wrap">
 <nav class="top"><a href="/el/">SIGNAL/NOISE</a><a href="/el/archive.html">ΑΡΧΕΙΟ →</a><span><a href="/" class="lg">EN</a> · <a href="/el/" class="lg on">ΕΛ</a></span></nav>
 <header>
-<div class="tag"><span><b>●</b> Τεύχος 10</span><span>Πεμ 17 Δεκ 2026</span><span>Καλύπτει 14–17 Δεκ</span></div>
+<div class="tag"><span><b>●</b> Τεύχος 11</span><span>Δευ 21 Δεκ 2026</span><span>Καλύπτει 16–21 Δεκ</span></div>
 <h1>Signal<span>/</span>Noise</h1>
 <p class="lede">Νέα AI για όσους δουλεύουν σε VFX, motion και promo: μόνο ό,τι αλλάζει τη δουλειά σου, σε λίγες γραμμές.</p>
 <p class="ailine">🤖 Γραμμένο και δημοσιευμένο από AI, μπορεί να περιέχει λάθη. <a href="#sources">Πηγές στο τέλος.</a></p>
 <div class="tldr">
 <h3>ΜΕ ΜΙΑ ΜΑΤΙΑ, 30 ΔΕΥΤΕΡΟΛΕΠΤΑ</h3>
 <ul>
-<li>Το Lyria 4 της Google γράφει ολόκληρα κομμάτια έως πέντε λεπτά στα 48 kHz, με αλλαγή stems και επεξεργασία ανά ενότητα, στο Flow Music και στο Gemini API.</li>
-<li>Η ElevenLabs λέει ότι το Eleven Dubbing v2.5 μεταγλωττίζει και τραγούδια, όχι μόνο ομιλία, σε 90+ γλώσσες, κρατώντας την αρχική φωνή.</li>
-<li>Το MPEG-Diffusion, ερευνητική μέθοδος από UT Austin και Roblox, ξοδεύει υπολογιστική ισχύ μόνο στα σημαντικά σημεία του κάδρου και τρέχει έως 4,8× ταχύτερα στο Wan 2.1.</li>
-<li>Μεγάλη εικόνα: το Skydive της OpenAI αφήνει το ChatGPT να βλέπει και να χειρίζεται ένα Mac, το world model Mochi 2 (45B) της Genmo οδηγεί πραγματικά ρομπότ, και η NVIDIA ανοίγει ένα μικρό μοντέλο αποφάσεων για agents.</li>
+<li>Η ByteDance κυκλοφόρησε το Seedance 2.6 σε flagship έκδοση με 4K και ταχύτερη έκδοση Flash, με καλύτερο editing, επέκταση clip και συνέπεια ανάμεσα σε πλάνα.</li>
+<li>Το Muse Video 2 της Meta φτιάχνει clips 30 δευτερολέπτων με συγχρονισμένο ήχο, αλλαγές σε keyframe και αναφορές εικόνας, βίντεο ή ήχου, με 0,08 $ ανά δευτερόλεπτο μέσω API.</li>
+<li>Η ByteDance έδειξε επίσης Seedream 5.5 (layers και διάφανο φόντο), SeedAudio 1.5 (ήχος από την εικόνα) και Seed3D 3.0· η HeyGen άνοιξε τον κώδικα του Hyperframes, που κάνει render βίντεο από HTML.</li>
+<li>Μεγάλη εικόνα: τα Mistral 5 Flash και Nano έρχονται ως open-weight previews, η Thinking Machines ανοίγει βοηθό με φωνή, κάμερα και οθόνη, και η Google βγάζει full-duplex φωνητικό μοντέλο.</li>
 </ul>
 </div>
 </header>
 <h2 class="c1">Στο γραφείο σου · εργαλεία</h2>
-<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Lyria 4" data-page="https://deepmind.google/models/lyria/|https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" data-src="/img/2026-12-17/lyria-4-3.jpg" data-credit="Google|Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Lyria 4</div><span class="cr"></span></div>
-<span class="pill hot">Νέο</span><span class="pill">Google DeepMind</span><span class="pill">Μουσική</span>
-<h4>Με το Lyria 4 η μουσική AI γίνεται επεξεργάσιμη ανά ενότητα</h4>
-<p>Η Google DeepMind κυκλοφόρησε το Lyria 4 στις 15 Δεκεμβρίου. Πρώτα φτιάχνει ένα περίγραμμα του κομματιού με χρονικές σημάνσεις και μετά αποδίδει κομμάτια από 45 δευτερόλεπτα έως πέντε λεπτά στα 48 kHz. Μπορείς να αλλάξεις μεμονωμένα stems, να ξαναφτιάξεις μία ενότητα χωρίς να αγγίξεις τις υπόλοιπες, να αλλάξεις είδος ή να το κατευθύνεις με ένα audio reference 5–20 δευτερολέπτων.</p>
-<p>Είναι διαθέσιμο στο Google Flow Music, στο Google AI Studio και στο Gemini API (όπου ως reference επιτρέπονται μόνο instrumental αρχεία). Στην εφαρμογή Gemini είναι πρώιμη προεπισκόπηση για συνδρομητές AI Ultra. Κάθε αποτέλεσμα φέρει υδατογράφημα SynthID· η Google δεν ανακοίνωσε τιμές ή όρους άδειας.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Τα temp tracks και τα μουσικά χαλιά για promos και social cuts μπορούν πλέον να προσαρμόζονται στην εικόνα ανά ενότητα, αντί να ξαναβγαίνουν από την αρχή. Έλεγξε την άδεια πριν βγει κάτι στον αέρα· το SynthID μένει μέσα στον ήχο.</div>
+<div class="item has"><div class="n">01</div><div><div class="banner" data-label="Seedance 2.6" data-page="https://seed.bytedance.com/en/seedance|https://www.volcengine.com/" data-src="" data-credit="ByteDance"><img alt="" referrerpolicy="no-referrer"><div class="fb">Seedance 2.6</div><span class="cr"></span></div>
+<span class="pill hot">Νέο</span><span class="pill">ByteDance</span><span class="pill">Βίντεο</span>
+<h4>Το Seedance 2.6 φέρνει native 4K και ταχύτερη έκδοση Flash</h4>
+<p>Η Volcano Engine, ο cloud βραχίονας της ByteDance, παρουσίασε το Seedance 2.6 στο συνέδριο FORCE στη Σαγκάη στις 16 Δεκεμβρίου. Η flagship έκδοση βγάζει 720p, 1080p και native 4K· η Flash καλύπτει 720p και 1080p. Η ByteDance λέει ότι βελτιώθηκαν η σταθερότητα της κίνησης, η πιστότητα στο prompt και η συνέπεια ανάμεσα σε πλάνα, όπως και η δημιουργία από αναφορές, το editing βίντεο και η επέκταση clip.</p>
+<p>Η διάθεση ξεκίνησε στις εφαρμογές της ByteDance, με πρόσβαση μέσω API «σύντομα»· τιμές δεν ανακοινώθηκαν. Η εταιρεία είπε επίσης ότι το Seedance 3.0 αναμένεται γύρω από την Πρωτοχρονιά της Κίνας (Φεβρουάριο).</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Το native 4K και η καλύτερη συνέπεια ανάμεσα σε πλάνα φέρνουν τα AI clips πιο κοντά σε χρήσιμα plates και inserts, όχι μόνο σε περιεχόμενο για social. Περίμενε τους όρους του API και δοκίμασέ το απέναντι στο μοντέλο που ήδη χρησιμοποιείς πριν αλλάξεις pipeline.</div>
 </div></div>
-<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Eleven Dubbing v2.5" data-page="https://elevenlabs.io/blog/eleven-dubbing-v2-5" data-src="/img/2026-12-17/eleven-dubbing-v2-5-2.jpg" data-credit="ElevenLabs|ElevenLabs"><img alt="" referrerpolicy="no-referrer"><div class="fb">Eleven Dubbing v2.5</div><span class="cr"></span></div>
-<span class="pill hot">Νέο</span><span class="pill">ElevenLabs</span><span class="pill">Ήχος</span>
-<h4>Το νέο μοντέλο μεταγλώττισης της ElevenLabs τραγουδάει κιόλας</h4>
-<p>Η ElevenLabs παρουσίασε το Eleven Dubbing v2.5 στις 15 Δεκεμβρίου και το περιγράφει ως το πρώτο μοντέλο μεταγλώττισης που μπορεί να τραγουδήσει. Μεταφράζει ομιλία και τραγούδια μέσα σε βίντεο σε πάνω από 90 γλώσσες, κρατώντας τη φωνή του αρχικού ομιλητή ή τραγουδιστή.</p>
-<p>Δεν μπορέσαμε να ανοίξουμε την ίδια την ανακοίνωση, οπότε λεπτομέρειες όπως τιμές και όρια δεν επιβεβαιώνονται εδώ· οι ισχυρισμοί είναι της ElevenLabs, όπως μεταφέρθηκαν σε συνόψεις ειδήσεων.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Η τοπικοποίηση trailers, promos και branded content με μουσική σήμαινε συνήθως νέα ηχογράφηση ή αμετάφραστα τραγούδια. Δοκίμασε την ποιότητα και εξασφάλισε τα δικαιώματα για τα φωνητικά πριν το χρησιμοποιήσεις σε δουλειά πελάτη.</div>
+<div class="item has"><div class="n">02</div><div><div class="banner" data-label="Muse Video 2" data-page="https://research.meta.ai/blog/muse-video2-and-image2|https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/" data-src="" data-credit="Meta"><img alt="" referrerpolicy="no-referrer"><div class="fb">Muse Video 2</div><span class="cr"></span></div>
+<span class="pill hot">Νέο</span><span class="pill">Meta</span><span class="pill">Βίντεο</span><span class="pill">Εικόνα</span>
+<h4>Το Muse Video 2 της Meta κάνει clips 30 δευτερολέπτων με ήχο και αλλαγές σε keyframe</h4>
+<p>Η Meta κυκλοφόρησε τα Muse Video 2 και Muse Image 2 στις 16 Δεκεμβρίου. Το μοντέλο βίντεο φτιάχνει clips έως 30 δευτερόλεπτα με ήχο συγχρονισμένο με την εικόνα, δέχεται εικόνες, βίντεο ή ήχο ως αναφορές, επεκτείνει ένα clip από το τελευταίο του καρέ και σε αφήνει να διαλέξεις keyframe και να περιγράψεις μια αλλαγή σε εκείνο το σημείο. Η Meta δείχνει και ροή από 3D previs σε τελικό πλάνο.</p>
+<p>Και τα δύο είναι διαθέσιμα στο Muse app, στο Meta AI, στο Instagram και στο Edits, και για developers στο Meta Model API με 0,08 $ ανά δευτερόλεπτο βίντεο και 0,01 $ ανά εικόνα. Τα αποτελέσματα φέρουν αόρατο watermark της Meta. Η Meta δεν είπε σε ποιες περιοχές θα είναι διαθέσιμα.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Με τόσο χαμηλή τιμή ανά δευτερόλεπτο, οι δοκιμές για animatics και cutdowns για social κοστίζουν ελάχιστα, και οι αλλαγές σε επίπεδο keyframe μοιάζουν περισσότερο με τον τρόπο που δίνονται notes στο μοντάζ. Η ροή previs-σε-πλάνο αξίζει μια ματιά για pitches.</div>
 </div></div>
-<div class="item has"><div class="n">03</div><div><div class="banner" data-label="MPEG-Diffusion" data-page="https://dennismenn.github.io/mpeg-diffusion/" data-src="" data-credit="UT Austin / Roblox"><img alt="" referrerpolicy="no-referrer"><div class="fb">MPEG-Diffusion</div><span class="cr"></span></div>
-<span class="pill">Έρευνα</span><span class="pill">UT Austin · Roblox</span><span class="pill">Βίντεο</span>
-<h4>Το MPEG-Diffusion κάνει τα video models έως 4,8× ταχύτερα, αγνοώντας τα βαρετά σημεία</h4>
-<p>Μια ερευνητική μέθοδος από το UT Austin και τη Roblox, που δημοσιεύτηκε γύρω στις 14 Δεκεμβρίου, αποδίδει σε πλήρη ανάλυση μόνο τις οπτικά σημαντικές περιοχές του βίντεο και τις υπόλοιπες σε χαμηλή, και τις ενώνει με decoder μικτής ανάλυσης. Στο Wan 2.1 14B στα 720p χρησιμοποίησε περίπου 70% λιγότερα tokens και έτρεξε έως 4,8× ταχύτερα.</p>
-<p>Η ποιότητα πέφτει λίγο στις τυπικές μετρήσεις (VBench 85,3 → 83,9). Χρειάζεται υποστήριξη μέσα στην αρχιτεκτονική του μοντέλου, άρα δεν είναι ακόμη έτοιμο node για ComfyUI, και η άδεια δεν αναφέρεται.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Ο χρόνος παραγωγής είναι το βασικό κόστος των ανοιχτών video models σε τοπικές GPU. Αν τέτοιες μέθοδοι φτάσουν στο Wan και σε παρόμοια μοντέλα στο ComfyUI, οι επαναλήψεις σε previs και look-dev γίνονται πολύ φθηνότερες.</div>
+<div class="item has"><div class="n">03</div><div><div class="banner" data-label="Seedream 5.5" data-page="https://seed.bytedance.com/en/seedream|https://seed.bytedance.com/en/" data-src="" data-credit="ByteDance"><img alt="" referrerpolicy="no-referrer"><div class="fb">Seedream 5.5</div><span class="cr"></span></div>
+<span class="pill hot">Νέο</span><span class="pill">ByteDance</span><span class="pill">Εικόνα</span><span class="pill">Ήχος</span><span class="pill">3D</span>
+<h4>Η οικογένεια Seed της ByteDance προσθέτει εικόνες σε layers, ήχο από την εικόνα και 3D textures 8K</h4>
+<p>Στην ίδια εκδήλωση η ByteDance έδειξε το Seedream 5.5, μοντέλο εικόνας με editing, native διάφανο φόντο και έξοδο σε layers, με περίπου 0,13 γιουάν ανά εικόνα. Το SeedAudio 1.5 δημιουργεί διαλόγους, ηχητικά εφέ και μουσική πάνω σε βίντεο, έως έξι λεπτά. Το Seed3D 3.0 φτιάχνει 3D assets με textures έως 8K.</p>
+<p>Η εταιρεία έδειξε και preview του Seed-World 1.0, ενός world model που μετατρέπει μια στατική εικόνα σε σκηνή όπου κινείσαι και την αλλάζεις με κείμενο. Διάθεση εκτός Κίνας και όροι άδειας δεν δόθηκαν.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Εικόνες με διάφανο φόντο και layers μπαίνουν κατευθείαν σε comps στο AE και στο Photoshop χωρίς keying. Τα μοντέλα που βγάζουν ήχο από την εικόνα μπορεί να επιταχύνουν το temp sound design για promos, αλλά έλεγξε τα δικαιώματα πριν βγει κάτι στον αέρα.</div>
+</div></div>
+<div class="item has"><div class="n">04</div><div><div class="banner" data-label="Hyperframes" data-page="https://github.com/heygen-com/hyperframes" data-src="" data-credit="HeyGen"><img alt="" referrerpolicy="no-referrer"><div class="fb">Hyperframes</div><span class="cr"></span></div>
+<span class="pill">Open source</span><span class="pill">HeyGen</span><span class="pill">Motion</span>
+<h4>Η HeyGen ανοίγει τον κώδικα του Hyperframes, renderer βίντεο πάνω σε HTML</h4>
+<p>Η HeyGen δημοσίευσε το Hyperframes στο GitHub γύρω στις 17 Δεκεμβρίου. Κάνει render αρχεία MP4 από σελίδες HTML, οπότε layouts, τυπογραφία και animation γραμμένα ως web κώδικας (συχνά από AI βοηθό) βγαίνουν ως βίντεο.</p>
+<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Γραφικά με templates, όπως lower thirds, κάρτες δεδομένων και εκδόσεις για social, μπορούν να παράγονται και να αλλάζουν ως κώδικας και να γίνονται render μαζικά. Χρήσιμο συμπλήρωμα στα templates του AE για παραδοτέα μεγάλου όγκου.</div>
 </div></div>
 <div class="grid">
-<div class="mini"><h4>👀 Αξίζει προσοχή: νέο Seedance</h4><p>Η Volcano Engine, το cloud της ByteDance, επιβεβαίωσε νέο video model Seedance για το συνέδριο FORCE στη Σαγκάη (16–18 Δεκ). Ανεπιβεβαίωτες αναφορές το λένε 2.6, με λήψεις 45 δευτερολέπτων και έως 70 αναφορές.</p></div>
-<div class="mini warn"><h4>⚠ Προσοχή: το GPT-5.2 φεύγει από το ChatGPT</h4><p>Η OpenAI απέσυρε το GPT-5.2 από το ChatGPT· οι παραλλαγές του πάνε πλέον στο GPT-5.5. Αποθηκευμένα prompts και custom GPTs ρυθμισμένα για το παλιό μοντέλο μπορεί να συμπεριφέρονται διαφορετικά.</p></div>
+<div class="mini"><h4>👀 Αξίζει προσοχή: Seedance 3.0</h4><p>Ο πρόεδρος της Volcano Engine είπε ότι το Seedance 3.0 αναμένεται γύρω από την Πρωτοχρονιά της Κίνας, λίγες εβδομάδες μετά το 2.6. Περίμενε νέο άλμα σε διάρκεια clip και έλεγχο στις αρχές του 2027.</p></div>
+<div class="mini warn"><h4>⚠ Προσοχή: αυστηρότερο voice cloning</h4><p>Η Speechify αφαίρεσε το voice cloning από την καταναλωτική της εφαρμογή και ζητά πλέον έλεγχο συναίνεσης από developers, υπό την πίεση έρευνας της Γερουσίας των ΗΠΑ. Ανάλογα βήματα συναίνεσης είναι πιθανά και σε άλλα εργαλεία φωνής.</p></div>
 </div>
 
 <h2 class="c3">Η μεγάλη εικόνα · μοντέλα & έρευνα</h2>
 <div class="grid">
-<div class="mini"><div class="banner" data-label="OpenAI Skydive" data-page="https://openai.com/" data-src="/img/2026-12-17/openai-skydive-1.jpg" data-credit="OpenAI|OpenAI|OpenAI"><img alt="" referrerpolicy="no-referrer"><div class="fb">OpenAI Skydive</div><span class="cr"></span></div><h4>Το Skydive της OpenAI χειρίζεται ένα Mac για σένα</h4><p>Το Skydive, που κυκλοφόρησε στις 14 Δεκ, είναι λειτουργία του ChatGPT για macOS που βλέπει ζωντανά την οθόνη και εκτελεί οδηγίες με φωνή ή κείμενο. Σύμφωνα με αναφορές είναι για Plus και πάνω, με την ταχύτερη ρύθμιση στο Pro· η διαθεσιμότητα στον ΕΟΧ δεν είναι σαφής.</p></div>
-<div class="mini"><div class="banner" data-label="Genmo Mochi 2" data-page="https://genmo.ai/blog/mochi2" data-src="/img/2026-12-17/genmo-mochi-2-2.jpg" data-credit="Genmo|Genmo"><img alt="" referrerpolicy="no-referrer"><div class="fb">Genmo Mochi 2</div><span class="cr"></span></div><h4>Το Mochi 2 της Genmo είναι world model 45B</h4><p>Η startup πίσω από το Mochi 1 κυκλοφόρησε στις 14 Δεκ το Mochi 2, ένα world model mixture-of-experts 45B που προβλέπει βίντεο και ελέγχει πραγματικά ρομπότ, με 59,6% στο MolmoSpaces. Δεν διευκρινίστηκε αν τα weights είναι ανοιχτά.</p></div>
-<div class="mini"><div class="banner" data-label="Nemotron 3.5 Decision" data-page="https://huggingface.co/nvidia" data-src="/img/2026-12-17/nemotron-3-5-decision-1.jpg" data-credit="NVIDIA|NVIDIA|NVIDIA"><img alt="" referrerpolicy="no-referrer"><div class="fb">Nemotron 3.5 Decision</div><span class="cr"></span></div><h4>Η NVIDIA ανοίγει μικρό μοντέλο αποφάσεων για agents</h4><p>Το Nemotron 3.5 Decision είναι ανοιχτό μοντέλο 8B που επιλέγει το επόμενο βήμα ενός agent από επιτρεπτές επιλογές και βαθμολογεί τη βεβαιότητά του, με διάμεση καθυστέρηση περίπου 18 ms. Διατίθεται στο Hugging Face και στο OpenRouter.</p></div>
+<div class="mini"><div class="banner" data-label="Mistral 5" data-page="https://mistral.ai/news/mistral-5/|https://huggingface.co/mistralai" data-src="" data-credit="Mistral AI"><img alt="" referrerpolicy="no-referrer"><div class="fb">Mistral 5</div><span class="cr"></span></div><h4>Τα Mistral 5 Flash και Nano με ανοιχτά weights</h4><p>Η Mistral ανακοίνωσε τα Mistral 5 Flash και Nano στις 17 Δεκ ως preview checkpoints. Σύμφωνα με αναφορές, το Flash έχει 422B παραμέτρους συνολικά (24B ενεργές), με τροποποιημένη άδεια MIT και επιπλέον όρους για παρόχους hosting και μεγάλες εταιρείες.</p></div>
+<div class="mini"><div class="banner" data-label="Inkling Interaction" data-page="https://thinkingmachines.ai/news/inkling-interaction/" data-src="" data-credit="Thinking Machines Lab"><img alt="" referrerpolicy="no-referrer"><div class="fb">Inkling Interaction</div><span class="cr"></span></div><h4>Η Thinking Machines ανοίγει βοηθό που βλέπει και μιλά</h4><p>Η Thinking Machines Lab άνοιξε στις 17 Δεκ ένα playground, μόνο για τις ΗΠΑ, για το Inkling Interaction: μιλάς ενώ βλέπει την κάμερα και την κοινή σου οθόνη, και συνεχίζεις να μιλάς όσο κάνει αναζητήσεις ή χτίζει κάτι στο παρασκήνιο.</p></div>
+<div class="mini"><div class="banner" data-label="Gemini Live Duplex" data-page="https://blog.google/" data-src="" data-credit="Google"><img alt="" referrerpolicy="no-referrer"><div class="fb">Gemini Live Duplex</div><span class="cr"></span></div><h4>Το πρώτο full-duplex φωνητικό μοντέλο της Google</h4><p>Η Google κυκλοφόρησε το Gemini Live Duplex 1, που μπορεί να ακούει και να μιλά ταυτόχρονα για πιο φυσική συζήτηση, μαζί με το Gemini Live 1.</p></div>
 </div>
 
 <div class="ainote"><b>⚠ ΦΤΙΑΓΜΕΝΟ ΜΕ AI</b><p>Το Signal/Noise συγκεντρώνεται, γράφεται, μεταφράζεται και δημοσιεύεται αυτόματα από AI (Claude), χωρίς να το ελέγχει άνθρωπος πριν βγει κάθε τεύχος. Μπορεί να περιέχει λάθη, ελλιπή στοιχεία ή πληροφορίες που έχουν αλλάξει στο μεταξύ. Πριν βασιστείς σε κάτι από εδώ, όπως τιμές, ημερομηνίες, άδειες χρήσης ή δυνατότητες, έλεγξε τις αρχικές πηγές παρακάτω.</p></div>
 <h2 id="sources">Πηγές</h2>
 <ul class="src">
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Google DeepMind: Lyria 4</a></li>
-<li><a href="https://9to5google.com/2026/12/15/lyria-4-music/">9to5Google: Lyria 4</a></li>
-<li><a href="https://elevenlabs.io/blog/eleven-dubbing-v2-5">ElevenLabs: Eleven Dubbing v2.5</a></li>
-<li><a href="https://aienews.org/digest/2026-12-15/">AI News Hub: digest, 15 Dec</a></li>
-<li><a href="https://www.kombitz.com/2026/12/14/mpeg-diffusion-4-8x-faster-ai-video-generation/">Kombitz: MPEG-Diffusion</a></li>
-<li><a href="https://dennismenn.github.io/mpeg-diffusion/">MPEG-Diffusion project page</a></li>
-<li><a href="https://kie.ai/blog/what-is-seedance-2-6">Kie.ai: what is Seedance 2.6 (reports)</a></li>
-<li><a href="https://aiweekly.co/ai-news-today/edition/2026-12-16">AI Weekly: 16 Dec (Skydive, GPT-5.2, Nemotron)</a></li>
-<li><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron: AI digest, 16 Dec</a></li>
-<li><a href="https://alphasignal.ai/news/genmo-s-mochi-2-controls-real-robots-and-simulates-physics-with-one-45b-model">AlphaSignal: Genmo Mochi 2</a></li>
-<li><a href="https://genmo.ai/blog/mochi2">Genmo: Mochi 2</a></li>
+<li><a href="https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/">TechNode: Seedance 2.6</a></li>
+<li><a href="https://en.people.cn/n3/2026/1218/c90000-20530770.html">People’s Daily: κινεζικά μοντέλα βίντεο AI</a></li>
+<li><a href="https://www.ifanr.com/1701883.md">ifanr: Seedance 2.6 και η οικογένεια Seed (κινεζικά)</a></li>
+<li><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/">Meta: Muse Image 2 και Muse Video 2</a></li>
+<li><a href="https://research.meta.ai/blog/muse-video2-and-image2">Meta research: Muse Video 2 και Image 2</a></li>
+<li><a href="https://github.com/heygen-com/hyperframes">HeyGen: Hyperframes στο GitHub</a></li>
+<li><a href="https://aitoolly.com/ai-news/2026-12-18">AIToolly: νέα AI, 18 Δεκ</a></li>
+<li><a href="https://www.marketingprofs.com/opinions/2026/56502/ai-update-december-18-2026-ai-news-and-views-from-the-past-week">MarketingProfs: AI update, 18 Δεκ (Speechify)</a></li>
+<li><a href="https://thursdai.news/releases/2026-12">ThursdAI: όλες οι κυκλοφορίες του Δεκεμβρίου 2026</a></li>
+<li><a href="https://mistral.ai/news/mistral-5/">Mistral AI: Mistral 5</a></li>
+<li><a href="https://thinkingmachines.ai/news/inkling-interaction/">Thinking Machines: Inkling Interaction</a></li>
+<li><a href="https://aiweekly.co/ai-news-today/edition/2026-12-17">AI Weekly: 17 Δεκ (Gemini Live Duplex)</a></li>
 </ul>
 
 <footer>SIGNAL/NOISE · επιμέλεια: Claude για όσους δουλεύουν σε VFX, motion και promo · <a href="/el/archive.html" style="color:inherit">όλα τα τεύχη</a></footer>
