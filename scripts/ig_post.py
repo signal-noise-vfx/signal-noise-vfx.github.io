@@ -3,6 +3,7 @@
 Reads social/post.json:
   {"mode": "check" | "post", "issue": "04", "caption": "...", "slides": ["01_cover.jpg", ...]}
   or, for a Reel: {"mode": "post", "issue": "promo", "caption": "...", "video": "promo_reel.mp4"}
+  or a Reel hosted elsewhere: {"mode": "post", ..., "video_url": "https://.../reel.mp4"}
 
 check: verifies the token and account, and that every slide URL is reachable. Posts nothing.
 post:  publishes the slides as one carousel, then deletes the slides.
@@ -70,7 +71,11 @@ def main():
         acct = api("GET", IG_ID, fields="id,username")
         status["account"] = acct.get("username")
 
-        if job.get("video"):
+        if job.get("video_url"):
+            h = requests.head(job["video_url"], timeout=30, allow_redirects=True)
+            if h.status_code != 200 or not h.headers.get("content-type", "").startswith("video/"):
+                raise RuntimeError(f"video_url not a reachable video ({h.status_code})")
+        elif job.get("video"):
             slides = slides or []
             h = requests.head(slide_url(job["video"]), timeout=30, allow_redirects=True)
             if not (SOCIAL / job["video"]).exists() or h.status_code != 200:
@@ -84,9 +89,9 @@ def main():
                 raise RuntimeError(f"slide not reachable ({h.status_code}): {n}")
         status["slides"] = len(slides)
 
-        if mode == "post" and job.get("video"):
+        if mode == "post" and (job.get("video") or job.get("video_url")):
             # a Reel from one video file in social/
-            reel = api("POST", f"{IG_ID}/media", media_type="REELS", video_url=slide_url(job["video"]),
+            reel = api("POST", f"{IG_ID}/media", media_type="REELS", video_url=job.get("video_url") or slide_url(job["video"]),
                        caption=job.get("caption", ""), share_to_feed="true",
                        is_ai_generated="true")["id"]  # Instagram's "AI info" label
             wait_ready(reel, "reel", tries=90)
@@ -96,7 +101,8 @@ def main():
                 status["permalink"] = api("GET", pid, fields="permalink").get("permalink")
             except Exception:
                 pass
-            (SOCIAL / job["video"]).unlink(missing_ok=True)
+            if job.get("video"):
+                (SOCIAL / job["video"]).unlink(missing_ok=True)
         elif mode == "post":
             if not 1 <= len(slides) <= 10:
                 raise RuntimeError(f"a post needs 1-10 slides, got {len(slides)}")
