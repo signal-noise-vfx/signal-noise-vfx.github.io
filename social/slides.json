@@ -1,9 +1,8 @@
-{"issue": "11", "date": "21 DEC 2026",
-"summary": "ByteDance's Seedance 2.6 goes native 4K, Meta's Muse Video 2 makes 30-second clips with sound, and Seedream 5.5 outputs layered images.",
+{"issue": "12", "date": "24 DEC 2026",
+"summary": "Claude Opus 5.6 builds 3D models, Mistral's Voxtral TTS 3.1 clones voices in 39 languages, and OpenAI opens GPT-Ada to select partners.",
 "stories": [
-{"tag": "BYTEDANCE · SEEDANCE 2.6", "head": "Seedance 2.6 goes native 4K", "dek": "Better editing, clip extension and shot-to-shot consistency, plus a faster Flash version."},
-{"tag": "META · MUSE VIDEO 2", "head": "30-second clips with sound and keyframe edits", "dek": "Image, video or audio references, and API pricing of $0.08 per second.", "image": "img/2026-12-21/muse-video-2-2.jpg", "credit": "Meta"},
-{"tag": "BYTEDANCE · SEEDREAM 5.5", "head": "Layered images with transparent backgrounds", "dek": "Plus SeedAudio 1.5 for sound from picture and Seed3D 3.0 with 8K textures.", "image": "img/2026-12-21/seedream-5-5-1.jpg", "credit": "ByteDance"}
-],
-"cover_images": ["img/2026-12-21/muse-video-2-2.jpg"],
-"caption": "Signal/Noise · Issue 11 📡\nThe week's AI news for VFX, motion and promo.\n\n▸ ByteDance's Seedance 2.6 adds native 4K and better editing\n▸ Meta's Muse Video 2: 30-second clips with sound and keyframe edits\n▸ Seedream 5.5 outputs layered images with transparent backgrounds\n\nAlso inside: HeyGen open-sources Hyperframes · Mistral 5 open weights\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
+{"tag": "ANTHROPIC · CLAUDE 3D", "head": "Claude now builds 3D models", "dek": "Opus 5.6 adds 3D Builds in beta, a fast route to blockouts and previs props from a text brief.", "image": "img/2026-12-24/claude-3d-builds-1.jpg", "credit": "Anthropic"},
+{"tag": "MISTRAL · VOXTRAL TTS 3.1", "head": "Voice cloning in 39 languages", "dek": "Cheap scratch VO for animatics and multilingual promos, at $13 per million characters.", "image": "img/2026-12-24/voxtral-tts-3-1-2.jpg", "credit": "Mistral AI"},
+{"tag": "OPENAI · GPT-ADA", "head": "GPT-Ada goes to select partners", "dek": "OpenAI's Voyager program opens its unreleased model to chosen firms, Epic Games among them.", "image": "img/2026-12-24/gpt-ada-3.jpg", "credit": "OpenAI"}],
+"cover_images": ["img/2026-12-24/gpt-ada-3.jpg"],
+"caption": "Signal/Noise · Issue 12 📡\nA quiet holiday week, but 3D and voice tools moved.\n\n▸ Claude Opus 5.6 adds 3D Builds: make and refine 3D models from text\n▸ Mistral Voxtral TTS 3.1: voice cloning in 39 languages\n▸ OpenAI opens its unreleased GPT-Ada to select partners\n\nAlso inside: Z.ai's open-weight GLM-5.4 · Kimi K3.2 Flash\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
