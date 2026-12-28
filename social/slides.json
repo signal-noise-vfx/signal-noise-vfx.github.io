@@ -1,8 +1,23 @@
-{"issue": "12", "date": "24 DEC 2026",
-"summary": "Claude Opus 5.6 builds 3D models, Mistral's Voxtral TTS 3.1 clones voices in 39 languages, and OpenAI opens GPT-Ada to select partners.",
-"stories": [
-{"tag": "ANTHROPIC · CLAUDE 3D", "head": "Claude now builds 3D models", "dek": "Opus 5.6 adds 3D Builds in beta, a fast route to blockouts and previs props from a text brief.", "image": "img/2026-12-24/claude-3d-builds-1.jpg", "credit": "Anthropic"},
-{"tag": "MISTRAL · VOXTRAL TTS 3.1", "head": "Voice cloning in 39 languages", "dek": "Cheap scratch VO for animatics and multilingual promos, at $13 per million characters.", "image": "img/2026-12-24/voxtral-tts-3-1-2.jpg", "credit": "Mistral AI"},
-{"tag": "OPENAI · GPT-ADA", "head": "GPT-Ada goes to select partners", "dek": "OpenAI's Voyager program opens its unreleased model to chosen firms, Epic Games among them.", "image": "img/2026-12-24/gpt-ada-3.jpg", "credit": "OpenAI"}],
-"cover_images": ["img/2026-12-24/gpt-ada-3.jpg"],
-"caption": "Signal/Noise · Issue 12 📡\nA quiet holiday week, but 3D and voice tools moved.\n\n▸ Claude Opus 5.6 adds 3D Builds: make and refine 3D models from text\n▸ Mistral Voxtral TTS 3.1: voice cloning in 39 languages\n▸ OpenAI opens its unreleased GPT-Ada to select partners\n\nAlso inside: Z.ai's open-weight GLM-5.4 · Kimi K3.2 Flash\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
+{
+ "issue": "13",
+ "date": "28 DEC 2026",
+ "summary": "ChatGPT and Codex now generate sound effects and music, while Ant Group and Tencent open new models in a quiet Christmas week.",
+ "stories": [
+  {
+   "tag": "OPENAI · SOUND",
+   "head": "ChatGPT now makes SFX and music",
+   "dek": "Stereo effects, ambience, music beds and VO from a prompt, on all paid plans. Handy for temp audio."
+  },
+  {
+   "tag": "ANT GROUP · LING-3.3",
+   "head": "Ling-3.3-flash goes open, MIT",
+   "dek": "A 560B open model that reads text, images and video, with a 1M-token context."
+  },
+  {
+   "tag": "TENCENT · HY4.1 FLASH",
+   "head": "Tencent opens cheap Hy4.1 flash",
+   "dek": "Open weights tuned for computer use, with API pricing from $0.07 per million tokens."
+  }
+ ],
+ "caption": "Signal/Noise · Issue 13 📡\nA quiet Christmas week, but sound generation landed in ChatGPT.\n\n▸ ChatGPT & Codex now generate stereo SFX, ambience, music and VO\n▸ Ant Group opens Ling-3.3-flash under MIT: text, image and video input\n▸ Tencent opens Hy4.1 flash, a cheap model for computer use\n\nAlso inside: why the video tools went silent this week\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"
+}
