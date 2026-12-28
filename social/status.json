@@ -1,8 +1,10 @@
 {
   "mode": "post",
   "issue": "13",
-  "time": "2026-12-28T08:54:52.621448Z",
+  "time": "2026-12-28T08:55:46.032193Z",
   "account": "signal.noise.vfx",
-  "ok": false,
-  "error": "slide not reachable (503): 03_story.jpg"
+  "slides": 5,
+  "post_id": "17992434630105135",
+  "permalink": "https://www.instagram.com/p/DhfH5eSjv22/",
+  "ok": true
 }
