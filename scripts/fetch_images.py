@@ -118,12 +118,12 @@ def process(en_path, mapping):
     date = en_path.stem
     text = en_path.read_text(encoding='utf-8')
     srcs = sources_of(text)
-    found, sheet = {}, []
+    found, sheet, none = {}, [], []
     for m in BANNER.finditer(text):
         a = m.group(1)
         label, src, credit, pages = ATTR(a, 'data-label'), ATTR(a, 'data-src'), ATTR(a, 'data-credit'), ATTR(a, 'data-page')
-        if not label or src.startswith('/img/'):
-            continue
+        if not label or src.startswith('/img/') or 'data-noimg=' in a:
+            continue  # already has its image, or was looked at and left without one
         cands = [u for u in src.split('|') if u]
         plist = [p for p in pages.split('|') if p]
         if not plist:
@@ -153,6 +153,16 @@ def process(en_path, mapping):
             sheet.append((label, [g[0] for g in got]))
         else:
             print(f'{date} · {label}: no usable image')
+            none.append(label)
+    if none:  # remember that these were tried, so later pushes don't fetch them again
+        def mark(mm):
+            a = mm.group(1)
+            if ATTR(a, 'data-label') in none and 'data-noimg=' not in a:
+                return f'<div class="banner"{a} data-noimg="1">'
+            return mm.group(0)
+        for t in [en_path, ROOT / 'el' / 'issues' / en_path.name] + ([ROOT / 'index.html', ROOT / 'el' / 'index.html'] if en_path.name == max(p.name for p in (ROOT / 'issues').glob('*.html')) else []):
+            if t.exists():
+                t.write_text(BANNER.sub(mark, t.read_text(encoding='utf-8')), encoding='utf-8')
     if not found:
         return
     contact_sheet(date, sheet)

@@ -41,6 +41,8 @@ def main(date, picks):
                 parts = [u for u in x.group(1).split('|') if u and u != old]
                 return 'data-src="' + '|'.join((['/' + new] if new else []) + parts) + '"'
             a = re.sub(r'data-src="([^"]*)"', src, a)
+            if not new and 'data-noimg=' not in a:
+                a += ' data-noimg="1"'  # tells the image Action not to fetch this banner again
             return f'<div class="banner"{a}>'
 
         files = [ROOT / 'issues' / f'{date}.html', ROOT / 'el' / 'issues' / f'{date}.html']
