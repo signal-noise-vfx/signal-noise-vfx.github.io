@@ -67,5 +67,9 @@
     "Voxtral TTS 3.1": "img/2026-12-24/voxtral-tts-3-1-2.jpg",
     "GPT-Ada": "img/2026-12-24/gpt-ada-3.jpg"
   },
-  "2026-12-28": {}
+  "2026-12-28": {},
+  "2026-12-31": {
+    "MiniCPM-o 5.5": "img/2026-12-31/minicpm-o-5-5-1.jpg",
+    "Bedrock Agents for OpenAI": "img/2026-12-31/bedrock-agents-for-openai-1.jpg"
+  }
 }
