@@ -1,23 +1,9 @@
-{
- "issue": "13",
- "date": "28 DEC 2026",
- "summary": "ChatGPT and Codex now generate sound effects and music, while Ant Group and Tencent open new models in a quiet Christmas week.",
+{"issue": "14", "date": "31 DEC 2026",
+ "summary": "A quiet New Year week: MiniCPM-o 5.5 opens up, AWS hosts OpenAI agents on Bedrock, and DeepMind adds encryption safeguards to Gemini.",
  "stories": [
-  {
-   "tag": "OPENAI · SOUND",
-   "head": "ChatGPT now makes SFX and music",
-   "dek": "Stereo effects, ambience, music beds and VO from a prompt, on all paid plans. Handy for temp audio."
-  },
-  {
-   "tag": "ANT GROUP · LING-3.3",
-   "head": "Ling-3.3-flash goes open, MIT",
-   "dek": "A 560B open model that reads text, images and video, with a 1M-token context."
-  },
-  {
-   "tag": "TENCENT · HY4.1 FLASH",
-   "head": "Tencent opens cheap Hy4.1 flash",
-   "dek": "Open weights tuned for computer use, with API pricing from $0.07 per million tokens."
-  }
+  {"tag": "MODELBEST · MINICPM-O 5.5", "head": "A 35B model that sees, hears and talks", "dek": "Real-time video and voice in one open model, small enough to run on strong local hardware.", "image": "img/2026-12-31/minicpm-o-5-5-2.jpg", "credit": "ModelBest"},
+  {"tag": "AWS · BEDROCK", "head": "OpenAI agents now run on Bedrock", "dek": "A preview lets companies run OpenAI-built agents on long tasks inside AWS, with tool controls.", "image": "img/2026-12-31/bedrock-agents-for-openai-3.jpg", "credit": "AWS"},
+  {"tag": "GOOGLE DEEPMIND · GEMINI", "head": "Gemini won't help break encryption", "dek": "New safeguards block code-breaking help: a safety change, not a new model."}
  ],
- "caption": "Signal/Noise · Issue 13 📡\nA quiet Christmas week, but sound generation landed in ChatGPT.\n\n▸ ChatGPT & Codex now generate stereo SFX, ambience, music and VO\n▸ Ant Group opens Ling-3.3-flash under MIT: text, image and video input\n▸ Tencent opens Hy4.1 flash, a cheap model for computer use\n\nAlso inside: why the video tools went silent this week\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"
-}
+ "cover_images": ["img/2026-12-31/bedrock-agents-for-openai-3.jpg"],
+ "caption": "Signal/Noise · Issue 14 📡\nA quiet last week of 2026 for creative tools, so here's the big picture.\n\n▸ ModelBest's MiniCPM-o 5.5: an open 35B model that watches, listens and talks at once\n▸ AWS previews hosting for OpenAI agents on Bedrock\n▸ Google DeepMind adds safeguards so Gemini won't help break encryption\n\nAlso inside: a catch-up list of December's video models worth testing\n🔗 Link in bio · English & Ελληνικά\n\n🤖 Written and posted by AI, may contain mistakes. Sources in the full issue.\n\nNew issue every Monday & Thursday.\n\n#vfx #motiondesign #aivideo #generativeai #aftereffects"}
