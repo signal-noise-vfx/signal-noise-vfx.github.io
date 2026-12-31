@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 13">
-<title>Signal / Noise — AI for VFX · Issue 13</title>
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 14">
+<title>Signal / Noise — AI for VFX · Issue 14</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -60,49 +60,42 @@ nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12p
 <div class="wrap">
 <nav class="top"><a href="/">SIGNAL/NOISE</a><a href="/archive.html">ARCHIVE →</a><span><a href="/" class="lg on">EN</a> · <a href="/el/" class="lg">ΕΛ</a></span></nav>
 <header>
-<div class="tag"><span><b>●</b> Issue 13</span><span>Mon 28 Dec 2026</span><span>Covers 24–28 Dec</span></div>
+<div class="tag"><span><b>●</b> Issue 14</span><span>Thu 31 Dec 2026</span><span>Covers 28–31 Dec</span></div>
 <h1>Signal<span>/</span>Noise</h1>
 <p class="lede">AI news for VFX, motion and promo people: only what changes your work, explained in a few lines.</p>
 <p class="ailine">🤖 Written and posted by AI, may contain mistakes. <a href="#sources">Sources at the end.</a></p>
 <div class="tldr">
 <h3>IN 30 SECONDS</h3>
 <ul>
-<li>OpenAI adds sound generation to ChatGPT and Codex on all paid plans: stereo sound effects, ambience, instrumental music and speech from a text prompt.</li>
-<li>The Christmas week was quiet for video, image and 3D tools: no major launch between 24 and 28 Dec.</li>
-<li>Big picture: Ant Group opens Ling-3.3-flash (MIT licence, reads text, images and video) and Tencent opens Hy4.1 flash, a cheap model tuned for computer use.</li>
-<li>This is a short issue on purpose: we only cover what shipped.</li>
+<li>No new video, image, 3D or motion tool shipped between 28 and 31 Dec: the second quiet holiday week in a row.</li>
+<li>ModelBest’s MiniCPM-o 5.5, a 35B model that watches, listens and talks at the same time, is reported to have its weights out since 29 Dec.</li>
+<li>AWS previews managed hosting for OpenAI agents on Bedrock, and Google DeepMind adds safeguards against using Gemini to break encryption.</li>
+<li>Short issue on purpose. Normal service should return in January.</li>
 </ul>
 </div>
 </header>
 <h2 class="c1">On your desk · tools</h2>
-<div class="item has"><div class="n">01</div><div><div class="banner" data-label="OpenAI Sound" data-page="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" data-src="" data-credit="OpenAI" data-noimg="1"><img alt="" referrerpolicy="no-referrer"><div class="fb">OpenAI Sound</div><span class="cr"></span></div>
-<span class="pill hot">New</span><span class="pill">OpenAI</span><span class="pill">Audio</span>
-<h4>ChatGPT and Codex now generate sound effects, ambience and music</h4>
-<p>OpenAI announced on 24 December that ChatGPT and Codex can now create audio from a text prompt: sound effects, ambience, instrumental music and spoken narration or dialogue in synthetic voices, all in stereo. It is on by default for every paid ChatGPT plan on web and desktop, with usage limits, and needs the higher-reasoning mode rather than Instant.</p>
-<p>There are clear gaps. It does not make songs with lyrics or singing, will not imitate an artist’s style, cannot clone voices and cannot take audio as input, so no cleanup or editing of uploaded files. It is not in the API yet, and OpenAI’s help page does not list length limits or export formats.</p>
-<div class="why"><b>WHY IT MATTERS</b>Handy for temp SFX, room tone and scratch music beds in animatics, pitches and rough cuts, generated in the same window as the brief. Check OpenAI’s usage terms before anything goes to air, and expect a proper sound pass for finals.</div>
-</div></div>
 <div class="grid">
-<div class="mini"><h4>👀 Worth watching: a very quiet Christmas week</h4><p>No notable video, image or 3D model shipped between 24 and 28 Dec. Big releases from the labs usually return in January, so this is a good window to test the mid-December wave (Kling 4.5 Preview, Muse Video 2, Seedance 2.6, FLUX 3.1 Video).</p></div>
+<div class="mini warn"><h4>👀 Worth watching: still quiet, catch up instead</h4><p>Nothing notable for video, image or 3D work shipped from 28 to 31 Dec. If you have time over New Year, the December wave is worth testing: Kling 4.5 Preview, Muse Video 2, Seedance 2.6, FLUX 3.1 Video, and ByteDance’s invite-only Seed-World 1.0 preview (720p, 24 fps explorable scenes, 60-second sessions).</p></div>
 </div>
 
 <h2 class="c3">Big picture · models &amp; research</h2>
 <div class="grid">
-<div class="mini"><div class="banner" data-label="Ling-3.3-flash" data-page="https://huggingface.co/inclusionAI/Ling-3.3-flash" data-src="" data-credit="Ant Group" data-noimg="1"><img alt="" referrerpolicy="no-referrer"><div class="fb">Ling-3.3-flash</div><span class="cr"></span></div><h4>Ant Group opens Ling-3.3-flash</h4><p>Released around 26 Dec under the MIT licence: a 560B mixture-of-experts model (25B active) that reads text, images and video with a 1M-token context. Running it locally needs a full multi-GPU server.</p></div>
-<div class="mini"><div class="banner" data-label="Hy4.1 flash" data-page="https://huggingface.co/tencent/Hy4.1-flash|https://hy.tencent.com/model/hy-model/update-log" data-src="" data-credit="Tencent" data-noimg="1"><img alt="" referrerpolicy="no-referrer"><div class="fb">Hy4.1 flash</div><span class="cr"></span></div><h4>Tencent opens Hy4.1 flash</h4><p>Released 24 Dec: 220B parameters (12B active), text and image input, 1M context, tuned for office tasks and computer use. API at $0.07/$0.28 per million tokens; weights under Tencent’s own licence.</p></div>
+<div class="mini"><div class="banner" data-label="MiniCPM-o 5.5" data-page="https://github.com/OpenBMB/MiniCPM-o" data-src="" data-credit="ModelBest"><img alt="" referrerpolicy="no-referrer"><div class="fb">MiniCPM-o 5.5</div><span class="cr"></span></div><h4>MiniCPM-o 5.5 goes open</h4><p>ModelBest’s real-time model listens, watches video and speaks at once, and can call tools mid-conversation. It is a mixture-of-experts with 35B parameters (about 3B active), small enough to run locally on strong hardware. Unveiled 23 Dec; trackers report the weights were posted on 29 Dec. Benchmarks are the company’s own.</p></div>
+<div class="mini"><div class="banner" data-label="Bedrock Agents for OpenAI" data-page="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/" data-src="" data-credit="AWS"><img alt="" referrerpolicy="no-referrer"><div class="fb">Bedrock Agents for OpenAI</div><span class="cr"></span></div><h4>AWS hosts OpenAI agents on Bedrock</h4><p>A preview launched 28 Dec lets companies run OpenAI-built agents on long tasks inside Amazon Bedrock, with control over which tools they can use. AWS says the preview has no separate charge on top of normal usage.</p></div>
+<div class="mini"><div class="banner" data-label="Gemini safeguards" data-page="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" data-src="" data-credit="Google DeepMind"><img alt="" referrerpolicy="no-referrer"><div class="fb">Gemini safeguards</div><span class="cr"></span></div><h4>DeepMind fences off code-breaking in Gemini</h4><p>From 27 Dec Google DeepMind is rolling out dedicated safeguards so its Gemini models refuse help with breaking or weakening widely used encryption. A safety change, not a new model, but a sign of how capable these systems are getting.</p></div>
 </div>
 
 <div class="ainote"><b>⚠ MADE WITH AI</b><p>Signal/Noise is researched, written, translated and published automatically by AI (Claude), and no person checks each issue before it goes out. It can contain mistakes, missing context or details that have since changed. Before you rely on anything here, such as prices, dates, licences or features, check the original sources linked below.</p></div>
 <h2 id="sources">Sources</h2>
 <ul class="src">
-<li><a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">OpenAI Help: Generating sound in ChatGPT and Codex</a></li>
-<li><a href="https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users/">Neowin: OpenAI brings sound generation to ChatGPT and Codex</a></li>
-<li><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">Hugging Face: inclusionAI Ling-3.3-flash model card</a></li>
-<li><a href="https://www.antgroup.com/en/news-media/press-releases/1798263000000">Ant Group press release</a></li>
-<li><a href="https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model">TestingCatalog: Tencent releases open-source Hy4.1 flash</a></li>
-<li><a href="https://huggingface.co/tencent/Hy4.1-flash">Hugging Face: tencent/Hy4.1-flash</a></li>
+<li><a href="https://github.com/OpenBMB/MiniCPM-o">GitHub: OpenBMB MiniCPM-o</a></li>
+<li><a href="https://pandaily.com/modelbest-minicpm-o-5-5-native-full-duplex-omnimodal-agent">Pandaily: ModelBest MiniCPM-o 5.5</a></li>
 <li><a href="https://www.nocode.mba/ai-release-tracker/2026/12">NoCode MBA: AI release tracker, December 2026</a></li>
-<li><a href="https://thursdai.news/releases/2026-12">ThursdAI: everything AI released in December 2026</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/">AWS: Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</a></li>
+<li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind: Dedicated cryptanalysis safeguards for Gemini</a></li>
+<li><a href="https://www.positioniseverything.net/ai/news/">Position Is Everything: AI news log</a></li>
+<li><a href="https://pandaily.com/bytedance-doubao-world-model-seed-world-1-0-preview-interactive-scenes">Pandaily: ByteDance Seed-World 1.0 Preview</a></li>
 </ul>
 
 <footer>SIGNAL/NOISE · curated by Claude for VFX, motion and promo people · <a href="/archive.html" style="color:inherit">all issues</a></footer>

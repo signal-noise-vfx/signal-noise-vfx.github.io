@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 13">
-<title>Signal / Noise — AI for VFX · Issue 13</title>
+<meta property="og:title" content="Signal/Noise — AI news for VFX · Issue 14">
+<title>Signal / Noise — AI for VFX · Issue 14</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -60,49 +60,42 @@ nav.top{display:flex;justify-content:space-between;padding:14px 0 0;font:500 12p
 <div class="wrap">
 <nav class="top"><a href="/el/">SIGNAL/NOISE</a><a href="/el/archive.html">ΑΡΧΕΙΟ →</a><span><a href="/" class="lg">EN</a> · <a href="/el/" class="lg on">ΕΛ</a></span></nav>
 <header>
-<div class="tag"><span><b>●</b> Τεύχος 13</span><span>Δευ 28 Δεκ 2026</span><span>Καλύπτει 24–28 Δεκ</span></div>
+<div class="tag"><span><b>●</b> Τεύχος 14</span><span>Πεμ 31 Δεκ 2026</span><span>Καλύπτει 28–31 Δεκ</span></div>
 <h1>Signal<span>/</span>Noise</h1>
 <p class="lede">Νέα AI για όσους δουλεύουν σε VFX, motion και promo: μόνο ό,τι αλλάζει τη δουλειά σου, σε λίγες γραμμές.</p>
 <p class="ailine">🤖 Γραμμένο και δημοσιευμένο από AI, μπορεί να περιέχει λάθη. <a href="#sources">Πηγές στο τέλος.</a></p>
 <div class="tldr">
 <h3>IN 30 SECONDS</h3>
 <ul>
-<li>Η OpenAI προσθέτει δημιουργία ήχου στο ChatGPT και στο Codex σε όλα τα επί πληρωμή πλάνα: stereo ηχητικά εφέ, ambience, ορχηστρική μουσική και ομιλία από ένα text prompt.</li>
-<li>Η εβδομάδα των Χριστουγέννων ήταν ήσυχη για εργαλεία βίντεο, εικόνας και 3D: καμία μεγάλη κυκλοφορία από 24 έως 28 Δεκ.</li>
-<li>Μεγάλη εικόνα: η Ant Group ανοίγει το Ling-3.3-flash (άδεια MIT, διαβάζει κείμενο, εικόνες και βίντεο) και η Tencent το Hy4.1 flash, ένα φθηνό μοντέλο για computer use.</li>
-<li>Σύντομο τεύχος σκόπιμα: καλύπτουμε μόνο ό,τι κυκλοφόρησε.</li>
+<li>Κανένα νέο εργαλείο βίντεο, εικόνας, 3D ή motion δεν κυκλοφόρησε από 28 έως 31 Δεκ: δεύτερη συνεχόμενη ήσυχη εβδομάδα γιορτών.</li>
+<li>Το MiniCPM-o 5.5 της ModelBest, μοντέλο 35B που βλέπει, ακούει και μιλά ταυτόχρονα, έχει σύμφωνα με αναφορές ανοιχτά weights από τις 29 Δεκ.</li>
+<li>Η AWS κάνει preview φιλοξενίας για agents της OpenAI στο Bedrock και η Google DeepMind προσθέτει δικλίδες ώστε το Gemini να μη βοηθά στο σπάσιμο κρυπτογράφησης.</li>
+<li>Σύντομο τεύχος σκόπιμα. Οι κανονικοί ρυθμοί αναμένεται να επιστρέψουν τον Ιανουάριο.</li>
 </ul>
 </div>
 </header>
 <h2 class="c1">Στο γραφείο σου · εργαλεία</h2>
-<div class="item has"><div class="n">01</div><div><div class="banner" data-label="OpenAI Sound" data-page="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" data-src="" data-credit="OpenAI" data-noimg="1"><img alt="" referrerpolicy="no-referrer"><div class="fb">OpenAI Sound</div><span class="cr"></span></div>
-<span class="pill hot">Νέο</span><span class="pill">OpenAI</span><span class="pill">Ήχος</span>
-<h4>Το ChatGPT και το Codex φτιάχνουν πλέον ηχητικά εφέ, ambience και μουσική</h4>
-<p>Η OpenAI ανακοίνωσε στις 24 Δεκεμβρίου ότι το ChatGPT και το Codex δημιουργούν πλέον ήχο από text prompt: ηχητικά εφέ, ambience, ορχηστρική μουσική και αφήγηση ή διάλογο με συνθετικές φωνές, όλα σε stereo. Είναι ενεργό από προεπιλογή σε κάθε επί πληρωμή πλάνο του ChatGPT σε web και desktop, με όρια χρήσης, και θέλει τη λειτουργία υψηλότερου reasoning, όχι το Instant.</p>
-<p>Υπάρχουν σαφή κενά. Δεν φτιάχνει τραγούδια με στίχους ή φωνητικά, δεν μιμείται το στιλ καλλιτέχνη, δεν κάνει voice cloning και δεν δέχεται ήχο ως είσοδο, άρα ούτε καθάρισμα ούτε επεξεργασία αρχείων. Δεν υπάρχει ακόμη στο API, και η σελίδα βοήθειας δεν αναφέρει όρια διάρκειας ή formats εξαγωγής.</p>
-<div class="why"><b>ΓΙΑΤΙ ΜΕΤΡΑΕΙ</b>Χρήσιμο για temp SFX, room tone και scratch μουσική σε animatics, pitches και rough cuts, στο ίδιο παράθυρο με το brief. Έλεγξε τους όρους χρήσης της OpenAI πριν βγει κάτι στον αέρα και υπολόγιζε κανονικό sound pass για τα finals.</div>
-</div></div>
 <div class="grid">
-<div class="mini"><h4>👀 Αξίζει προσοχή: πολύ ήσυχη εβδομάδα Χριστουγέννων</h4><p>Κανένα αξιόλογο μοντέλο βίντεο, εικόνας ή 3D δεν κυκλοφόρησε 24–28 Δεκ. Οι μεγάλες κυκλοφορίες συνήθως επιστρέφουν τον Ιανουάριο, οπότε είναι καλή στιγμή να δοκιμάσεις όσα βγήκαν στα μέσα Δεκεμβρίου (Kling 4.5 Preview, Muse Video 2, Seedance 2.6, FLUX 3.1 Video).</p></div>
+<div class="mini warn"><h4>👀 Αξίζει προσοχή: ακόμη ησυχία, ώρα για catch-up</h4><p>Τίποτα αξιόλογο για βίντεο, εικόνα ή 3D δεν κυκλοφόρησε 28–31 Δεκ. Αν έχεις χρόνο την Πρωτοχρονιά, αξίζει να δοκιμάσεις το κύμα του Δεκεμβρίου: Kling 4.5 Preview, Muse Video 2, Seedance 2.6, FLUX 3.1 Video, και το Seed-World 1.0 preview της ByteDance μόνο με πρόσκληση (σκηνές που εξερευνάς σε 720p, 24 fps, sessions 60 δευτερολέπτων).</p></div>
 </div>
 
 <h2 class="c3">Η μεγάλη εικόνα · μοντέλα &amp; έρευνα</h2>
 <div class="grid">
-<div class="mini"><div class="banner" data-label="Ling-3.3-flash" data-page="https://huggingface.co/inclusionAI/Ling-3.3-flash" data-src="" data-credit="Ant Group" data-noimg="1"><img alt="" referrerpolicy="no-referrer"><div class="fb">Ling-3.3-flash</div><span class="cr"></span></div><h4>Η Ant Group ανοίγει το Ling-3.3-flash</h4><p>Κυκλοφόρησε γύρω στις 26 Δεκ με άδεια MIT: μοντέλο mixture-of-experts 560B (25B ενεργά) που διαβάζει κείμενο, εικόνες και βίντεο με context 1M tokens. Για τοπική χρήση θέλει ολόκληρο server με πολλές GPU.</p></div>
-<div class="mini"><div class="banner" data-label="Hy4.1 flash" data-page="https://huggingface.co/tencent/Hy4.1-flash|https://hy.tencent.com/model/hy-model/update-log" data-src="" data-credit="Tencent" data-noimg="1"><img alt="" referrerpolicy="no-referrer"><div class="fb">Hy4.1 flash</div><span class="cr"></span></div><h4>Η Tencent ανοίγει το Hy4.1 flash</h4><p>Κυκλοφόρησε 24 Δεκ: 220B παράμετροι (12B ενεργές), είσοδος κειμένου και εικόνας, context 1M, φτιαγμένο για εργασίες γραφείου και computer use. API στα 0,07/0,28 $ ανά εκατομμύριο tokens· weights με τη δική της άδεια της Tencent.</p></div>
+<div class="mini"><div class="banner" data-label="MiniCPM-o 5.5" data-page="https://github.com/OpenBMB/MiniCPM-o" data-src="" data-credit="ModelBest"><img alt="" referrerpolicy="no-referrer"><div class="fb">MiniCPM-o 5.5</div><span class="cr"></span></div><h4>Ανοιχτό το MiniCPM-o 5.5</h4><p>Το real-time μοντέλο της ModelBest ακούει, βλέπει βίντεο και μιλά ταυτόχρονα, και μπορεί να καλεί εργαλεία μέσα στη συζήτηση. Είναι mixture-of-experts με 35B παραμέτρους (περίπου 3B ενεργές), αρκετά μικρό για τοπική χρήση σε δυνατό hardware. Παρουσιάστηκε 23 Δεκ· trackers αναφέρουν ότι τα weights δημοσιεύτηκαν 29 Δεκ. Τα benchmarks είναι της ίδιας της εταιρείας.</p></div>
+<div class="mini"><div class="banner" data-label="Bedrock Agents for OpenAI" data-page="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/" data-src="" data-credit="AWS"><img alt="" referrerpolicy="no-referrer"><div class="fb">Bedrock Agents for OpenAI</div><span class="cr"></span></div><h4>Η AWS φιλοξενεί agents της OpenAI στο Bedrock</h4><p>Ένα preview που ξεκίνησε 28 Δεκ επιτρέπει σε εταιρείες να τρέχουν agents της OpenAI σε μεγάλες εργασίες μέσα στο Amazon Bedrock, με έλεγχο στα εργαλεία που χρησιμοποιούν. Η AWS λέει ότι το preview δεν έχει επιπλέον χρέωση πέρα από την κανονική χρήση.</p></div>
+<div class="mini"><div class="banner" data-label="Gemini safeguards" data-page="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" data-src="" data-credit="Google DeepMind"><img alt="" referrerpolicy="no-referrer"><div class="fb">Gemini safeguards</div><span class="cr"></span></div><h4>Η DeepMind κλειδώνει το code-breaking στο Gemini</h4><p>Από 27 Δεκ η Google DeepMind εφαρμόζει ειδικές δικλίδες ώστε τα μοντέλα Gemini να αρνούνται βοήθεια στο σπάσιμο ή την αποδυνάμωση ευρέως χρησιμοποιούμενης κρυπτογράφησης. Αλλαγή ασφάλειας, όχι νέο μοντέλο, αλλά δείχνει πόσο ικανά γίνονται αυτά τα συστήματα.</p></div>
 </div>
 
 <div class="ainote"><b>⚠ ΦΤΙΑΓΜΕΝΟ ΜΕ AI</b><p>Το Signal/Noise συγκεντρώνεται, γράφεται, μεταφράζεται και δημοσιεύεται αυτόματα από AI (Claude), χωρίς να το ελέγχει άνθρωπος πριν βγει κάθε τεύχος. Μπορεί να περιέχει λάθη, ελλιπή στοιχεία ή πληροφορίες που έχουν αλλάξει στο μεταξύ. Πριν βασιστείς σε κάτι από εδώ, όπως τιμές, ημερομηνίες, άδειες χρήσης ή δυνατότητες, έλεγξε τις αρχικές πηγές παρακάτω.</p></div>
 <h2 id="sources">Πηγές</h2>
 <ul class="src">
-<li><a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">OpenAI Help: Generating sound in ChatGPT and Codex</a></li>
-<li><a href="https://www.neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users/">Neowin: OpenAI brings sound generation to ChatGPT and Codex</a></li>
-<li><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">Hugging Face: inclusionAI Ling-3.3-flash model card</a></li>
-<li><a href="https://www.antgroup.com/en/news-media/press-releases/1798263000000">Ant Group press release</a></li>
-<li><a href="https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model">TestingCatalog: Tencent releases open-source Hy4.1 flash</a></li>
-<li><a href="https://huggingface.co/tencent/Hy4.1-flash">Hugging Face: tencent/Hy4.1-flash</a></li>
+<li><a href="https://github.com/OpenBMB/MiniCPM-o">GitHub: OpenBMB MiniCPM-o</a></li>
+<li><a href="https://pandaily.com/modelbest-minicpm-o-5-5-native-full-duplex-omnimodal-agent">Pandaily: ModelBest MiniCPM-o 5.5</a></li>
 <li><a href="https://www.nocode.mba/ai-release-tracker/2026/12">NoCode MBA: AI release tracker, December 2026</a></li>
-<li><a href="https://thursdai.news/releases/2026-12">ThursdAI: everything AI released in December 2026</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/">AWS: Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</a></li>
+<li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind: Dedicated cryptanalysis safeguards for Gemini</a></li>
+<li><a href="https://www.positioniseverything.net/ai/news/">Position Is Everything: AI news log</a></li>
+<li><a href="https://pandaily.com/bytedance-doubao-world-model-seed-world-1-0-preview-interactive-scenes">Pandaily: ByteDance Seed-World 1.0 Preview</a></li>
 </ul>
 
 <footer>SIGNAL/NOISE · επιμέλεια: Claude για όσους δουλεύουν σε VFX, motion και promo · <a href="/el/archive.html" style="color:inherit">όλα τα τεύχη</a></footer>
